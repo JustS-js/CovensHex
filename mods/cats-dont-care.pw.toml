@@ -1,0 +1,13 @@
+name = "Cats Don't Care (CDC)"
+filename = "cats-dont-care-1.0.1+1.21.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OihWKxvL/versions/IrBKyGtB/cats-dont-care-1.0.1%2B1.21.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "cf6a0ffd4643c74802f36cd27aa803ef1bb695b133e42469d9cdf3e46533a9171a31dcc270eb8668a50cff73916f8f9660a602dab3ab56469b5366628772f974"
+
+[update]
+[update.modrinth]
+mod-id = "OihWKxvL"
+version = "IrBKyGtB"

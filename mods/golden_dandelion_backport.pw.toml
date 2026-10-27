@@ -1,0 +1,13 @@
+name = "Golden Dandelion Backport"
+filename = "gdb-1.1.1+1.21+A.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WBG3OROn/versions/tqKfMazB/gdb-1.1.1%2B1.21%2BA.jar"
+hash-format = "sha512"
+hash = "3c89f26fdbf9cdbcea7c1f325b37c759bb99bf39cbacea3e635993cfb51102b5567f9e7501188d3720b5f9c5344257079b65ca7b82b5fbecd1cb9f6eaf852c1d"
+
+[update]
+[update.modrinth]
+mod-id = "WBG3OROn"
+version = "tqKfMazB"

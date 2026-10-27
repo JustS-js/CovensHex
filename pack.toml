@@ -1,0 +1,13 @@
+name = "JUSTSMP"
+author = "Just_S"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b9e276fc63fe7f917a18f6e1ecc3c8fe95e58a3dbb6fa0f9247e338548fcce60"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

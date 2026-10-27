@@ -1,0 +1,13 @@
+name = "MezzConfigGUI"
+filename = "mezz_config_gui-1.21.1-fabric-mc1.21.1-0.5.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOHUKqOz/versions/j744Bkpz/mezz_config_gui-1.21.1-fabric-mc1.21.1-0.5.5.jar"
+hash-format = "sha512"
+hash = "b9e4a2de8d44e608cd08b89f19305fb0d838dac221220ce048392de3749cbe3ab016ab407c5ff85bd346b2d08b8ec84b5ed1a5e83932b6013dee3f5dc4eebb0a"
+
+[update]
+[update.modrinth]
+mod-id = "BOHUKqOz"
+version = "j744Bkpz"

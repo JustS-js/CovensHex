@@ -1,0 +1,13 @@
+name = "Party Trick"
+filename = "partytrick-4.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z0sLxGFj/versions/jJz4LuWA/partytrick-4.5.0.jar"
+hash-format = "sha512"
+hash = "1a655275392e9953c68f0df34139c68b6ad8d9ab36251892a7812d4293b6963736028fac598cb296792df83dcceefa2de198657f61b903b85b58e5181d5d832c"
+
+[update]
+[update.modrinth]
+mod-id = "z0sLxGFj"
+version = "jJz4LuWA"

@@ -1,0 +1,13 @@
+name = "Trickster Radial Menu"
+filename = "radial-hat-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NxGVAmCj/versions/lvKlTORk/radial-hat-1.1.1.jar"
+hash-format = "sha512"
+hash = "de426b2194e2c918ca22632918bf62b3c83d2ce4f056875d638dd2dee3854fa3bed4b7568f860c9bef35beab2c91fb38deb3bc46e6d9b0c0dfa3cd55c57addd6"
+
+[update]
+[update.modrinth]
+mod-id = "NxGVAmCj"
+version = "lvKlTORk"

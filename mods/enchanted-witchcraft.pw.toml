@@ -1,0 +1,13 @@
+name = "Enchanted: Witchcraft"
+filename = "enchanted-fabric-1.21.1-4.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HsbpdVo9/versions/SG3XtmbY/enchanted-fabric-1.21.1-4.2.7.jar"
+hash-format = "sha512"
+hash = "d57ef4ad446eb390d4d059d85a2caa062a515790b6a8fd4d5f808c527b4ad784bc3da04db1edc9a9f931e45aceb4f0e4b156af0280afd98a68e5c519bdf42aca"
+
+[update]
+[update.modrinth]
+mod-id = "HsbpdVo9"
+version = "SG3XtmbY"

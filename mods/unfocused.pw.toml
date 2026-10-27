@@ -1,0 +1,13 @@
+name = "Unfocused"
+filename = "unfocused-fabric-0.3.10-1.21.1-sgd.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BvsO32QY/versions/wX8rk4on/unfocused-fabric-0.3.10-1.21.1-sgd.jar"
+hash-format = "sha512"
+hash = "3d4632d04fa793e32a2b4cd14cfb60f6dcc9837fd711b0a8bce204ec261a350a3aceffa4582d43bedfb175275fcefb5509c39e0ff37f42730f34c6da568ed689"
+
+[update]
+[update.modrinth]
+mod-id = "BvsO32QY"
+version = "wX8rk4on"

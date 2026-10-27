@@ -1,0 +1,13 @@
+name = "Enchanting Overhauled"
+filename = "enchanting_overhauled-fabric-1.21.1-2.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OaWXrTNN/versions/7TlP4ODu/enchanting_overhauled-fabric-1.21.1-2.1.6.jar"
+hash-format = "sha512"
+hash = "6897249efba796c3de639331d2a870e287da260efdde4c88afe6e0e44c61b447ea3c2afdc32a6a7edc84fcd1f8cd41546ecba41b1e682f457be7be269c9442b9"
+
+[update]
+[update.modrinth]
+mod-id = "OaWXrTNN"
+version = "7TlP4ODu"

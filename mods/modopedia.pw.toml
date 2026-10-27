@@ -1,0 +1,13 @@
+name = "Modopedia"
+filename = "modopedia-fabric-1.21.1-1.1.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SYrakyVL/versions/2Qqo8s8R/modopedia-fabric-1.21.1-1.1.11.jar"
+hash-format = "sha512"
+hash = "1bf0e7f4215580e5cc8403f1795eeb7d1df86058e54b76b05ddcb8272fc2429d316cca96e21b82cf632e076d2435fd9767f82cb4861f72ee279f38e8037cccba"
+
+[update]
+[update.modrinth]
+mod-id = "SYrakyVL"
+version = "2Qqo8s8R"

@@ -1,0 +1,8 @@
+name = "Accessories Compat Layer"
+filename = "accessories_compat_layer-fabric-0.1.12.1-justjs+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/JustS-js/accessories-compat-layer/releases/download/v0.1.12.1/accessories_compat_layer-fabric-0.1.12.1-justjs+1.21.1.jar"
+hash-format = "sha256"
+hash = "65acb58846eb25bc609e7e785f07d485d34a41d40ca597213d8c6eee36df4e2c"

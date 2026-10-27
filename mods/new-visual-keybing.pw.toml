@@ -1,0 +1,13 @@
+name = "New Visual Keybing"
+filename = "New Visual Keybing-fabric-1.21.1-0.9.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jUO7wMKn/versions/eGAfhUzW/New%20Visual%20Keybing-fabric-1.21.1-0.9.4.jar"
+hash-format = "sha512"
+hash = "3ace7372badc4420cc159644b6143712809e389255ee9f2541fad27b8837bfc9076db257b9750e462420e943185a026bcd4541c8adb0af02c49c47cc60abf764"
+
+[update]
+[update.modrinth]
+mod-id = "jUO7wMKn"
+version = "eGAfhUzW"

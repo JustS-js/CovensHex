@@ -1,0 +1,13 @@
+name = "Trickster Math Tricks"
+filename = "trickster-math-tricks-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IDao2x4h/versions/rxdgvIIo/trickster-math-tricks-1.1.1.jar"
+hash-format = "sha512"
+hash = "038116288bd46e957cb6945a605a6df7b94173e7066fa9e7fcc8f21de4baedc1d0d52a5637cd7fa351950df6ed20d7fb2e4c78f2a490798b7e808e1f89c39b5f"
+
+[update]
+[update.modrinth]
+mod-id = "IDao2x4h"
+version = "rxdgvIIo"

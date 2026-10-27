@@ -1,0 +1,13 @@
+name = "Hide Invis Msgs"
+filename = "hideinvismsgs-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kKHaHIUL/versions/t2fMQNrr/hideinvismsgs-1.0.jar"
+hash-format = "sha512"
+hash = "35aed019cbc08959893e89ffc39681123228309d9fe0c5e4dd5338395fc3fdccbef0107d69e762df99658fb0f4a4841bca10a0ac1b142285902362191b976538"
+
+[update]
+[update.modrinth]
+mod-id = "kKHaHIUL"
+version = "t2fMQNrr"

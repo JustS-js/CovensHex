@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "selectedProfile": 0,
+  "profiles": [],
+  "priorities": {
+    "key.inventory": 1,
+    "key.drop": 1
+  },
+  "conflictIgnored": [
+    "key.drop",
+    "key.inventory",
+    "key.swapOffhand",
+    "keybind.sophisticatedbackpacks.sort",
+    "keybind.sophisticatedstorage.sort"
+  ]
+}

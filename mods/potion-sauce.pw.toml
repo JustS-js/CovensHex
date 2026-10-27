@@ -1,0 +1,13 @@
+name = "Potion Sauce"
+filename = "potionsauce-1.21-r1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/btXizr0j/versions/4bK1wlvi/potionsauce-1.21-r1.jar"
+hash-format = "sha512"
+hash = "5b3861401d16600b298ccc4c7c668a93a2feafb78e734b953eac8b7922466d84225d3440a356073512a9a6524447fc033450b73016668cf32c4e639554728a53"
+
+[update]
+[update.modrinth]
+mod-id = "btXizr0j"
+version = "4bK1wlvi"
