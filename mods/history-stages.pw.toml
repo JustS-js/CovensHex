@@ -1,0 +1,13 @@
+name = "History Stages"
+filename = "historystages-fabric-6.0.0-1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vChjQZEl/versions/iZRKc9lU/historystages-fabric-6.0.0-1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "64da3424efbba157750895fdb3d4d0bf63ab0be12801bf21ca25285f7cb25dfa0820c940d8e901ef19aee71cbd2b4fa50cf35a3781a72116155906804de67d31"
+
+[update]
+[update.modrinth]
+mod-id = "vChjQZEl"
+version = "iZRKc9lU"

@@ -1,0 +1,39 @@
+{
+  "id": "ash_guard",
+  "displayName": "&8Страж пепла",
+  "baseEntity": "custom",
+  "renderEntity": "minecraft:wither_skeleton",
+  "health": 40.0,
+  "armor": 4.0,
+  "speed": 0.28,
+  "attackDamage": 6.0,
+  "movement": "normal",
+  "faction": "wither",
+  "equipment": {
+    "mainHand": {
+      "item": "minecraft:stone_sword"
+    }
+  },
+  "abilities": [
+    {
+      "type": "melee_slash",
+      "cooldownTicks": 50,
+      "params": {
+        "damage": 6.0,
+        "range": 3.0
+      }
+    }
+  ],
+  "loot": [
+    {
+      "item": "minecraft:bone",
+      "minCount": 0,
+      "maxCount": 2
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 1,
+      "chance": 0.3
+    }
+  ]
+}

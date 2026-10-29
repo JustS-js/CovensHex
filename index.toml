@@ -5,6 +5,22 @@ file = "config/headpats.json"
 hash = "08fe010329bbb4ac7b02fe39a0c0c0193b3f08be439f6b7146ba5267f042b37a"
 
 [[files]]
+file = "config/historystages/individual/witchcraft.json"
+hash = "54ee8f10069ad5c17d5f63285c58b65e990a1cf03c85ab7b378cbb28b11b2aa7"
+
+[[files]]
+file = "config/historystages/settings/gameplay.toml"
+hash = "fc916fdd7ed9dc76dfa39dd6f267c5f30e51dc6bf090b1bdfdcf0357a222b1ef"
+
+[[files]]
+file = "config/historystages/settings/graph.toml"
+hash = "b6931d005f25271ca55b3f60fe262f9d525306312ecd48d39d99e6752e15ae41"
+
+[[files]]
+file = "config/historystages/settings/visual.toml"
+hash = "4e925ae78d1802e215a106ca3fe22b396ac0a3f75f4f746f206ac30d0b7baed6"
+
+[[files]]
 file = "config/jade/hide-blocks.json"
 hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
 
@@ -45,6 +61,18 @@ file = "config/sodium-options.json"
 hash = "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4"
 
 [[files]]
+file = "datapacks/Contractual на русском (датапак).zip"
+hash = "c3d85f8361c16a11b7a76ae1c03fe23b38474abbf11986276d922fc4487c57f8"
+
+[[files]]
+file = "datapacks/Enchantments Encore на русском (датапак).zip"
+hash = "2b95cd01924653504653d49ae8f021e173a127f2708535d3632b35498b27a9e4"
+
+[[files]]
+file = "icon.png"
+hash = "68a556745febe590250b70cbb8f775e23005984ccfc8fdaaf06469006ad7baba"
+
+[[files]]
 file = "mods/accessories-compat-layer.pw.toml"
 hash = "0b68611233ed2eaa9ec0e5dc59ea7cd4130d6b82f3be6c0b6a3107ae98e53bb7"
 metafile = true
@@ -76,7 +104,7 @@ metafile = true
 
 [[files]]
 file = "mods/appleskin.pw.toml"
-hash = "99617d0141dbf2ae249e977967282da2698b2432eea65ff999b9063486282230"
+hash = "e85b47b16fc92b5ee69e02b608925e558861c0c69a9f5cbe0a11dba569a73e2f"
 metafile = true
 
 [[files]]
@@ -155,11 +183,6 @@ hash = "16a9acc63ac8d1c74a4e54991feb27aabbdfeb05e83a8673e1ea15fd3cade039"
 metafile = true
 
 [[files]]
-file = "mods/disable-dimensions.pw.toml"
-hash = "aafef7e6b4e1051b1ba466c21bf266947dd08539975a06e2119bc80766d29327"
-metafile = true
-
-[[files]]
 file = "mods/dungeons-dimensions-nether.pw.toml"
 hash = "83e9a57ea429b594c8cc290ba6ac3079a80e02f01687cc1833c238081d028471"
 metafile = true
@@ -205,6 +228,11 @@ hash = "1d5799cd3b6ea714602c18546b99ba894e7511835b77803304792468fb7ee187"
 metafile = true
 
 [[files]]
+file = "mods/fiw-bosses.pw.toml"
+hash = "0682f303cb6b8473ccd0fe52b9b7c8592a96c5a6761bbd6977562dced42dbe4a"
+metafile = true
+
+[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "238b3ceb4214a682480ce00eefae5d34efa299ff6ff667e4b2f2ed503c6e76ee"
 metafile = true
@@ -245,6 +273,11 @@ hash = "dbc73fd39f59317625c2bd146816321cd42a007890dc8a1c5873342cdc3bfc39"
 metafile = true
 
 [[files]]
+file = "mods/history-stages.pw.toml"
+hash = "691a050533931c4f9469cc2a40b8e21e9ebc3e6b877d69ee6ab1675d93e5bb50"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682"
 metafile = true
@@ -270,11 +303,6 @@ hash = "24d8aa01b4dd63ea4e42bb9ed7fed018a0fb4e271f3f78f2492fb07b757050af"
 metafile = true
 
 [[files]]
-file = "mods/jauml.pw.toml"
-hash = "616093b4530610331086fa6b7b0b37445e56a16744db694b402654a57a1a76cd"
-metafile = true
-
-[[files]]
 file = "mods/jei.pw.toml"
 hash = "d92492fd806e5d609ef5e6d92222fdeb24eaa65dc23accef07f60794e15849eb"
 metafile = true
@@ -282,6 +310,11 @@ metafile = true
 [[files]]
 file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
 hash = "32fdc548c1fb0cde0be279a63a5846b3ad9f7bd9eba61d570942336330d8c316"
+metafile = true
+
+[[files]]
+file = "mods/justsmp-patcher.pw.toml"
+hash = "2f41376b82b9a125d0f22e79f4f8b0bfab4c81caa07d598394783c6ff5e679c9"
 metafile = true
 
 [[files]]
@@ -435,8 +468,8 @@ hash = "a65f343d56e97d46e51fc1c43296e847f6cb16dec974ba37b452e23e4d5088ae"
 metafile = true
 
 [[files]]
-file = "mods/remnants-eclipsed-realm.pw.toml"
-hash = "111252ccecb2e19664ad2e1c7a7a532e0a67965aff3c7c7580da7ff4faf8d79e"
+file = "mods/reliable-recipes.pw.toml"
+hash = "60f20d46d69fb8cf0e13eedc88bf505aa40d3c9006c7beafea730e145a1839ef"
 metafile = true
 
 [[files]]
@@ -606,9 +639,28 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "9c5a0b3176cf62b3bd322ffb3b6f86ed91377e122739a15e9894af2b3f248abc"
+hash = "b35d05a960bd4530fa711302eb36111118ee4eb8d57078c786dca5ecd35d1157"
 
 [[files]]
-file = "resourcepacks/ru_enchantments_encore.pw.toml"
-hash = "95f34f58da62940fdc77bb0f4c6e7c258e8dfe916c942a2efc22a619455dfda6"
-metafile = true
+file = "resourcepacks/Ars Elixirum на русском.zip"
+hash = "2ccd1e049378919b761776a7907dfb2250ea7386582db05fdd4a3a40c43f9956"
+
+[[files]]
+file = "resourcepacks/Contractual на русском.zip"
+hash = "536981f2e59b11e0e6ee97f60a483e2ecf04b0e738ffdc35a9965f76448ca09f"
+
+[[files]]
+file = "resourcepacks/Enchanting Overhauled на русском.zip"
+hash = "b3c4a3d0a0daa33f14148e908ba7ffdc1e9f69ea1183c2f99cc025cdaa4036e6"
+
+[[files]]
+file = "resourcepacks/Enchantments Encore на русском.zip"
+hash = "d34277421f0adc625faa9c531addc028a972e6fbd9208f817bccebbef9157bb5"
+
+[[files]]
+file = "resourcepacks/Lost Trinkets на русском.zip"
+hash = "9cec9575ac3e89f8409a3af05ed6d4ef86be6be36354ded2af1fdd08a6ff162e"
+
+[[files]]
+file = "resourcepacks/Night Lights на русском.zip"
+hash = "d11e091bcfb663e43e7dec894ff9ee032707d87a6b36864308314b20f8c7fe6b"

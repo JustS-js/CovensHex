@@ -1,0 +1,8 @@
+name = "JustSMP Patcher"
+filename = "justsmp-patcher-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/JustS-js/JustSMPPatcher/releases/download/v1.21.1-fabric/justsmp-patcher-1.0.0.jar"
+hash-format = "sha256"
+hash = "e92b3068e48bfbaea866060d387a35a7d52c7cdff600a9e1ed03d7f914a564b2"
