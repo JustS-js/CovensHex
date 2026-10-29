@@ -1,0 +1,42 @@
+[
+  {
+    "action": "replace_input",
+    "id": "enchanted:art_of_witchcraft",
+    "target": "enchanted:belladonna_seeds",
+    "replacement": "minecraft:nether_wart"
+  },
+  {
+    "action": "replace_input",
+    "id": "enchanted:altar",
+    "target": "enchanted:rowan_log",
+    "replacement": "cinderscapes:scorched_hyphae"
+  },
+  {
+    "action": "add_recipe",
+    "id": "enchanted:witch_oven",
+    "recipe": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "key": {
+        "b": {
+          "item": "minecraft:iron_bars"
+        },
+        "i": {
+          "item": "minecraft:iron_ingot"
+        },
+        "p": {
+          "item": "minecraft:blaze_powder"
+        }
+      },
+      "pattern": [
+        " b ",
+        "iii",
+        "ipi"
+      ],
+      "result": {
+        "count": 1,
+        "id": "enchanted:witch_oven"
+      }
+    }
+  }
+]

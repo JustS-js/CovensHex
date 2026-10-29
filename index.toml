@@ -65,8 +65,12 @@ file = "config/newvisualkeybing/ui_textures/pack.json"
 hash = "96890913620621d26f7036b15e94a2bf7d62713b186a92adf216029fef51a277"
 
 [[files]]
-file = "config/sodium-options.json"
-hash = "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4"
+file = "config/reliable_recipes/enchanted.json"
+hash = "187833428161922fdc38cc1bcb0001a9bfe475f827a18756c4c0c83bd3d75b45"
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "00bb54da4f1e980681768471593d1d60f2555bf8e7be9d0c3f4e3e199fc39b98"
 
 [[files]]
 file = "icon.png"
@@ -314,7 +318,7 @@ metafile = true
 
 [[files]]
 file = "mods/justsmp-patcher.pw.toml"
-hash = "5cb423ff396547ccbdea52d9aff146c05cd361f222f39b143f9a77c4f60dc230"
+hash = "1a52270da8c7932faf3b54aa31b75f65a86e3816b9a126840bbfef57df400c5c"
 metafile = true
 
 [[files]]
@@ -651,7 +655,7 @@ hash = "536981f2e59b11e0e6ee97f60a483e2ecf04b0e738ffdc35a9965f76448ca09f"
 
 [[files]]
 file = "resourcepacks/Enchanting Overhauled на русском.zip"
-hash = "b3c4a3d0a0daa33f14148e908ba7ffdc1e9f69ea1183c2f99cc025cdaa4036e6"
+hash = "e0fea419bd56862356f636b20fc7417b525a59e5f9ce8a26e33cdabca3381cde"
 
 [[files]]
 file = "resourcepacks/Enchantments Encore на русском.zip"
@@ -663,4 +667,16 @@ hash = "9cec9575ac3e89f8409a3af05ed6d4ef86be6be36354ded2af1fdd08a6ff162e"
 
 [[files]]
 file = "resourcepacks/Night Lights на русском.zip"
-hash = "d11e091bcfb663e43e7dec894ff9ee032707d87a6b36864308314b20f8c7fe6b"
+hash = "bda482e16d3bbf77ee58de42794c96083cd74d3f3aeea8fc73e6d42019aebc47"
+
+[[files]]
+file = "resourcepacks/Party Trick на русском.zip"
+hash = "341796654ba29d9408298a47f694c58c9c7d6099d4a404102eaf503e3a6b0a2c"
+
+[[files]]
+file = "resourcepacks/Scriptor на русском.zip"
+hash = "d0948e8f0f654f25eeb9d408d8c4584241b7498b07d625fad5fd55fd0bada00a"
+
+[[files]]
+file = "resourcepacks/Stellarity на русском.zip"
+hash = "abb1a7d8440f604c612cb96435f7895788458375dae1cb1854b53c7ecc58d085"
