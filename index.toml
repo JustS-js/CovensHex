@@ -643,7 +643,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "b35d05a960bd4530fa711302eb36111118ee4eb8d57078c786dca5ecd35d1157"
+hash = "31c81e7601c632005b3030caa948794c92bfb68681d5d916a456e6070996a42b"
 
 [[files]]
 file = "resourcepacks/Ars Elixirum на русском.zip"
@@ -680,3 +680,7 @@ hash = "d0948e8f0f654f25eeb9d408d8c4584241b7498b07d625fad5fd55fd0bada00a"
 [[files]]
 file = "resourcepacks/Stellarity на русском.zip"
 hash = "abb1a7d8440f604c612cb96435f7895788458375dae1cb1854b53c7ecc58d085"
+
+[[files]]
+file = "resourcepacks/Trickster на русском.zip"
+hash = "c39878f27fe53e059fa48f059914b85573df4d541446c7548cebc97774a2ff38"

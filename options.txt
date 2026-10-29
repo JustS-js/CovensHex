@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","partytrick:variant_models","file/RU Enchantments Encore.zip"]
+resourcePacks:["vanilla","fabric","partytrick:variant_models"]
 incompatibleResourcePacks:["access_denied","animalgarden_commonraven","biolith","brewinandchewin","cats_dont_care","configurable","cpm","elixirum","enchanted","enchanting_overhauled","jade","mcd_d_nether","modernfix","modopedia","mr_enchantments_encore","naturalist","neruina","patchouli","polymorph","roomfortwo","sophisticatedbackpacks","sophisticatedcore","sophisticatedstorage","spark","stellarity","terrablender","yet_another_config_lib_v3","file/RU Enchantments Encore.zip"]
 lastServer:
 lang:ru_ru
