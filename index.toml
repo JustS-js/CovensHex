@@ -1,24 +1,32 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/fiw_bosses/bosses/sealed_wither.json"
+hash = "64b6c32871f56c6d96a672b4292f090c2ba7fd80f213be771ded375baaec9aa1"
+
+[[files]]
+file = "config/fiw_bosses/minions/ash_guard.json"
+hash = "5be3baeae9ae7887655ba65db74028fde6b28e34551afc49b3c79223876f8110"
+
+[[files]]
+file = "config/fiw_bosses/minions/restless_ghost.json"
+hash = "052f517e95dc1691f44f0627e967156166a84b154c9b63df322edd78ae643a9b"
+
+[[files]]
 file = "config/headpats.json"
 hash = "08fe010329bbb4ac7b02fe39a0c0c0193b3f08be439f6b7146ba5267f042b37a"
 
 [[files]]
 file = "config/historystages/individual/witchcraft.json"
-hash = "54ee8f10069ad5c17d5f63285c58b65e990a1cf03c85ab7b378cbb28b11b2aa7"
+hash = "8dd134e820ec4b9248498de977b3685a6d02fe749373284684d7a4f14b2b0992"
 
 [[files]]
 file = "config/historystages/settings/gameplay.toml"
-hash = "fc916fdd7ed9dc76dfa39dd6f267c5f30e51dc6bf090b1bdfdcf0357a222b1ef"
-
-[[files]]
-file = "config/historystages/settings/graph.toml"
-hash = "b6931d005f25271ca55b3f60fe262f9d525306312ecd48d39d99e6752e15ae41"
+hash = "a386bc7c5fe9931cb9f3a423e04fdd23308da0be9fcf2afc189250b1e3e013ff"
 
 [[files]]
 file = "config/historystages/settings/visual.toml"
-hash = "4e925ae78d1802e215a106ca3fe22b396ac0a3f75f4f746f206ac30d0b7baed6"
+hash = "7869caa1108ad4057a4a064c148319cfda8c1143e48256366add71794e988e19"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -59,14 +67,6 @@ hash = "96890913620621d26f7036b15e94a2bf7d62713b186a92adf216029fef51a277"
 [[files]]
 file = "config/sodium-options.json"
 hash = "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4"
-
-[[files]]
-file = "datapacks/Contractual на русском (датапак).zip"
-hash = "c3d85f8361c16a11b7a76ae1c03fe23b38474abbf11986276d922fc4487c57f8"
-
-[[files]]
-file = "datapacks/Enchantments Encore на русском (датапак).zip"
-hash = "2b95cd01924653504653d49ae8f021e173a127f2708535d3632b35498b27a9e4"
 
 [[files]]
 file = "icon.png"
@@ -314,7 +314,7 @@ metafile = true
 
 [[files]]
 file = "mods/justsmp-patcher.pw.toml"
-hash = "2f41376b82b9a125d0f22e79f4f8b0bfab4c81caa07d598394783c6ff5e679c9"
+hash = "5cb423ff396547ccbdea52d9aff146c05cd361f222f39b143f9a77c4f60dc230"
 metafile = true
 
 [[files]]
