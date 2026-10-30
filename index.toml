@@ -318,7 +318,7 @@ metafile = true
 
 [[files]]
 file = "mods/justsmp-patcher.pw.toml"
-hash = "1a52270da8c7932faf3b54aa31b75f65a86e3816b9a126840bbfef57df400c5c"
+hash = "7c14e35541041595fbe388f81b643a3d3b7c54c583be55899e0364f522f44890"
 metafile = true
 
 [[files]]

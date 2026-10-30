@@ -1,0 +1,14 @@
+# Только изменённые настройки. Остальные ключи History Stages допишет сам со значениями по умолчанию.
+# Серверный русский вариант: перевод сообщений в чат, только для сервера, в сборку не переносить (см. config/README.md).
+[visuals]
+	# Приветствие в чате при входе игрока. Проверяется на сервере (onPlayerLogin).
+	showWelcomeMessage = false
+
+# Сообщения в чат при открытии этапа. {stage} = display_name этапа, & = цвета.
+[notifications]
+	# Глобальные этапы (у нас пока нет). По умолчанию «&fThe world has entered the &b{stage}&f!».
+	unlockMessageFormat = "&fМир вступил в эпоху «&b{stage}&f»!"
+
+	[notifications.individual]
+		# Индивидуальные этапы (witchcraft). По умолчанию «&fYou have unlocked &b{stage}&f!».
+		unlockMessageFormat = "&fОткрыт этап «&b{stage}&f»!"

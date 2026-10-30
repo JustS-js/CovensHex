@@ -1,0 +1,8 @@
+{
+  "display_name": "Незер",
+  "icon": "minecraft:netherrack",
+  "mode": "external",
+  "dimensions": [
+    "minecraft:the_nether"
+  ]
+}

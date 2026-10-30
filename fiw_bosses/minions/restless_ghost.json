@@ -1,0 +1,33 @@
+{
+  "id": "restless_ghost",
+  "displayName": "&3Неупокоенный призрак",
+  "baseEntity": "custom",
+  "renderEntity": "yagm:ghost",
+  "health": 60.0,
+  "armor": 4.0,
+  "speed": 0.0,
+  "attackDamage": 0.0,
+  "knockbackResistance": 1.0,
+  "movement": "static",
+  "faction": "wither",
+  "fluid": {
+    "fireImmune": true,
+    "drownImmune": true
+  },
+  "abilities": [
+    {
+      "type": "fear_burst",
+      "cooldownTicks": 200,
+      "params": {
+        "radius": 6.0,
+        "damage": 2.0,
+        "knockback": 1.0,
+        "windupTicks": 30,
+        "darknessDuration": 60,
+        "weaknessDuration": 80,
+        "slownessDuration": 40
+      }
+    }
+  ],
+  "loot": []
+}
