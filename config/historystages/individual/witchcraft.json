@@ -1,10 +1,16 @@
 {
-  "display_name": "Ведьмовство преисподни",
+  "display_name": "The Witchery of Nether",
   "icon": "enchanted:altar",
-  "mode": "external",
-  "dimensions": [
-    "minecraft:the_nether"
-  ],
+  "mode": "auto",
+  "auto_trigger": {
+    "mode": "any",
+    "triggers": [
+      {
+        "type": "dimension",
+        "id": "minecraft:the_nether"
+      }
+    ]
+  },
   "mods": [
     "enchanted"
   ],

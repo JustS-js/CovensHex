@@ -1,0 +1,8 @@
+{
+  "display_name": "Край",
+  "icon": "minecraft:end_stone",
+  "mode": "external",
+  "dimensions": [
+    "minecraft:the_end"
+  ]
+}
