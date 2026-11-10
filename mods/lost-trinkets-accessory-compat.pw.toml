@@ -1,0 +1,8 @@
+name = "Lost Trinkets Accessory Compat"
+filename = "lost-trinkets-accessory-compat-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://gitlab.com/api/v4/projects/88766718/packages/generic/lost-trinkets-accessory-compat/1.0.0/lost-trinkets-accessory-compat-1.0.0.jar"
+hash-format = "sha256"
+hash = "3761415ac9102171b6d97f37c29e3dce75eabd812fdb76b4dd3f76f96db8c9b4"

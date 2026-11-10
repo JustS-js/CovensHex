@@ -1,32 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/fiw_bosses/bosses/sealed_wither.json"
-hash = "64b6c32871f56c6d96a672b4292f090c2ba7fd80f213be771ded375baaec9aa1"
-
-[[files]]
-file = "config/fiw_bosses/minions/ash_guard.json"
-hash = "5be3baeae9ae7887655ba65db74028fde6b28e34551afc49b3c79223876f8110"
-
-[[files]]
-file = "config/fiw_bosses/minions/restless_ghost.json"
-hash = "052f517e95dc1691f44f0627e967156166a84b154c9b63df322edd78ae643a9b"
-
-[[files]]
 file = "config/headpats.json"
 hash = "08fe010329bbb4ac7b02fe39a0c0c0193b3f08be439f6b7146ba5267f042b37a"
 
 [[files]]
+file = "config/historystages/individual/trickster.json"
+hash = "4258b16a0239ca100d60ef5e52a9b7e3a27f016dc91eaf52a3308fd922a25647"
+
+[[files]]
 file = "config/historystages/individual/witchcraft.json"
-hash = "8dd134e820ec4b9248498de977b3685a6d02fe749373284684d7a4f14b2b0992"
-
-[[files]]
-file = "config/historystages/settings/gameplay.toml"
-hash = "a386bc7c5fe9931cb9f3a423e04fdd23308da0be9fcf2afc189250b1e3e013ff"
-
-[[files]]
-file = "config/historystages/settings/visual.toml"
-hash = "7869caa1108ad4057a4a064c148319cfda8c1143e48256366add71794e988e19"
+hash = "6a3313923e7366bae4adee6fc3e0b67fdce3940206e35f74805eea8d8c2d2571"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -74,11 +58,11 @@ hash = "00bb54da4f1e980681768471593d1d60f2555bf8e7be9d0c3f4e3e199fc39b98"
 
 [[files]]
 file = "icon.png"
-hash = "68a556745febe590250b70cbb8f775e23005984ccfc8fdaaf06469006ad7baba"
+hash = "ebf8850cb37a9c387ccc17d864a71e9be8facd641b8709e7c3508ec90b422b0d"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"
-hash = "0b68611233ed2eaa9ec0e5dc59ea7cd4130d6b82f3be6c0b6a3107ae98e53bb7"
+hash = "65fafb1360227deebc0ebebacacac77a39183588df734a02dc43199d7652b30d"
 metafile = true
 
 [[files]]
@@ -169,6 +153,11 @@ metafile = true
 [[files]]
 file = "mods/contractual.pw.toml"
 hash = "8dd2c2ba3636216bf47efb030af040b2e329fac44653d07ba2b6a7270ff12fc1"
+metafile = true
+
+[[files]]
+file = "mods/coven-s-hex-patcher.pw.toml"
+hash = "c1ac9d31b8d74ec571dddfa94f588679ec54fa0c3e1fc8e65e81d004872970d1"
 metafile = true
 
 [[files]]
@@ -317,11 +306,6 @@ hash = "32fdc548c1fb0cde0be279a63a5846b3ad9f7bd9eba61d570942336330d8c316"
 metafile = true
 
 [[files]]
-file = "mods/justsmp-patcher.pw.toml"
-hash = "7c14e35541041595fbe388f81b643a3d3b7c54c583be55899e0364f522f44890"
-metafile = true
-
-[[files]]
 file = "mods/lavender.pw.toml"
 hash = "7dc27df21d8bd6b4e5387592063817c7de24a7e3ce8c90bb6bf3a9e22199d5e5"
 metafile = true
@@ -349,6 +333,11 @@ metafile = true
 [[files]]
 file = "mods/lootr.pw.toml"
 hash = "2bcb1edcb91a1fb3ee71aab8a0916845c8be3b10cc39128bf118bbd94205679c"
+metafile = true
+
+[[files]]
+file = "mods/lost-trinkets-accessory-compat.pw.toml"
+hash = "a3384278c4407ef90df641a0ef9c8cc958f8cae061e52bce83ed20bda4316dcf"
 metafile = true
 
 [[files]]
@@ -507,6 +496,11 @@ hash = "af8e36f44eab783cc2ff1463b48078a33f0458b05d36edc8291479d8c3be5bf9"
 metafile = true
 
 [[files]]
+file = "mods/scriptor-voice-chat-integration.pw.toml"
+hash = "ff09ce5d67375f158b62532b40b99c2fb6bb9ef960e05ca5c9eee8d9f65c0e13"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "c321bf91a7e35e59f0495d7674f82eba07da57fe3cbeb81477c382970a88727d"
 metafile = true
@@ -654,6 +648,10 @@ file = "resourcepacks/Contractual на русском.zip"
 hash = "536981f2e59b11e0e6ee97f60a483e2ecf04b0e738ffdc35a9965f76448ca09f"
 
 [[files]]
+file = "resourcepacks/Dungeons Dimensions - Nether на русском.zip"
+hash = "14435c252d2c8a118743cd6da93d76d6f7da8404ad673185541d917ac2ea1446"
+
+[[files]]
 file = "resourcepacks/Enchanting Overhauled на русском.zip"
 hash = "e0fea419bd56862356f636b20fc7417b525a59e5f9ce8a26e33cdabca3381cde"
 
@@ -667,20 +665,28 @@ hash = "9cec9575ac3e89f8409a3af05ed6d4ef86be6be36354ded2af1fdd08a6ff162e"
 
 [[files]]
 file = "resourcepacks/Night Lights на русском.zip"
-hash = "bda482e16d3bbf77ee58de42794c96083cd74d3f3aeea8fc73e6d42019aebc47"
+hash = "7e89803d750ecd8d344668a85a5629fce79c090f1fd4a483ebd459e9afef15fa"
 
 [[files]]
 file = "resourcepacks/Party Trick на русском.zip"
-hash = "341796654ba29d9408298a47f694c58c9c7d6099d4a404102eaf503e3a6b0a2c"
+hash = "0861ed54a8e27a2729c9b409ce5c0e1eab90c6af595c17ac3f78977d61bfa4ba"
 
 [[files]]
 file = "resourcepacks/Scriptor на русском.zip"
-hash = "d0948e8f0f654f25eeb9d408d8c4584241b7498b07d625fad5fd55fd0bada00a"
+hash = "4909f91adee16deb5302977206e62b36eb3479695ca8b8da82ae0070d63f27b9"
 
 [[files]]
 file = "resourcepacks/Stellarity на русском.zip"
 hash = "abb1a7d8440f604c612cb96435f7895788458375dae1cb1854b53c7ecc58d085"
 
 [[files]]
+file = "resourcepacks/Trickster Math Tricks на русском.zip"
+hash = "074ceb5079ee724db2220467c6b83e4bed458275ff484eb442bb00610ca745bb"
+
+[[files]]
 file = "resourcepacks/Trickster на русском.zip"
-hash = "c39878f27fe53e059fa48f059914b85573df4d541446c7548cebc97774a2ff38"
+hash = "8e37d7ac56c78b5b54ee33196a6d0ac51f2ae7dcd230f72a5b63d61e38291aa2"
+
+[[files]]
+file = "resourcepacks/Общий русификатор.zip"
+hash = "7eb8943191a884c872ea83b2e96b7e8bb636a41481e5cc76c5471cc0d9775dbc"
