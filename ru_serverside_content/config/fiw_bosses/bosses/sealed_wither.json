@@ -296,10 +296,13 @@
       "tellraw @a [{\"text\":\"Печать сломлена.\",\"color\":\"dark_purple\",\"bold\":true}]"
     ],
     "participantCommands": [
-      "xp add {player} 15 levels"
+      "xp add {player} 15 levels",
+      "give {player} lost-trinkets-accessory-compat:trinket_pouch",
+      "history individual unlock {player} witchcraft"
     ],
     "mvpCommands": [
-      "title {player} title {\"text\":\"Сокрушитель печати\",\"color\":\"dark_purple\"}"
+      "title {player} title {\"text\":\"Сокрушитель печати\",\"color\":\"dark_purple\"}",
+      "give {player} losttrinkets:wither_hand"
     ],
     "lockoutMessage": "&7{boss}&7: вы недавно получили награду. Следующая — через {time}."
   },
@@ -321,6 +324,16 @@
       "minCount": 4,
       "maxCount": 12,
       "chance": 1.0
+    },
+    {
+      "item": "losttrinkets:tea_leaf",
+      "count": 1,
+      "chance": 0.35
+    },
+    {
+      "item": "losttrinkets:wither_hand",
+      "count": 1,
+      "chance": 0.35
     }
   ],
   "fightSummary": {

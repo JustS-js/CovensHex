@@ -10,7 +10,15 @@ hash = "4258b16a0239ca100d60ef5e52a9b7e3a27f016dc91eaf52a3308fd922a25647"
 
 [[files]]
 file = "config/historystages/individual/witchcraft.json"
-hash = "6a3313923e7366bae4adee6fc3e0b67fdce3940206e35f74805eea8d8c2d2571"
+hash = "8c709a41a5522b0ee63f82410bc74ac68ea3ec1e795a70fcb6ff44af780b3675"
+
+[[files]]
+file = "config/historystages/settings/gameplay.toml"
+hash = "500aaf4058ebea75a712f160458c5e373604430dea0a8f0cb516c5eb094d9b07"
+
+[[files]]
+file = "config/historystages/settings/visual.toml"
+hash = "568bf8415003bfaac63cc311cc71802e8ba8a5950105bbc1fcd2db4d93ab8370"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -31,6 +39,10 @@ hash = "b3c0a9bd26fa5d8eb7c629595f2792399a83337bee40fa80c0434e9c31db1c4a"
 [[files]]
 file = "config/jade/sort-order.json"
 hash = "c302f4304f9e843e2371a5ab849424ebdaed21f989ceb355f9e8f8421eec25d8"
+
+[[files]]
+file = "config/losttrinkets-common.toml"
+hash = "4beb29a3210340c45519d2fa58c5c6e92d699386f13adbb548ff34a0db303735"
 
 [[files]]
 file = "config/newvisualkeybing/keybind_profiles.json"
@@ -58,7 +70,7 @@ hash = "00bb54da4f1e980681768471593d1d60f2555bf8e7be9d0c3f4e3e199fc39b98"
 
 [[files]]
 file = "icon.png"
-hash = "ebf8850cb37a9c387ccc17d864a71e9be8facd641b8709e7c3508ec90b422b0d"
+hash = "94366965eeac6dddd2fcd942b91a873bca23fbc3009373ef83a077f244d1b610"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"
@@ -641,7 +653,7 @@ hash = "31c81e7601c632005b3030caa948794c92bfb68681d5d916a456e6070996a42b"
 
 [[files]]
 file = "resourcepacks/Ars Elixirum на русском.zip"
-hash = "2ccd1e049378919b761776a7907dfb2250ea7386582db05fdd4a3a40c43f9956"
+hash = "7025bb83681fcc9c8fc87113d17fd6834136f5d7ac5a138baae2dcf855a65b96"
 
 [[files]]
 file = "resourcepacks/Contractual на русском.zip"
@@ -652,6 +664,10 @@ file = "resourcepacks/Dungeons Dimensions - Nether на русском.zip"
 hash = "14435c252d2c8a118743cd6da93d76d6f7da8404ad673185541d917ac2ea1446"
 
 [[files]]
+file = "resourcepacks/Enchanted на русском.zip"
+hash = "1e50e6b2884ea46e076180b5b44d26cd90c6a8db9c8507d7ee4a759b62fcbfe1"
+
+[[files]]
 file = "resourcepacks/Enchanting Overhauled на русском.zip"
 hash = "e0fea419bd56862356f636b20fc7417b525a59e5f9ce8a26e33cdabca3381cde"
 
@@ -660,8 +676,20 @@ file = "resourcepacks/Enchantments Encore на русском.zip"
 hash = "d34277421f0adc625faa9c531addc028a972e6fbd9208f817bccebbef9157bb5"
 
 [[files]]
+file = "resourcepacks/Lavender на русском.zip"
+hash = "8a4748de5d49d69a28fc36c8651285a2151dc7800b3adb764a7443e3c2e54c67"
+
+[[files]]
 file = "resourcepacks/Lost Trinkets на русском.zip"
 hash = "9cec9575ac3e89f8409a3af05ed6d4ef86be6be36354ded2af1fdd08a6ff162e"
+
+[[files]]
+file = "resourcepacks/Modopedia на русском.zip"
+hash = "e7d131013634addd2103cb15a9a86979b9c7b5bb80f61d531bb7c2adf3ab35a4"
+
+[[files]]
+file = "resourcepacks/NewVisualKeybing на русском.zip"
+hash = "e1deac8f435afcda954042a48e2db33f116e4db7659995275d210cea02a73e0d"
 
 [[files]]
 file = "resourcepacks/Night Lights на русском.zip"
@@ -669,7 +697,7 @@ hash = "7e89803d750ecd8d344668a85a5629fce79c090f1fd4a483ebd459e9afef15fa"
 
 [[files]]
 file = "resourcepacks/Party Trick на русском.zip"
-hash = "0861ed54a8e27a2729c9b409ce5c0e1eab90c6af595c17ac3f78977d61bfa4ba"
+hash = "9af8cad3340d13bc0a6b063ca6a64b52ee6c4538f8ed8a2586ed0b32799d15c1"
 
 [[files]]
 file = "resourcepacks/Scriptor на русском.zip"
@@ -681,11 +709,15 @@ hash = "abb1a7d8440f604c612cb96435f7895788458375dae1cb1854b53c7ecc58d085"
 
 [[files]]
 file = "resourcepacks/Trickster Math Tricks на русском.zip"
-hash = "074ceb5079ee724db2220467c6b83e4bed458275ff484eb442bb00610ca745bb"
+hash = "eb009c3e9f083745e9ee8f7ff4ed9cd0f168bf44df90c8204981b2a10e0124ad"
+
+[[files]]
+file = "resourcepacks/Trickster Radial Hat Menu на русском.zip"
+hash = "361c4d28651fc1c2cb4c59d19d1dfc68d98cd8aa149b6cf80af2a8b0ba56cc2b"
 
 [[files]]
 file = "resourcepacks/Trickster на русском.zip"
-hash = "8e37d7ac56c78b5b54ee33196a6d0ac51f2ae7dcd230f72a5b63d61e38291aa2"
+hash = "654ccf0cb24f975f925abdd276ada4bb305dfec42610dc0443801282c0b73ffa"
 
 [[files]]
 file = "resourcepacks/Общий русификатор.zip"

@@ -1,0 +1,84 @@
+{
+  "display_name": "Ведьмовство преисподни",
+  "icon": "enchanted:altar",
+  "mode": "auto",
+  "auto_trigger": {
+    "mode": "any",
+    "triggers": [
+      {
+        "type": "dimension",
+        "id": "minecraft:the_nether"
+      }
+    ]
+  },
+  "mods": [
+    "enchanted"
+  ],
+  "items": [
+    {
+      "id": "minecraft:nether_wart",
+      "unlock_actions": [
+        "use",
+        "attack",
+        "equip",
+        "pickup",
+        "place",
+        "break",
+        "gui",
+        "recipe",
+        "trade",
+        "icon"
+      ]
+    }
+  ],
+  "mod_exceptions": [
+    "enchanted:rowan_sapling",
+    "enchanted:rowan_leaves",
+    "enchanted:rowan_log",
+    "enchanted:stripped_rowan_log",
+    "enchanted:rowan_planks",
+    "enchanted:rowan_stairs",
+    "enchanted:rowan_slab",
+    "enchanted:rowan_fence",
+    "enchanted:rowan_fence_gate",
+    "enchanted:rowan_button",
+    "enchanted:rowan_pressure_plate",
+    "enchanted:alder_sapling",
+    "enchanted:alder_leaves",
+    "enchanted:alder_log",
+    "enchanted:stripped_alder_log",
+    "enchanted:alder_planks",
+    "enchanted:alder_stairs",
+    "enchanted:alder_slab",
+    "enchanted:alder_fence",
+    "enchanted:alder_fence_gate",
+    "enchanted:alder_button",
+    "enchanted:alder_pressure_plate",
+    "enchanted:hawthorn_sapling",
+    "enchanted:hawthorn_leaves",
+    "enchanted:hawthorn_log",
+    "enchanted:stripped_hawthorn_log",
+    "enchanted:hawthorn_planks",
+    "enchanted:hawthorn_stairs",
+    "enchanted:hawthorn_slab",
+    "enchanted:hawthorn_fence",
+    "enchanted:hawthorn_fence_gate",
+    "enchanted:hawthorn_button",
+    "enchanted:hawthorn_pressure_plate",
+    "enchanted:belladonna_seeds",
+    "enchanted:belladonna_flower",
+    "enchanted:mandrake_seeds",
+    "enchanted:mandrake_root",
+    "enchanted:snowbell_seeds",
+    "enchanted:icy_needle",
+    "enchanted:wolfsbane_seeds",
+    "enchanted:wolfsbane_flower",
+    "enchanted:water_artichoke_seeds",
+    "enchanted:water_artichoke",
+    "enchanted:garlic",
+    "enchanted:rowan_berries"
+  ],
+  "recipes": [
+    "enchanted:art_of_witchcraft"
+  ]
+}
