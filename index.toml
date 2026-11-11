@@ -509,7 +509,7 @@ metafile = true
 
 [[files]]
 file = "mods/scriptor-voice-chat-integration.pw.toml"
-hash = "ff09ce5d67375f158b62532b40b99c2fb6bb9ef960e05ca5c9eee8d9f65c0e13"
+hash = "72de69bd9152f84338651338424c81728e10d16e9e03cb03dfc97e7b62662bcd"
 metafile = true
 
 [[files]]
@@ -721,4 +721,4 @@ hash = "ea8e1d3f1d31b7812529b8f30d09197f2146e2b210d572640e6c9a8d1c96a8fc"
 
 [[files]]
 file = "resourcepacks/Общий русификатор.zip"
-hash = "6c154840a11ae08489d286c60104098e66e76fb106bf39996276134f9ae4cb50"
+hash = "e2c662c1ad2644a1fdc4b1bd24ed9a0d49986831f3718f1c4ff58f54be862441"

@@ -1,8 +1,8 @@
 name = "Scriptor Voice Chat Integration"
-filename = "scriptor-voice-1.0.0.jar"
+filename = "scriptor-voice-1.0.1.jar"
 side = "both"
 
 [download]
-url = "https://gitlab.com/api/v4/projects/88766061/packages/generic/scriptor-voice/1.0.0/scriptor-voice-1.0.0.jar"
+url = "https://gitlab.com/api/v4/projects/88766061/packages/generic/scriptor-voice/1.0.1/scriptor-voice-1.0.1.jar"
 hash-format = "sha256"
-hash = "4db9a95e6ff66c7ceb7194d259db8802f20fefb5e177d86221a45430a1850d16"
+hash = "dc3f3c12c572ba688a764e8fea10a009dc1954b5ba1c038a877f774b79a6aac8"
