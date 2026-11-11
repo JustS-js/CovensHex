@@ -169,7 +169,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "44551285e33272061af094c3abb9bfcf7853a955bacec92699e0dd972356a00f"
+hash = "e6eb92bac1f7ad81e3881ad827524b05ddc1320b2ba8efa5df6933a2ace93a80"
 metafile = true
 
 [[files]]
@@ -615,6 +615,11 @@ metafile = true
 [[files]]
 file = "mods/voice-chat-interaction.pw.toml"
 hash = "49e0d115696502d893eaf3d83e88fb70829ee644cbd4abf0bcc0a1dd3f61d82f"
+metafile = true
+
+[[files]]
+file = "mods/worldborderfix.pw.toml"
+hash = "f39e10eb49690a4d39a301581154b35986870931106d51517e461618d9752108"
 metafile = true
 
 [[files]]
