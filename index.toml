@@ -664,7 +664,8 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "31c81e7601c632005b3030caa948794c92bfb68681d5d916a456e6070996a42b"
+hash = "b58657f38f4499e040276b396814983576568ade98e27122ae6ec25c73a1dd14"
+preserve = true
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/accessories_compat_layer/lang/ru_ru.json"
