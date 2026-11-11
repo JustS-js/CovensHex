@@ -1,0 +1,11 @@
+{
+    "block.gdb.golden_dandelion": "Золотой одуванчик",
+    "block.gdb.potted_golden_dandelion": "Золотой одуванчик в горшке",
+    "item.gdb.golden_dandelion": "Золотой одуванчик",
+    "item.gdb.potted_golden_dandelion": "Золотой одуванчик в горшке",
+    "modmenu.descriptionTranslation.gdb": "Добавляет золотой одуванчик в более ранние версии игры",
+    "modmenu.nameTranslation.gdb": "Возвращение золотого одуванчика",
+    "modmenu.summaryTranslation.gdb": "Добавляет золотой одуванчик в более ранние версии игры",
+    "subtitles.item.gdb.golden_dandelion.unuse": "Золотой одуванчик запускает старение",
+    "subtitles.item.gdb.golden_dandelion.use": "Золотой одуванчик останавливает старение"
+}

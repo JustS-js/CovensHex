@@ -1,0 +1,18 @@
+{
+    "message.voicechat.default_microphone": "Системный по умолчанию",
+    "message.voicechat.default_speaker": "Системный по умолчанию",
+    "message.voicechat.gain": "Усиление: %s",
+    "message.voicechat.gain.auto": "Авто",
+    "message.voicechat.gain.manual": "Вручную",
+    "message.voicechat.gain.manual.warning": "Пожалуйста, оставьте автоматическую регулировку усиления микрофона, чтобы вас слышали с одинаковой громкостью.",
+    "message.voicechat.microphone_gain.warning": "Усиление больше %s дБ может вызвать искажения звука и другие проблемы!",
+    "message.voicechat.native_error": "Некоторые модули не загрузились — возможно, ваша операционная система не поддерживается.",
+    "message.voicechat.onboarding.activation.voice": "%s автоматически включает микрофон, когда вы говорите.",
+    "message.voicechat.onboarding.voice.description": "Включите проверку микрофона и убедитесь, что слышите свой голос. Если не получается, выберите ручную голосовую активацию и настройте порог.",
+    "message.voicechat.onboarding.voice.title": "Настройка голосовой активации",
+    "message.voicechat.ping_received_attempt": "Ответ получен за %s мс после %s попыток",
+    "message.voicechat.test_speaker": "Нажмите, чтобы воспроизвести тестовый звук.",
+    "message.voicechat.voice_activation_detection": "Голосовая активация: %s",
+    "message.voicechat.voice_activation_detection.auto": "Авто",
+    "message.voicechat.voice_activation_detection.manual": "Вручную"
+}

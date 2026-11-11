@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:mystic_unguent"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:mystic_unguent"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Мистическая мазь",
+          "template": "modopedia:page/headered_text",
+          "text": "Мистическая мазь — любопытное снадобье, позволяющее ведьме придать мыслям физическую форму.\n\nВ основном она идёт на мистические ветви. Пить её не рекомендуется."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/mystic_unguent",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Мистическая мазь"
+}

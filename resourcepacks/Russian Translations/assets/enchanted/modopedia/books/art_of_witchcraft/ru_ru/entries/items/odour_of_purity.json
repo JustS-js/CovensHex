@@ -1,0 +1,41 @@
+{
+  "assigned_items": [
+    "enchanted:odour_of_purity"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:odour_of_purity"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Запах чистоты",
+          "template": "modopedia:page/headered_text",
+          "text": "Из боярышника можно получить сильное очищающее средство — запах чистоты. Он нужен для создания большинства чистых веществ.\n\nЭто дерево священно для богинь Айне и Бригиты."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:byproduct/odour_of_purity_hawthorn_sapling",
+              "template": "enchanted:page/byproduct"
+            },
+            {
+              "recipe": "enchanted:distilling/diamond_oil_of_vitriol",
+              "template": "enchanted:page/distillery"
+            },
+            {
+              "recipe": "enchanted:distilling/diamond_vapour_ghast_tear",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Запах чистоты"
+}

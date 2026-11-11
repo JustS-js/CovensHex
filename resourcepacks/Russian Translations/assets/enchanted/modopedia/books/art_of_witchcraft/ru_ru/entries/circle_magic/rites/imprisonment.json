@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:iron_bars"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Заточение",
+          "template": "modopedia:page/headered_text",
+          "text": "Создаёт огненную клетку, удерживающую монстров внутри круга.\n\nЭтот мощный барьер всё же не непреодолим: снаряды и телепортация проходят сквозь него."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:imprisonment",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Заточение"
+}

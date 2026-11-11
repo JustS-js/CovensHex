@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:exhale_of_the_horned_one"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:exhale_of_the_horned_one"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Выдох Рогатого",
+          "template": "modopedia:page/headered_text",
+          "text": "Дубовый Король, один из ликов Рогатого Бога, символизирует природу, охоту и круговорот жизни.\n\nДым дуба называют выдохом Рогатого Бога: он несёт часть его свойств."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:byproduct/exhale_of_the_horned_one_oak_sapling",
+              "template": "enchanted:page/byproduct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Выдох Рогатого"
+}

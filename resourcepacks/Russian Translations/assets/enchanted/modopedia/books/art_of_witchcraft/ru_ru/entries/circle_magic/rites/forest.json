@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:oak_sapling"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Лес",
+          "template": "modopedia:page/headered_text",
+          "text": "Выращивает вокруг круга море деревьев: лес появится даже в самых пустынных местах.\n\nВид деревьев определяет саженец, брошенный в круг."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:forest",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Лес"
+}

@@ -1,0 +1,51 @@
+{
+  "assigned_items": [
+    "enchanted:ember_moss"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:ember_moss"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Угольный мох",
+          "template": "modopedia:page/headered_text",
+          "text": "Угольный мох защищается необычным способом: он вспыхивает от малейшего касания. Чтобы сохранить его целым, собирайте ножницами."
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 60,
+          "multiblock": {
+            "type": "modopedia:dense",
+            "key": {
+              "S": {
+                "type": "modopedia:simple",
+                "states": [
+                  "enchanted:ember_moss"
+                ]
+              }
+            },
+            "pattern": [
+              [
+                "S"
+              ]
+            ]
+          },
+          "no_offsets": true,
+          "y": 70
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "result": "enchanted:ember_moss",
+          "template": "enchanted:page/mutagen"
+        }
+      ]
+    }
+  ],
+  "title": "Угольный мох"
+}

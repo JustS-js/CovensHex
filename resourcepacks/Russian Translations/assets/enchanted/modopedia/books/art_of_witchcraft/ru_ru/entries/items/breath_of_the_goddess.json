@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:breath_of_the_goddess"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:breath_of_the_goddess"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Дыхание Богини",
+          "template": "modopedia:page/headered_text",
+          "text": "За серебристый вид берёзу иногда зовут «Белой лесной девой» и связывают с богиней Бригитой.\n\nДым горящей берёзы обладает целебными свойствами."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:byproduct/breath_of_the_goddess_birch_sapling",
+              "template": "enchanted:page/byproduct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Дыхание Богини"
+}

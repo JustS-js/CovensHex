@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:tear_of_the_goddess"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:tear_of_the_goddess"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Слеза Богини",
+          "template": "modopedia:page/headered_text",
+          "text": "Лазурит — самоцвет, приносящий мудрость, правду, верность и честь.\n\nСила Белой Богини усиливает его действие."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:distilling/breath_of_the_goddess_lapis_lazuli",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Слеза Богини"
+}

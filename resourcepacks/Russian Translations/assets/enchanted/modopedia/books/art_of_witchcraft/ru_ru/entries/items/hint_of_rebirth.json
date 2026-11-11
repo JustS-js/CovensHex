@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:hint_of_rebirth"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:hint_of_rebirth"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Намёк на возрождение",
+          "template": "modopedia:page/headered_text",
+          "text": "Ель связывают с рождением божественного дитя. Она символ возрождения, защиты, стойкости и выносливости.\n\nНо дрова из неё всё равно хорошие."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:byproduct/hint_of_rebirth_spruce_sapling",
+              "template": "enchanted:page/byproduct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Намёк на возрождение"
+}

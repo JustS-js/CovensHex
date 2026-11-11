@@ -1,0 +1,30 @@
+{
+  "assigned_items": [
+    "enchanted:garlic"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:garlic"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Чеснок",
+          "template": "modopedia:page/headered_text",
+          "text": "Чеснок, или Allium sativum, — обычная еда во многих домах.\n\nГоворят, вампиры его не любят, но отпугивает ли он их на самом деле, неизвестно."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "block": "enchanted:garlic[age=4]",
+          "template": "modopedia:page/block",
+          "text": "$(b)Где взять:$(/b)\nВыпадает из высокой и низкой травы"
+        }
+      ]
+    }
+  ],
+  "title": "Чеснок"
+}

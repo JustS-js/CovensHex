@@ -1,0 +1,21 @@
+{
+  "display_on_front_page": false,
+  "entries": [
+    "herbology/mutations",
+    "items/mutandis",
+    "items/mutandis_extremis",
+    "blocks/rowan_sapling",
+    "blocks/hawthorn_sapling",
+    "blocks/alder_sapling",
+    "blocks/spanish_moss",
+    "blocks/glint_weed",
+    "blocks/ember_moss",
+    "blocks/blood_poppy"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:mutandis"
+  },
+  "landing_text": "Некоторые растения можно получить только мутацией, с помощью мутандиса или экстремального мутандиса.\n\nТакие растения описаны в этой главе.",
+  "title": "Мутировавшие растения"
+}

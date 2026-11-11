@@ -1,0 +1,35 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:circle_talisman"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Талисман",
+          "template": "modopedia:page/headered_text",
+          "text": "$(b)$(el:items/circle_talisman)Талисман круга$(/el)$(/b) легко поднимает и переносит глифы, экономя мел.\n\nСвязанный талисман применяется на земле, чтобы разместить хранимые глифы.\n\nПодходит для любых глифов."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "rite": "enchanted:bind_talisman",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:bind_talisman_charged",
+              "template": "enchanted:page/rite"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Талисман"
+}

@@ -1,0 +1,22 @@
+{
+    "gui.sophisticatedbackpacks.status.infinity_upgrade_only_admin_break": "Рюкзак с улучшением «Бесконечность» могут сломать только администраторы",
+    "gui.sophisticatedbackpacks.status.infinity_upgrade_only_admin_pickup": "Рюкзак с улучшением «Бесконечность» могут подобрать только администраторы",
+    "gui.sophisticatedbackpacks.upgrades.smithing": "Кузня",
+    "gui.sophisticatedbackpacks.upgrades.smithing.tooltip": "Кузнечный стол",
+    "item.sophisticatedbackpacks.advanced_jukebox_upgrade": "Улучшение «Продвинутый проигрыватель»",
+    "item.sophisticatedbackpacks.advanced_jukebox_upgrade.tooltip": "Переносной проигрыватель, вмещающий больше пластинок",
+    "item.sophisticatedbackpacks.infinity_upgrade": "Улучшение «Бесконечность» (админ)",
+    "item.sophisticatedbackpacks.infinity_upgrade.tooltip": "Делает все предметы в рюкзаке бесконечными",
+    "item.sophisticatedbackpacks.smithing_upgrade": "Улучшение «Кузнечный стол»",
+    "item.sophisticatedbackpacks.smithing_upgrade.tooltip": "Кузнечный стол во вкладке улучшения",
+    "item.sophisticatedbackpacks.stack_downgrade_tier_1": "Ухудшение «Переполнение Ур. 1»",
+    "item.sophisticatedbackpacks.stack_downgrade_tier_1.tooltip": "Делит количество стаков, хранимых в слоте, на 8",
+    "item.sophisticatedbackpacks.stack_downgrade_tier_2": "Ухудшение «Переполнение Ур. 2»",
+    "item.sophisticatedbackpacks.stack_downgrade_tier_2.tooltip": "Делит количество стаков, хранимых в слоте, на 16",
+    "item.sophisticatedbackpacks.stack_downgrade_tier_3": "Ухудшение «Переполнение Ур. 3»",
+    "item.sophisticatedbackpacks.stack_downgrade_tier_3.tooltip": "Делит количество стаков, хранимых в слоте, на 32",
+    "item.sophisticatedbackpacks.stack_upgrade_omega_tier": "Улучшение «Переполнение Ур. Омега»",
+    "item.sophisticatedbackpacks.stack_upgrade_omega_tier.tooltip": "Поднимает предел стака до 2 147 483 647",
+    "item.sophisticatedbackpacks.survival_infinity_upgrade": "Улучшение «Бесконечность» (выживание)",
+    "item.sophisticatedbackpacks.survival_infinity_upgrade.tooltip": "Делает все предметы в рюкзаке бесконечными"
+}

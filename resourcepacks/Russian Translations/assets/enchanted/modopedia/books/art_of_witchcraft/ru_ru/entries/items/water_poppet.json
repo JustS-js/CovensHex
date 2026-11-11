@@ -1,0 +1,43 @@
+{
+  "assigned_items": [
+    "enchanted:water_poppet",
+    "enchanted:infused_water_poppet",
+    "enchanted:sturdy_water_poppet"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:water_poppet"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Вода",
+          "template": "modopedia:page/headered_text",
+          "text": "Не даёт подопечному утонуть: он выживет с 1 единицей здоровья и получит 5 секунд $(b)$(t:Защищает от урона при утоплении)сопротивления утоплению$(/t)$(/b).\n\nНаполненная кукла вместо этого даёт 10 секунд водного дыхания."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:spinning/water_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/infused_water_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/sturdy_water_poppet",
+              "template": "enchanted:page/spinning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Вода"
+}

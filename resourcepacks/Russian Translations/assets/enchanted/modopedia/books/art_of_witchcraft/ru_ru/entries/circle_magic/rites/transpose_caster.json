@@ -1,0 +1,35 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:ender_pearl"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Перенос заклинателя",
+          "template": "modopedia:page/headered_text",
+          "text": "Телепортирует заклинателя к месту, записанному в $(b)$(el:circle_magic/rites/waystone)привязанном$(/el)$(/b) или $(b)$(el:circle_magic/rites/waystone_blooded)окровавленном$(/el)$(/b) путевом камне.\n\nАссоциация ведьм сообщает, что иногда части тела остаются на месте."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "rite": "enchanted:transpose_caster",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:transpose_caster_blooded",
+              "template": "enchanted:page/rite"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Перенос заклинателя"
+}

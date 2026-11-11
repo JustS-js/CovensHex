@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:ender_eye"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Неудача",
+          "template": "modopedia:page/headered_text",
+          "text": "Проклятие неудачи: цель время от времени получает вредные эффекты вроде слабости или утомления.\n\nСила и длительность эффектов растут с уровнем проклятия."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:curse_misfortune",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Неудача"
+}

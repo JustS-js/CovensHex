@@ -1,0 +1,10 @@
+{
+  "key.radial-hat.next_page": "Следующая страница",
+  "key.radial-hat.prev_page": "Предыдущая страница",
+  "key.radial-hat.open_menu": "Открыть радиальное меню шляпы",
+  "radial-hat.menu.hovered_slot": "Слот: %s",
+  "radial-hat.menu.hovered_item": "[%s]",
+  "radial-hat.menu.page": "(Страница %s/%s)",
+  "key.radial-hat.toggle_menu": "Переключить радиальное меню шляпы",
+  "key.categories.radial-hat": "Trickster (радиальное меню шляпы)"
+}

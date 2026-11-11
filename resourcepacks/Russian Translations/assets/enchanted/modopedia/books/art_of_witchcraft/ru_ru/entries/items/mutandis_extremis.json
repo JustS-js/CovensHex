@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:mutandis_extremis"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:mutandis_extremis"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Экстремальный мутандис",
+          "template": "modopedia:page/headered_text",
+          "text": "Экстремальный мутандис — усиленная форма $(b)$(el:items/mutandis)мутандиса$(/el)$(/b) с похожим действием.\n\nОн создаёт более сложные $(b)$(el:herbology/mutations)мутации$(/el)$(/b), например $(b)$(el:blocks/blood_poppy)кровавые маки$(/el)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/mutandis_extremis",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Экстремальный мутандис"
+}

@@ -1,0 +1,58 @@
+{
+  "assigned_items": [
+    "enchanted:altar"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:altar"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Создание алтаря",
+          "template": "modopedia:page/headered_text",
+          "text": "Чтобы построить алтарь, ведьма должна поставить $(b)шесть блоков алтаря$(/b) прямоугольной платформой."
+        },
+        {
+          "recipe": "enchanted:altar",
+          "template": "modopedia:recipe/crafting",
+          "y": 65
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Сила алтаря",
+          "template": "modopedia:page/headered_text",
+          "text": "Алтарь черпает силу из природы, прежде всего из растений вокруг. Разнообразие растений работает лучше, чем всего несколько видов."
+        },
+        {
+          "images": [
+            "enchanted:textures/gui/modopedia/altar.png"
+          ],
+          "template": "enchanted:framed_image",
+          "x": 10,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Улучшения",
+          "template": "modopedia:page/headered_text",
+          "text": "На алтарь можно ставить блоки, усиливающие его действие.\n\nУ улучшений есть $(b)тип$(/b): из одного типа учитывается только лучшее."
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 70,
+          "multiblock_id": "enchanted:altar",
+          "y": 70
+        }
+      ]
+    }
+  ],
+  "title": "Создание алтаря"
+}

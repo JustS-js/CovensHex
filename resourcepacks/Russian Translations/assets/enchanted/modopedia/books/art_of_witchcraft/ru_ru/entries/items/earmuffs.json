@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:earmuffs"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:earmuffs"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Наушники",
+          "template": "modopedia:page/headered_text",
+          "text": "Рядом с мандрагорами, баньши и другими громкими созданиями защита ушей необходима.\n\n$(b)Наушники$(/b) приглушают оглушительные звуки, делая их терпимыми."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:earmuffs",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Наушники"
+}

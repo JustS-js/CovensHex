@@ -1,0 +1,17 @@
+{
+  "children": [
+    "circle_magic/tutorial",
+    "circle_magic/binding",
+    "circle_magic/creature",
+    "circle_magic/curses",
+    "circle_magic/transposition",
+    "circle_magic/world"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:circle_talisman"
+  },
+  "landing_text": "Магия круга — это практика создания сложных магических явлений с помощью меловых кругов и фокусов.\n\nВ этой главе описаны её основы и известные ритуалы.",
+  "sort_num": 5,
+  "title": "Магия круга"
+}

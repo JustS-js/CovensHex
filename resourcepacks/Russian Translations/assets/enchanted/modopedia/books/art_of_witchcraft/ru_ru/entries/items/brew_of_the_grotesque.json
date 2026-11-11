@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:brew_of_the_grotesque"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:brew_of_the_grotesque"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Зелье гротеска",
+          "template": "modopedia:page/headered_text",
+          "text": "Выпивший это зелье становится неузнаваемо уродливым, и ближайшие мобы принимают его за своего.\n\nОно также служит основой большинства $(b)$(cl:circle_magic/curses)проклятий$(/el)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/brew_of_the_grotesque",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Зелье гротеска"
+}

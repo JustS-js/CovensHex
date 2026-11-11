@@ -1,0 +1,31 @@
+{
+  "assigned_items": [
+    "enchanted:water_artichoke",
+    "enchanted:water_artichoke_seeds"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:water_artichoke"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Водяной артишок",
+          "template": "modopedia:page/headered_text",
+          "text": "Этот подвид обычного артишока, или Cynara cardunculus, растёт только на стоячей воде.\n\nВ отличие от зелёного родственника он несъедобен: утоляет голод, но опустошает желудок."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "block": "enchanted:water_artichoke[age=4]",
+          "template": "modopedia:page/block",
+          "text": "$(b)Где взять:$(/b)\nВыпадает из высокой и низкой травы"
+        }
+      ]
+    }
+  ],
+  "title": "Водяной артишок"
+}

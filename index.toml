@@ -652,73 +652,1349 @@ file = "options.txt"
 hash = "31c81e7601c632005b3030caa948794c92bfb68681d5d916a456e6070996a42b"
 
 [[files]]
-file = "resourcepacks/Ars Elixirum на русском.zip"
-hash = "7025bb83681fcc9c8fc87113d17fd6834136f5d7ac5a138baae2dcf855a65b96"
+file = "resourcepacks/Russian Translations/assets/accessories_compat_layer/lang/ru_ru.json"
+hash = "86642862a216e8dca1b41481ca315ab63b27065f69e008c33105377d22e22735"
 
 [[files]]
-file = "resourcepacks/Contractual на русском.zip"
-hash = "536981f2e59b11e0e6ee97f60a483e2ecf04b0e738ffdc35a9965f76448ca09f"
+file = "resourcepacks/Russian Translations/assets/animalgarden_commonraven/lang/ru_ru.json"
+hash = "3cfd6d9e446a12033e050a24487e41204951b1bd47e5eb3a9d236d6451089352"
 
 [[files]]
-file = "resourcepacks/Dungeons Dimensions - Nether на русском.zip"
-hash = "14435c252d2c8a118743cd6da93d76d6f7da8404ad673185541d917ac2ea1446"
+file = "resourcepacks/Russian Translations/assets/animalgarden_owl/lang/ru_ru.json"
+hash = "14a46267f8c0f9b4b0464f803e581e46830f08d549f4012bf8cbec63cc3e6bc1"
 
 [[files]]
-file = "resourcepacks/Enchanted на русском.zip"
-hash = "1e50e6b2884ea46e076180b5b44d26cd90c6a8db9c8507d7ee4a759b62fcbfe1"
+file = "resourcepacks/Russian Translations/assets/biolith/lang/ru_ru.json"
+hash = "6dff88bcd43b553167e351831c879abd76ccee60a279de44ac3509f8413534b2"
 
 [[files]]
-file = "resourcepacks/Enchanting Overhauled на русском.zip"
-hash = "e0fea419bd56862356f636b20fc7417b525a59e5f9ce8a26e33cdabca3381cde"
+file = "resourcepacks/Russian Translations/assets/contractual/lang/ru_ru.json"
+hash = "bd4a789bdc34b4a2f4243576d648cb49b64db53427855888cad197d9bfb12ad8"
 
 [[files]]
-file = "resourcepacks/Enchantments Encore на русском.zip"
-hash = "d34277421f0adc625faa9c531addc028a972e6fbd9208f817bccebbef9157bb5"
+file = "resourcepacks/Russian Translations/assets/cpm/lang/ru_ru.json"
+hash = "84739759b8b0f37862a85686dd2cc20470ea2354c5313e2c7ccac2d38b620ec4"
 
 [[files]]
-file = "resourcepacks/Lavender на русском.zip"
-hash = "8a4748de5d49d69a28fc36c8651285a2151dc7800b3adb764a7443e3c2e54c67"
+file = "resourcepacks/Russian Translations/assets/cristellib/lang/ru_ru.json"
+hash = "f445e57fbb2e234eb433063b57bceca560bdbb839920d34d16559817e6fde67c"
 
 [[files]]
-file = "resourcepacks/Lost Trinkets на русском.zip"
-hash = "9cec9575ac3e89f8409a3af05ed6d4ef86be6be36354ded2af1fdd08a6ff162e"
+file = "resourcepacks/Russian Translations/assets/elixirum/lang/ru_ru.json"
+hash = "d2a980a2b88e4b81b60344fedaed2410aa847ee479b98b58214ba478b17b6871"
 
 [[files]]
-file = "resourcepacks/Modopedia на русском.zip"
-hash = "e7d131013634addd2103cb15a9a86979b9c7b5bb80f61d531bb7c2adf3ab35a4"
+file = "resourcepacks/Russian Translations/assets/enchanted/lang/ru_ru.json"
+hash = "c2f40f83c879d8cb5e4f96b181e550a31cd5f342f4b84e20641f30ddc22be100"
 
 [[files]]
-file = "resourcepacks/NewVisualKeybing на русском.zip"
-hash = "e1deac8f435afcda954042a48e2db33f116e4db7659995275d210cea02a73e0d"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/brewing.json"
+hash = "1f9c4c99493b581737e609e6f764d44685cde8439c335e6dc3d5dbe59cd39de1"
 
 [[files]]
-file = "resourcepacks/Night Lights на русском.zip"
-hash = "7e89803d750ecd8d344668a85a5629fce79c090f1fd4a483ebd459e9afef15fa"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/circle_magic.json"
+hash = "0120e6c54db76fff5619e1f66d3f61ff0ff5f0d5888555598d1b0a51e9ffa793"
 
 [[files]]
-file = "resourcepacks/Party Trick на русском.zip"
-hash = "489a02ef45d1850be03079394fea1aca161945a0ab8c7325890de85c24b48262"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/circle_magic/binding.json"
+hash = "29dbc9ead9e6e42e1cf4a940fc4fefd038449762e23ee8d493ba638e9007ff99"
 
 [[files]]
-file = "resourcepacks/Scriptor на русском.zip"
-hash = "4909f91adee16deb5302977206e62b36eb3479695ca8b8da82ae0070d63f27b9"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/circle_magic/creature.json"
+hash = "b6d6f84c6f161b56f7d5e103146c725b8c0748e9ac6ab3aceaf0f2c9f0000397"
 
 [[files]]
-file = "resourcepacks/Stellarity на русском.zip"
-hash = "abb1a7d8440f604c612cb96435f7895788458375dae1cb1854b53c7ecc58d085"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/circle_magic/curses.json"
+hash = "5c8d8c276e746d692cabcbc55a5cfc884b374b907f5f1b808530b3302f9d97e4"
 
 [[files]]
-file = "resourcepacks/Trickster Math Tricks на русском.zip"
-hash = "eb009c3e9f083745e9ee8f7ff4ed9cd0f168bf44df90c8204981b2a10e0124ad"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/circle_magic/transposition.json"
+hash = "8bcebc353039ffe321f2eb5c4e080be80103e2b705ad5cb0980c5efb7129e615"
 
 [[files]]
-file = "resourcepacks/Trickster Radial Hat Menu на русском.zip"
-hash = "361c4d28651fc1c2cb4c59d19d1dfc68d98cd8aa149b6cf80af2a8b0ba56cc2b"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/circle_magic/tutorial.json"
+hash = "1c05973dc242f9cfcdafc58ae81032e0109022eab6e19f8877bf7bb6d92d14af"
 
 [[files]]
-file = "resourcepacks/Trickster на русском.zip"
-hash = "ea8e1d3f1d31b7812529b8f30d09197f2146e2b210d572640e6c9a8d1c96a8fc"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/circle_magic/world.json"
+hash = "82289f82c665443d4d312926e1171d0ae5b365b0ebb7d7559109609192d65abf"
 
 [[files]]
-file = "resourcepacks/Общий русификатор.zip"
-hash = "e2c662c1ad2644a1fdc4b1bd24ed9a0d49986831f3718f1c4ff58f54be862441"
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/extraction.json"
+hash = "248e6007ee8c1db9669ccfadf4516237629fd203ebc90855809b65415eb970c3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/getting_started.json"
+hash = "c53cbc1afb88537d754c25b62116b74fb9e5b2bfc0444a2d748335335079a28f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/getting_started/altars.json"
+hash = "29f0a18fff4339c6066ee75da7b60c6b4c39ef2117b9c4dc3cc0083d1ca2ee7d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/herbology.json"
+hash = "eac696162dfd41f379a5f6a6a47712cfad808f7825c36375a5797bb861a5fd80"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/herbology/mutated_plants.json"
+hash = "8c5ce2abb1499aa65663c4f0d46ae6a82b4a57deb22674daaa57cfdb5cae9936"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/categories/poppetry.json"
+hash = "ada306531996411e41c5c9f0183073c24cc6f5438255bd51d019aef26e980d47"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/alder_sapling.json"
+hash = "1530d8ea6bc833745751703f80d15dd1e9d6f14d15b46a20f46689b36b47be62"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/altar.json"
+hash = "2f7e60cb64a3915e51d3ecd1afc4316d5c3806271407cafdcb97e12d0b876bda"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/belladonna.json"
+hash = "de4c748349d59c75631846c68135f23d380b598b9a5051025f5a2d3217e2d1da"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/blood_poppy.json"
+hash = "97291fae1159d526e75ce58a6270ff6aa9df3dbdc1e07d03f66841f0ede97424"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/distillery.json"
+hash = "77cba1ee0f722f593a501796112d0283ed31d6e59b944877657a3773a98b5f43"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/ember_moss.json"
+hash = "a4c10b9facccdf8c85ca2a90916411eedc87ef1fb9ff8d520e967bc57a0cc8de"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/garlic.json"
+hash = "cb633907bf338f12ff6bcfefafff25e718bd0afeb192edd0d16946273057c005"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/glint_weed.json"
+hash = "1c9df44908f4287763eec353a241143e2e5ba8f5c7494d342f32e68ada9f3429"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/hawthorn_sapling.json"
+hash = "4441a4f17ec6f9d56fd6a85cd4bd087b47261c590bbea7e7d04dbc08649002ad"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/kettle.json"
+hash = "8eb6c706edeb318f77b1dd2c84fae1e24dcb106dc89dad1404c30645a8e3acf2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/mandrake.json"
+hash = "0d568873497b888694f5b324f52802207015388b1c20d75ff1e38696e0ea8b36"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/poppet_shelf.json"
+hash = "28f9b0d6e0df4ecd4042ed4e9ad1d5389cd75e550e9fbc412e97cdc3b3e6742e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/rowan_sapling.json"
+hash = "1bf339f7d06974780a09571890042a8d8a5cc80ea15f807c49787f0c0e17acbd"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/snowbell.json"
+hash = "ebc30f5ba10d27a0987796333ce0de960a13b58e697b840ccb4489db45f398b8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/spanish_moss.json"
+hash = "858eda5bfe90c470bc0b90faef9d665b775bbe73636b201fac782260b738d49c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/spinning_wheel.json"
+hash = "ac9f70f6d3839d567ae07977f390d3f4132f7a6b982afd292a82bc68fdcc0375"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/water_artichoke.json"
+hash = "2a2722d718b9da55030c5f57e94374f7a375feecf5b47982cf84043059736c3e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/witch_cauldron.json"
+hash = "254990e3d25f7398fe3b4cc01e63c41622403cfc8216d698f555f459b0c9a5b5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/witch_oven.json"
+hash = "25eee377d7f2d6e81a8ce7325b657d65e1b7c754849f1c7252b8c45706fe6e9a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/blocks/wolfsbane.json"
+hash = "dd974fe3bd4193bb2ebd79f5f7cc8249f4350c36b598fa928d7e4f9f59dd079d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/brewing/brewing.json"
+hash = "d38120b82740ea595c061ce50a78abb1f3409748bd4dd597ce077b15156211f5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/curses/casting_curses.json"
+hash = "f9553f670781a83b0ac92b483c211624b295872b5c51fdcdf32dd16f8a2d1f9d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/bind_familiar.json"
+hash = "f5ce265dffb87cd85e39dace875249a6f4c79fe84a294f327bdf757853b9057e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/bind_talisman.json"
+hash = "b1895ae586887701a0491f48d9fb9d3aff401ac176d7c0a6a5b9f995839597e0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/blight.json"
+hash = "cbe3a408f7bf698463b877f4aa4e83b61561d43239b15d1d07daa06079064428"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/broiling.json"
+hash = "1c49c0f347ef52b8468e2e3e5b9a0798a9cbfdfd6170f694a55c2c068579fe4a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/charging_stone.json"
+hash = "26e3448335236634646a47de75e700ada37725974c3dbcfc919e3e94593787f8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/curse_clumsy.json"
+hash = "78424da51b82060ca0309e9791ff9603d09ef50dfe10ebac0d26312418eafd38"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/curse_misfortune.json"
+hash = "1312e52594d67a7735bf5b161d564db21f7d4841580ad59bd84c29e6c27b71d9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/curse_overheating.json"
+hash = "963c37c60b070941f7ba73c595dac6d121f7de72d9fed1086ce7f11e337ed9c1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/curse_sinking.json"
+hash = "de07fcabc9785532398de229cfe7c0a0b82f6b46801ff7e391c3295c9e347b00"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/fertility.json"
+hash = "73423125363c887f23c8d88b783b5ca5a4d81a96a875d5b9522158a754fece1f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/forest.json"
+hash = "d75faf8a18e7eccdf2655c5aaf91caf28aa745862e8ba3ea28c289462f8c9c4f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/imprisonment.json"
+hash = "08bbbb5b24b13a427de60dc989aa5b26ed6953fb921716d9f7e507d144276fa6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/infuse_broom.json"
+hash = "2ba86b7b79cd1666b25ff6d420f1b6fd45f0cae7694df60e6d369c413167f999"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/protection.json"
+hash = "38804fbd1330594ad02ce91cce5d9b932bd99c8c8c2d820cefd1eedc3b08e3f2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/protection_temporary.json"
+hash = "ca29a68faadebe47e6962e97f79fc2003fece8292b037cbbd6f549d9af22bfcf"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/remove_clumsy.json"
+hash = "aeecf9c6fbd721e8b635405e32c41f4c6de6bfa42f9a151fcd4326dd4038ed67"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/remove_misfortune.json"
+hash = "a715b95ee36fa92901fb26e6f6cac812ced50527c8f3a619ee214f87703156d2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/remove_overheating.json"
+hash = "56f7c9ff9b3f37bb8098073e52aa56008ca6e15a99bb667415da878295473b36"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/remove_sinking.json"
+hash = "fd5c3cdfaf740bbba9ee36206ec8c586ec6e154b416f5288dc6136415246c2a3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/sanctity.json"
+hash = "33a629b87a0bebebbe28a6ba56a842f985173f89325664cc5a71df3fdff483f9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/sky_wrath.json"
+hash = "76063f5c24626f863e2fa986b1b1c7c88cb84344d2a1d3dba781dd8874125ed7"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/summon_entity.json"
+hash = "0494e5e707f5f64de058ea2f1bd14eb63404bb2a9f94e1c1623f2d5c73edffcb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/summon_familiar.json"
+hash = "2f5b9257c3985d45125004ed8b69446aa50507442ff30b6e3430aa73dabea3ba"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/total_eclipse.json"
+hash = "2d69c696fcb0dc6aaa7552b939300981c32be3373915aa2f9e228719d10a3d4a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/transpose_caster.json"
+hash = "11f9feaffa32107a5e9961782371da8c755abbd25167d8b083f0aa6f0d77613d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/transpose_iron.json"
+hash = "e487c3b79cb67f9bd2ee68f741bd39da01172c1a6bdb4881a0b270530ba690d8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/waystone.json"
+hash = "71e0b6f520b799befdb6f1583caf40f4c22bf184c64b0da4642c058cc6808a01"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/rites/waystone_blooded.json"
+hash = "c29f3ccca8bead7038c67ee29eecbbff5772b3b3757cb776e4e33c91e28f74e0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/circle_magic/tutorial/performing_rites.json"
+hash = "b9cef495b8fc34f591a929d0ac9e461c6e98a9e8fdc8d13438369192c77b9a02"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/getting_started/chalice_upgrades.json"
+hash = "806fd89f59d084a396d28c205f00f665fbf67a326a034a5100548016e3227116"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/getting_started/skull_upgrades.json"
+hash = "0d2c16a0e2ff953f7d290c36d24c4eaf58e1a624bea1a81973433b12c03c68f3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/getting_started/torch_upgrades.json"
+hash = "dc86b057aa7198d8c552e90b974446a00192d8375b5245495d1d3eabaf9265ca"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/herbology/mutations.json"
+hash = "895da72613688814411a6a599243f97115f3219f6d5fadcb6b68a9822daf929f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/armour_poppet.json"
+hash = "d0a09c88bc22807d248ef0b135f936d2addb23a52e139e68555150191436eee3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/arthana.json"
+hash = "ae20a800b7473d1b980821f7255b58788aebe130fada2993f5a16f5bf3f077cd"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/attuned_stone.json"
+hash = "4da9f03426773223d2861640cc2838e1e8b59db2522eda973a4620d1e2a6f723"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/bone_needle.json"
+hash = "eab0716165b3c894c81b7da987ce5adaa3487facb2b606a8a658e5465b7d30e1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/breath_of_the_goddess.json"
+hash = "bb641607c8d6e0bf16e74601dd82f94127efbc65469a17a90922f0473c10394e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/brew_of_love.json"
+hash = "feb7b6c43a91d1c01ded60b9211b09ee9da0f290e26a9c330cc6f5aff1847e42"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/brew_of_sprouting.json"
+hash = "d76890d207473253155e92b20b23a1720a34cb2e25d7fd9884df5b8cf914a279"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/brew_of_the_depths.json"
+hash = "45a73800c181049aa8ba3d55a2a49a4b51fc8ed24d1571da17ecf130b5acdec1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/brew_of_the_grotesque.json"
+hash = "e0258915df2b3161fb47706eea3e4fd8222fbf02ea8934abcc1909d19a7e1230"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/broom.json"
+hash = "c140f2f2a429d4a277db54d8b245bae9e99107a381a479d1dee6f47a92fb150b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/circle_talisman.json"
+hash = "c6161df894382bf9e2927407419ae1fb6e1a2e1722625c1fbadae8c7e55eb544"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/clay_jar.json"
+hash = "af8ba417a95546e593ca5221970a02a38e7264e0e0784c6c496d79d55d172029"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/demonic_blood.json"
+hash = "d22403b91ed67db11aa777ed0b487717ce79c6bfd23b7557e8426e041350bbfa"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/diamond_vapour.json"
+hash = "7eb7b6b63ecf65b11376ed2ff73534cf269920cccc9ad111746915a65f16402d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/drop_of_luck.json"
+hash = "e0e5e0d5bcebb0f2532c92026fd40ba8986591163e538900a9c8311431979e3c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/earmuffs.json"
+hash = "1556d5890f2e4c712cda64a548da0a080026c34e49a6a5e6740294424cde3cbf"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/earth_poppet.json"
+hash = "6e9efbd5ac0b4c5ac4bb3d6ce31b645a33790b96ebc471a9d9ae1f58dab5792b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/ender_dew.json"
+hash = "c5aa48cadd3cfbe8f984406f1569e3ad01c5b1be5243da914d231192656287f9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/exhale_of_the_horned_one.json"
+hash = "4c85c463bea084e8488c83b2ae62a2a65396eada917bd09fe188a3b415cc4804"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/fire_poppet.json"
+hash = "32aeed3e3fafd10c8e51e12db58afaf49fee711145db1e08577268f249b65b30"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/flying_ointment.json"
+hash = "683efd81d938aa93b1a2512a4292a1413eebf34f1193d995ee81e9dc60450ba9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/foul_fume.json"
+hash = "eafe7f76d791036086b3a975937632930a22ec60444d14c8d22637c3c9553338"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/golden_chalk.json"
+hash = "8bd808565df7acd91bbd5c72df75928a75c120460092938f0738ce8a40a10c74"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/gypsum.json"
+hash = "46cd93255e109f2b4185cbaf0a74809bec7d5bc81def6f740ac399a3694c0f7b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/happenstance_oil.json"
+hash = "2cb0533820b5a661306b05986b8517df5f01b0a043304c41bf241a779a00fd64"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/hint_of_rebirth.json"
+hash = "88d2276b333a0c7702a4a074d8e5a9b732a1696fcc9d6bcf9f80205a04b48b31"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/hunger_poppet.json"
+hash = "d93b9c08011ed8cb126689fb7df87b4cb398b0472be4e36278e4ed9423d79985"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/infused_poppet.json"
+hash = "946e7fca9dc79c8de03be72ff5deeb530fda59be5050868c2733bbdba226fb30"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/magic_poppet.json"
+hash = "ba8594df1b128819b7077f8888e45a73d15953e069ffd7682b16c6735f64c1bb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/mutandis.json"
+hash = "6dd9a7e936bcb16e7ff92bfcb68befeb84d467d6abf4fbe772a017e7fa9efcd2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/mutandis_extremis.json"
+hash = "e20321e04b922026207cb8d6d9897b3eacb22dba7581abefc41643732f82d2d6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/mystic_unguent.json"
+hash = "541f5b08c34248ceb47bb693cb30cc28915b2a4312eec9abb80053a8467880ac"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/nether_chalk.json"
+hash = "389ce827b8a87767724df62a47ca5f2fe1b149612ef0e4ed6d1e3319b39d3107"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/odour_of_purity.json"
+hash = "569fc4342a15b46acac305678ffa3c4cdea251024bbe0fc3b91786734f1d6bb2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/oil_of_vitriol.json"
+hash = "172a0413ba6ed909250d40c51302253e662d67b12ccb98795c3c9c98b797e978"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/otherwhere_chalk.json"
+hash = "0117914ad6cfbd76c0a0d23c0fa74573566b04172bab764029babac74e3712a8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/poppet.json"
+hash = "be827ca4caf6a954d117f4e734b59cfecc480ee9c92bd8df2254e25f52234134"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/quicklime.json"
+hash = "10709eb6b3886298f7397f4fae69bad68c46c4479b92c0268e03416e93ebcb6f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/redstone_soup.json"
+hash = "1fcf9a3ba79d02f3a28749403eee1289f0eda5cf419b8d72a0f675cf8e0beba3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/reek_of_misfortune.json"
+hash = "df93627b28ed4c8bda70e5363d0fc615ded3972f1c390f78582132b028878c7e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/refined_evil.json"
+hash = "482bc5df3335a48e966959fb0fc04d02a9ed2447f70de632a58a86506a91666e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/ritual_chalk.json"
+hash = "4f20fca303924d5fc5f382dacb48933959cadbef6cb475fb5f9951100bdc3b8b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/soul_of_the_world.json"
+hash = "54eecff21124db03b331163df56bdacbeee71ac27bdf57e6a6445f54801379af"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/spirit_of_otherwhere.json"
+hash = "2844f299e4943a6af85111522ce8b2f1f5e0966dfc4324a8963e742480b3c23a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/sturdy_poppet.json"
+hash = "e43b880bf7a40aecfc2360c9c60ae08eb4eb12c38b769d772b9ac43121772e28"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/taglock_kit.json"
+hash = "fc054d1bd4e60f277237424f6836638d117cc31dc0bd2bef72e3424dcfb263fe"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/tear_of_the_goddess.json"
+hash = "1273b97dc27783144c9e2d2fa1cd512be2aad47116cf1f5214fd885329275860"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/tool_poppet.json"
+hash = "f3c48ebe77cf3e0919ff7396f5f62217dfb73a2c551e098f43814ecda267734b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/void_poppet.json"
+hash = "ca1e0aedc08d6f455fe429694aab504f62d1d01e30c21b6e73c7289a3fd8f4e4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/voodoo_poppet.json"
+hash = "94d1f14a85e8ad235af29813be2492af664d18f8d39b678f13822c413f1b367c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/voodoo_protection_poppet.json"
+hash = "6f1b860358f04af3f215639f8316a775311739fa2c75a68de707c94e1fd0ae4f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/water_poppet.json"
+hash = "535a19c1307b942c90ae6fbbf26eef91d390480abcb2a1adce1e1f6507472cd7"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/waystone.json"
+hash = "f6b61f8df62c8bd5a6aa9c6f7ae7ba2a6336f3ca4c4b1c5aee80fe8eff8a3a55"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/whiff_of_magic.json"
+hash = "248bd33a7f1f01d3536524fd25a48d8474e1174e3963bb74cc79ffea4ae0718b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanted/modopedia/books/art_of_witchcraft/ru_ru/entries/items/wood_ash.json"
+hash = "159c080e78323fdc2885309d5d2b715c93c28fe5c70d8886c41f6f260c8804d4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchantencore/lang/ru_ru.json"
+hash = "a0a0bc4b0fe70f87fddbb0c2037f44977dd99c193dacb2ca9ef01fafdcad2939"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/enchanting_overhauled/lang/ru_ru.json"
+hash = "50d22f7a06ca0046690b52766218f79721074dae9f382c02740b7f526d7379b9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/entityculling/lang/ru_ru.json"
+hash = "ddf85b6a9ec15e2032c4b4b72623b84bc0f740b403ea0b301c7ec80d395ae2bb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/fabric-data-attachment-api-v1/lang/ru_ru.json"
+hash = "93075c7428cc83a664b6648f9197cb2f86873b49c67ff3b72689ccc3203e5919"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/farmersdelight/lang/ru_ru.json"
+hash = "83b98bc091875ae1500f23ba52f951a09b3b771e7fb5ec363e238c86278c81cd"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/foundation/lang/ru_ru.json"
+hash = "47273a7c7c419a20ad9b44e726e901e7f48412ce3794d575075c57128916bb99"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/furniture/lang/ru_ru.json"
+hash = "2b3b633236ac7e2ffaa9c67179edc2ddbb5d34c743bbff3d00a7336fc0a6cddd"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/galosphere/lang/ru_ru.json"
+hash = "940438648374d8c73fc4a42d8d3ed8f202eadd743a105ad9c5213c5eecc1784b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/gdb/lang/ru_ru.json"
+hash = "f6ac88c7d244e37a7f001facf99a37ec419a608a17bded3aa3788b0738abbcbe"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/golemoverhaul/lang/ru_ru.json"
+hash = "99c52307fef83ba51b673807cd895a169ffe030f867d2db0cde5aeb036b0a0ae"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/historystages/lang/ru_ru.json"
+hash = "abb53bee8c16639c2ca36da0b9d0971711db78e5f1c07e8bd720839d026247af"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/immersive_gateways/lang/ru_ru.json"
+hash = "c523064561070b4cbac953ef2936afb4798ca3c90016f32641fb5febbdd5999d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/inline/lang/ru_ru.json"
+hash = "9c8c763e63e4b71a3f8de403fadfd6485a823e2dae1bd6a92b38769dc58d03ee"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/jade/lang/ru_ru.json"
+hash = "d043c5d37de07e56e30f2762abab8e60418bbd5747b8b266116db658bfaf08e1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/jeed/lang/ru_ru.json"
+hash = "7b10865af7ef7d2e2a7db9075fcebabc8c07565b66cc87a1b4bf6c0216d41a29"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/jei/lang/ru_ru.json"
+hash = "03425f2e4fc22fa424fd613ea0953348acfc752607bd1c310271534040242d2a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lavender/lang/ru_ru.json"
+hash = "5153326c42fdf0d462e1c468d9033c2ff504c9f73b40c499e2634000b4698873"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lootr/lang/ru_ru.json"
+hash = "31860298c17ad3ff8bdc3e0509a4aeaf3ccac83dfb6686a3a97eaffb23f82e6a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/losttrinkets/lang/ru_ru.json"
+hash = "aa5c4191787f2e69c098eebb70c4e832badea14c61e4ec3a89f90971b178ab30"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/mcd_d_nether/lang/ru_ru.json"
+hash = "27f05b20af224aff12af522eec7dbb4294b532aea99fcc8c9c82b5311252199b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/minecraft/font/alt.json"
+hash = "c0287481edc5affafd356a8112fc3ce1e6ad36dda4dc58d9669f203562394018"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/minecraft/lang/ru_ru.json"
+hash = "b57140621a4d2643a5b33b4e2d2670f29cc7efa696cf87a4f8ad461b57d8d124"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/modernfix/lang/ru_ru.json"
+hash = "6322fd464ed4c47d9741313c2089b4f94d43af2566f9f1f12c5482edfdca7d36"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/modmenu/lang/ru_ru.json"
+hash = "86e2a8322686f7f67848d95deab066139c2a2369a548acabd67472c143b9f946"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/modopedia/lang/ru_ru.json"
+hash = "059c62c51c299bb6b14fc21f1f0936a408f16a58116a152ce28df04f175c06af"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/naturalist/lang/ru_ru.json"
+hash = "200beba8844a1276bf0881df50ae2dafab44e25d85d8190d437e10486c78b8cb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/natures_delight/lang/ru_ru.json"
+hash = "2f906060ffaf492d92f52b25c5d2f47b2447b791f44c8bd0cd9f9d9c66887257"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/natures_spirit/lang/ru_ru.json"
+hash = "3e133abf116ecca629c5a1d0e288d1400bedaa7f01a727fdfb7b85e4f7506daa"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/newvisualkeybing/lang/ru_ru.json"
+hash = "64947fcfc124469c2ae0ed9289dee28619a8492dc4cab21c4dc52333f1502710"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/nightlights/lang/ru_ru.json"
+hash = "0cfb3615079d12e285a91e7216a33e7baa2f954c1de82e27a5b5a718e45c529a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/nochatreports/lang/ru_ru.json"
+hash = "090d2240a51c0c6c4de508f1cea84dda97145d85b97e2b78de0554640bfa5e08"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lang/ru_ru.json"
+hash = "f4b2674ba4d04996888149afb311dabaaad3452ab353d3dc803b0f3d9bb27396"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/guidebook/ru_ru/colors.md"
+hash = "dc39ca6759d59cd0cb2f125b4381365f376db43ebeadf86324e2a8c23cadefea"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/guidebook/ru_ru/cracked_quartz_knot.md"
+hash = "235af338f42b3e2ff65f2cb102c8707e1c2daf3a7849f171cddef7857dcabff7"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/guidebook/ru_ru/decorative_entity.md"
+hash = "4497b4d7dab854984a8350e8e0d83639cf2b884bd6fc03784911721ff3d30761"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/guidebook/ru_ru/entity.md"
+hash = "af799d9814da11e371ae3ec9460f12abe52df49d3d8e124973a61a77cf5ee9a9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/guidebook/ru_ru/sounds.md"
+hash = "35d71cf5eae01bf1a77ea54cfd361a34d2d1b556f642a24fc5d86c08d51f02b8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/guidebook/ru_ru/triggers.md"
+hash = "53126844164c05f83553d1d73408021b2cbbb91ab1201b62ffce2d62b57f2e53"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/guidebook/ru_ru/variants.md"
+hash = "c861b989ffb2ccde7135f27d7a920c2b244106e4e51b17c1b7237c8731d8e381"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/patchouli/lang/ru_ru.json"
+hash = "e7a987d26aca9ef65aa2994e4a09abc53edbf339ca34d1c4c62f7837242105c9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/radial-hat/lang/ru_ru.json"
+hash = "7b4a296fd392501d4791094a2a223f9ebee1eb5ddf9c41b8dac3c978c5f0dda1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/reliable_recipes/lang/ru_ru.json"
+hash = "babdc5700d3d1b8a791311dfd63b01728ce01477f20ec7ec880140cabeff7b39"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/ribbits/lang/ru_ru.json"
+hash = "b489eaeba6bcc74a9df703a8a7bc2c44d74647937ff23fb63ee181eec51aa393"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/rightclickharvest/lang/ru_ru.json"
+hash = "d6c2d3fd75ed34af36af5a2b5c58c392e40f429d1242379b0c274ba1c09c004b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/roomfortwo/lang/ru_ru.json"
+hash = "4404d904d07603057b21b14ab950a011455fa53cac7e137d6fa12a65fd92d5aa"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/lang/ru_ru.json"
+hash = "336e3e577bd722b92637d22056cb56898e0658867031a8cbd1c813caad8d6047"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/artifacts.md"
+hash = "3756b2a5ae75374aa48698647481e7caa7597430f870c86836236fa9b5415eef"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/engravings.md"
+hash = "95c8e60b93c1458f017692825c37b0b3ba7504d3cdb490c957bc9c600f5f579a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/item_inscription.md"
+hash = "916251ca9a9f523e13c0b58d5b1c4fc8f48b8357b0c2575d754a5c8ff4476299"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/lecterns/casting_crystals.md"
+hash = "ed5bcf9b308151005144f4a0390ad81865deb351205b2259b60eefa5ff76b370"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/lecterns/lecterns.md"
+hash = "09401ef4242b3802347a5c87158ec2df114a760672a66f43b504e2f5eb745c47"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/scrolls.md"
+hash = "c2c6131e062590103faa2bf7a3ed3c71a18f5a8b0026794e5452bdeb99c7e54c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/tome_casting.md"
+hash = "ac99c64a51484173b745bb46a23c6f0b72a0a200fb46a74a46c2dbcf2f2bf644"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/verbal_casting.md"
+hash = "3a04673b1356216aaf3e20dbf838ced9f90decf8a2a582a28bed05b839120ef8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/casting/writing_tomes.md"
+hash = "08027a4774e01ab84e36a3ea4537382f374e0c6999811d1548eda1264724aeea"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/dictionary.md"
+hash = "2ed776ea79778498d1088661faf27d41f380ddc54a2195d6a224882285f22d8c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/effects/hoarse.md"
+hash = "db8cd83827d762ec62c9f02cf7747a33dba753825e8e03aaf5055cd171fb1279"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/effects/mute.md"
+hash = "e23c803979fb8aee90d2706f3e0d68e72aa1e52846c507a41e053dbee2754aeb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/effects/phasing.md"
+hash = "d60758fed1529f6550d9c10c34129ef02734cc52f5fbda3a4c603ad6d445c307"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/effects/silver_tongue.md"
+hash = "9de29caadea0d471fb97f7e8c16f30eaa5e1872e0215966ce26648cb5cf0e019"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/effects/wild_phasing.md"
+hash = "29c7480bbdfd62b2b7fe82a91db3365b88795cc39cd3e63af113373231221e1e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/oddities/entity_casting.md"
+hash = "c7d52c62b627e58bd47abb91c74753c6f0a0457d01cbf770305e07d3f8a5d1ed"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/oddities/nominomist.md"
+hash = "db8a594e9f08be1e7aef83361df41af1fb7a117cfe08e79082b56be86f407a9b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/oddities/obfuscation.md"
+hash = "bbee2ae574b22af12f236ac082bd237cbed23ea5b174e247a43c463b6e10a23f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/tools/book_of_books.md"
+hash = "d81a3ac363dd8c1d82b758b250e68b2709bec7fe139b0813702b9602c8016c2e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/tools/identify_scroll.md"
+hash = "c748106ee3552609abe4622dd5ff1f958832ae4309ef16ebbf08fd0a6e4e2124"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/tools/redirect_crystal.md"
+hash = "d4a14ae319292fec37b188a563130342bb1d4ed9e1fe7ad0723c60b546177ff0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/tools/scriptionary.md"
+hash = "af31fcb75688b4d958a250e2ac85ccc5dcf32ef6baa1704abb8ce0c95b0ce891"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/scriptor/unfocused/markdown/ru_ru/tools/writing_desk.md"
+hash = "27b386af3c6823172585df0e461ace9eb23cf71964391d536914084dc9b62343"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/sodium-extra/lang/ru_ru.json"
+hash = "98c3d040147b8be8a3ca911c96b12b2fb8191f1cf67cae23d730efc738b47075"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/sodium/lang/ru_ru.json"
+hash = "adbe6ef9a0f5a75fe55f0548d3e7ac68ef22775957f23df0e6923ebea049da1f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/sophisticatedbackpacks/lang/ru_ru.json"
+hash = "e829ec7ac4a485b2d378f14d83a4f938a13e8b926fdd31e354f8b4d520986fe4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/sophisticatedcore/lang/ru_ru.json"
+hash = "92ecfa12b848a9544b6cb4cc7abda01ef5bcaa5d5e919df26c9839d6c9a865eb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/sophisticatedstorage/lang/ru_ru.json"
+hash = "fdc5bad68ee3ddd4e5ec6d88a268543f8c0bd8d692bddbcf15bfc98e95637adf"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/stellarity/lang/ru_ru.json"
+hash = "f7ed1b17179d11c4f4b89a0344148ecf209ed3c042b8d5f7ce945e26dda563db"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/terraform/lang/ru_ru.json"
+hash = "b12131573d0b44a4154f0065be9ec0951cde77a89fb7df2d9b8356299ea0e42b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trender/lang/ru_ru.json"
+hash = "c58d87035ffa81130dee033bc50dc9e7685892de644b31533faaf8cf87ee1bce"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lang/ru_ru.json"
+hash = "78d9dd96c17ad689991ee3d05ef2a246791085b3023233fb2fecfc5346530b57"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/categories/guidebook/ru_ru/math-tricks.md"
+hash = "234fed162904bfcf5ccf79d7e411672e5b2b2fe4ee4e770b5b20a6265ccc2eec"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/entries/guidebook/ru_ru/distortions/caster.md"
+hash = "2e74173b82e67a049699ede8d61014763fbaf325d8c3eb0c0256cdd31fc2870a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/entries/guidebook/ru_ru/distortions/constants.md"
+hash = "64a7e48f1b9e641691e2f695577e2caa7afd55fb16035e3e523efb52f5e2acbb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/entries/guidebook/ru_ru/distortions/entity.md"
+hash = "9f99d3f5f537cd0d5ee9999c118fa061bb7249884e0a46a7e1a01b3860c6fc55"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/entries/guidebook/ru_ru/distortions/quaternions.md"
+hash = "0b10195bddc7e8a668be18592c1bc321deef6d4b32119f9e99f3225bba8c592c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/entries/guidebook/ru_ru/math-tricks.md"
+hash = "de363e66208f7919c987a81205c866315eb03fcbe5a082f5fc2973863410134b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/entries/guidebook/ru_ru/quaternions.md"
+hash = "55f1998bdc15921cd754e773e99749860261d790e89bea675d0e90849dca46f4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lang/ru_ru.json"
+hash = "edaf273e5c61d669de1086b1d2950de33a90274bbfdff94d778b4026679caab2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/concepts.md"
+hash = "a7532ea5b38312e6b5a522cd1899b2ef95c627f71283fe80217bf881daf1a873"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/delusions_ingresses.md"
+hash = "5d49b3d9f2e1623b33afd7936eff649f31a9ae7ac5eb117ccbfdba649af4de82"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/distortions.md"
+hash = "e27487061ce115d2bb9ffba457918393f355dc5c42a14130a33c11729e3f2882"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/infrastructure.md"
+hash = "ca1b01057baf9e9e05473eeb4bfc82d664ef9070a715f6c55455be99d1cd2fa0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/items.md"
+hash = "070d04ece98cac07f201753931a68777adba855b74f04d3d213b62a22a2701d1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/mana.md"
+hash = "11609815bb2e1f58db1ec18d1ae92e09068145af7392e1420692b90df485f1f8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/mana_types.md"
+hash = "4295298a38a8b2f3c60dff2395ca9366f9d474bf923b576d905c1cb83f8ab815"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/ploys.md"
+hash = "04990b775c6d3ee6bc9ef2c58b799d4717301e4235ad908e99ba705c21a24767"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/tricks.md"
+hash = "ebdecf9e55b49cd7f39760a5131a71cc2a10a9b99ac3980ddb5074cbc6bcc2ef"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/tutorials.md"
+hash = "00eca79e00bdba5364549b2ed242aee6113e796038febaef48c72499c37958a0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/writing_casting.md"
+hash = "5ab81a44f1ce4465b3c1101b111b04bea3522b39d0e1483d223584c6473b9945"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/fragment_decay.md"
+hash = "c4f4e618aae1e1e8d3df282d4876cc8d8fdb06e42ad15e734b9cd880740d03f5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/macro.md"
+hash = "336d3734759fee3b767293d1c526b697e4fc28ec056d7ecb8404319849ac4682"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/mana.md"
+hash = "6b2ca2ed15c55bdc4b5efe05b334ac37507a6788eee5b58f5666e8a8c80da4eb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/multi_tick.md"
+hash = "84de3ba55ba65d7b97739095082d8f275505ce688a34673e7a659949628787c1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/reading_fragments.md"
+hash = "87175d877a3ef845b549d3596443c10f7a36b18b3af953845f00e61eed6f4c29"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/signatures.md"
+hash = "b397803a91d065b8424bb59365ac9f9823bc925a3368183e071413e38c00ebab"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/trace.md"
+hash = "826e0d3789352b5ec4adab999db98698d3485c88a17a55121c390a6b6b8ffcae"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/tricks_explanation.md"
+hash = "39133869b8e7072395de6c17a1cdbfcedc9c3c33ffe7e41f14fb93400c76226b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/concepts/trigger_items.md"
+hash = "6e9995381cbc94ec99855b3a156dd66584ba9d7a4c1ffa5fd362f68fa861498b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/constants.md"
+hash = "e4ae8c0bfb9e9ccf6a7c4d4491fa38c964c85020cbe1a77b5a8e5fc84e18d3ca"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/arguments.md"
+hash = "3fe9453a150f7cbc1a8cc3094f0991be05cd0be5b92ad117c0caf6703e662023"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/block.md"
+hash = "1960f242894a75825ba3ed23e4ebcfa21dc9589e706913d2fb7d6af6cf6e386f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/caster_tricks.md"
+hash = "eae7137cdc346a894db2c6ee342ad7a0fb022dedcd6fbfcf266ec12d3c55590e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/colors.md"
+hash = "5cd97d18944b91797aea8eb4e8058caa8dc41d60932cb6447d03e732bb8596ca"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/entity.md"
+hash = "2bb2fef6ffd2dfa534cad1a8342d08da705b0f8a87a1336827db1ac2360f0a26"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/entity_locating.md"
+hash = "2f9f1b7b1bec44f23c9acbe3793037dfd6e024f21f406b4caf7e3a27322a530b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/inventory.md"
+hash = "460f9ff079c5cf0a0f8ce1c203df3ab49b8aaa0a6fa2294e73f133d253470ae3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/mana.md"
+hash = "2df234d2bd5ff185d3935143013737187257a7d3d90f758ff12513395ff6743c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/delusions_ingresses/raycast.md"
+hash = "c76ef5362654aa785d7a8a16063f0f85f719863208ccc6d26382c7746f4f6da4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/arithmetic.md"
+hash = "fdd54009270309b6769ab9159bd1f6b62b2f03e448cba0d03dc5578fd43b0b74"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/boolean.md"
+hash = "a811152d0efd7d0a78f363e6e52adeb54dc48d306c4d159d6f44812091bc6bd6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/inventory.md"
+hash = "36b4d84c73b284762cb508ee587fb3a31dd726f600a576ea0c16c16522e6d4a1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/item.md"
+hash = "287f42812824934135256b370ff90b542d87e49f1eaa4ba4a9a5c64734366547"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/list.md"
+hash = "8d1f585d76897e15b41b2a323b0107850094a4490592206dcedfe04e7be87a5a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/map.md"
+hash = "fa38d106c1c07c8ef815287ab0fc756cf550dbc9fd68974894f78cc17b95b6a2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/misc.md"
+hash = "71dca13ed0fa3a559c09162f1824184ff3de59781c4822213a55312d43dfe2ad"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/tree.md"
+hash = "d7e766ede0a80fafec0e0b11b373ccec92b082e36fdacc5c76d9d2dc6a05077b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/distortions/vector.md"
+hash = "454aef561cf13d252cf0d0eadd1c2dd85a595d66a10768ef2b722742c0e8e3ff"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/editing.md"
+hash = "f1dc32562615c5cf7d25e867a792f9034d22f7d91d8af2171b1d3fab793fc854"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/intro.md"
+hash = "a57a0e3f02b58e58868d8afe7efb25d8ce8651b80a6a5053055ae6425ee31752"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/color_block.md"
+hash = "35ff9e5ece53737f94d8e1698df76e35369c164f7d50d8ec6da70a4fd7acc685"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/inactive_spawner_spell_core.md"
+hash = "a3414d0473b8b403514e38a22e990cf43af45b697d64d4082c5425ad225043b8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/modular_spell_construct.md"
+hash = "72de2106b688d3db0dd2956055f47c6515c309711d1b513af3131304e1e9a5dd"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/ominous_spell_core.md"
+hash = "2625b5aba0ff735827bc61782f3f45daed3ba7f38ae9706c8143ad704e70245c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/rusted_spell_core.md"
+hash = "eea954728e8fb78f85f006caf9351d592f1393c7cfe09628a107f53c61336d6e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/spawner_hint.md"
+hash = "7a3cdd6ca37012a9313bb0ca15269d94cf6e00deac9140dfc51211a16946c7f5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/spawner_spell_core.md"
+hash = "75e142727d60b4e028c5ffa1a27223442c3348f463c7d2d15848aa820d6bc39e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/spell_construct.md"
+hash = "af21debf23385f36baba9ede3d988d3e33ea30bb0dbd744a41b36a02dcf9cf61"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/spell_core.md"
+hash = "3e907d522e878510e1170308ad15917632b18bd9e3909d727e4b59530f3c35e3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/spell_resonator.md"
+hash = "9c4964c4a115d71809c4d8c830b6d749911156bf3541d156fd04ac6c46789292"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/infrastructure/trial_chamber_hint.md"
+hash = "6af0ec97e0210dc7dc8e9a5e48f804306ff34f24014bdb562ffb17bc113f800d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/astral_hint.md"
+hash = "3955848abfe47173a840ead75cf06324e5733c29d2934613b8d9cf1460b1b9c9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/astral_knot.md"
+hash = "9686c19ca723e18594401b20f704e62d059aa671f2abedab0cb424bf542dbadc"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/charging_array.md"
+hash = "17bc202fbff38f57f39e332cb2ce7a5eccf65242542617f69a7b83c655f4cdb8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/charging_belt.md"
+hash = "c63ac56f5db3731ca90fb2b92a26b225e50146250230d19da830e9296b59d872"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/cracked_amethyst_knot.md"
+hash = "602b1c4a8b233e02ebb0e009f644d81d1792be7b3dc0c0a6c3c06526b3619c0f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/cracked_astral_knot.md"
+hash = "3c4b1c28820e8e885154a252e3879b6f4611ee48ef7d32594777a6ae5fb01f86"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/cracked_echo_knot.md"
+hash = "c78e4a24d7319b3b4c3e36dd27edc07eee331672342bd5b1701f7ceb4cdeb000"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/cracked_knots.md"
+hash = "5754b090b365315ecacbe8ddfa3b162e252d806f7452f042b96be8e4033cede9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/cracked_prismatic_knot.md"
+hash = "fde0bb3f074544cc918cb82704e89fc1cfbf3fc7170cffe025436a43a482bbca"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/cracked_quartz_knot.md"
+hash = "fb81e856adc83d4bbe299cc584d07ad341de97c740f90738e84477940d30f113"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/echo_knot.md"
+hash = "87edb7fb58088b4489df206fb98d11e742fd76ab0a6b5be4570e80b14b4a5a8b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/esoteric_mana.md"
+hash = "abb8a2ec0141b072883251a7b6ef1194d66f98431c3fcd820ea55b780b19573a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/feyflower.md"
+hash = "3902f0c88b2ee782458cbabe1d24ff77b6f3a7958671352099c90e4aedd94e1b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/knots.md"
+hash = "3fda5d6e6bd2c12af5c8b86504b5ef890709b1a8d09674cdfa865186859adb26"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/prismarine_hint.md"
+hash = "cc35f521df42d967a9cd4b43d40e28a59b9225197bb4169755e5121eac9b0e94"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/prismatic_knot.md"
+hash = "4c686a014a32f014e764eccd76fbc5ca8d0453e51654d7f5765fdcf24e51fb8d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/mana/quartz_knot.md"
+hash = "92142f2adf59e2456dc639e41b4e5ca82a168768ad0f59e1db99eff6914e67d9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/leash_and_collar.md"
+hash = "0bb88cb64c7f174d467af8f938a1a740f21bb30bafcd6c786bc482c4eb794973"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/mirror_of_evaluation.md"
+hash = "2b268fcc8312a90f0669a240c9440ac78bab8a995afc47506759305a423ae03d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/ring.md"
+hash = "d3a9729bd0711bf047eb4025f6265d9c4358887b22008d5510f737c7055b7b78"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/scroll_and_quill.md"
+hash = "3b2dd1601b2722e920f3b008ed95d40814a7c789820ed5f583535e41b2235e1e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/scroll_shelf.md"
+hash = "acf04783e99bc626b77275b357a9faa84d2c36cda0d5bce01ad10298a26cfd33"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/scryglasses.md"
+hash = "d9c17e0c6fbe34f4e0f73ac95138f4563968eb5b776f308c8e674161f084252b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/top_hat.md"
+hash = "89128107546ebf3f921a403635b0a5efebb938d330087921b466cb6c7717b2f6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/torment_on_a_chain.md"
+hash = "3d6fdcdcb815450e3ef8f01b63be1034eb3364f1c7e5972b4dc8cd6bdd8f605a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/items/writing_casting/wand.md"
+hash = "34b7c5661724088e2c119e51a72b2ae4bc3372c437f7f8db486ae84224c60d50"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/landing_page.md"
+hash = "a20072685704416e367a08d08b604a87438aec1d0aba4a756adefcaf591b1e75"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/mana_types/color_mana.md"
+hash = "2acd39b6d08148a95ac588d22f81c882a025cb567223f46ec8765fb2f14fd13d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/mana_types/impotent_mana.md"
+hash = "307e1e962017cb5d07869fb86fda95731725d5aa615cc8ec1b98088e96f7c0f5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/mana_types/mana_types.md"
+hash = "b4acf89794e14bf2e1d4e426e78bf82e74d49969d05856857a6ce97065a1f510"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/mana_types/storm_mana.md"
+hash = "21a5bf63e7e4e3ef0809cf9af70ead85e4f71783ccb8da3c1aebe8943e49111b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/block.md"
+hash = "06fa89d77575bce3fbd8f4f998007fb063bbd067850561924ffcc05f1a467f2e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/entity.md"
+hash = "8a7b7402a7a7db372032b8094b71a21e2095c7ad93e6bddddb703582e7821768"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/flecks.md"
+hash = "9824251c31087d70c7c67e385d935ba04cc4b6d76b040a18f4cc4323604414c5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/inventory.md"
+hash = "ca3a842bc202e83128feb6d6a9d9464800ad7b4159ea056a19f3dc7d95585a77"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/mana.md"
+hash = "38b189a2d703042dd1e0f5149d78edc27407744149d6cfa15d782daedf06f26d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/mana_generation.md"
+hash = "e585bbc0ad41b0cb28862298825c6b6d0cf5f81e6bb3e34f697c3c76b00f6714"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/message.md"
+hash = "2154ecd212947ff8ca0fc2793129580e561f55d62c4221505f44845ac1c8ae45"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/misc.md"
+hash = "2dee0a665b28374e43254f58e79d4beb9ae3916615a13faffaf5b552ac041268"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/particle.md"
+hash = "0ea2ff63f92056e2059f25bf7184641f4feaaee0fd9825fa998166768d4fab02"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/projectile.md"
+hash = "3a191a4ae5436a097c1b2cfea9d39d29a10b4d5c86b2b4933d4ad3ce35682ce0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/ploys/storm.md"
+hash = "15fe91c9cf73b452ec811cf913d8a21017f27cd164942d927d9ad5e5f2e935d1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/this_book.md"
+hash = "b852c9ea944b83072360d0d2130f2d310e29f6c17f0c6a4171152d33922f8429"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tricks/basic.md"
+hash = "9b56bb1ffe1f363687cbdd4c69ed797c0d42af505e529976dcfd0801566be366"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tricks/cost.md"
+hash = "8b41ac35561a0f6b7575d65bdc716bc6d59f5b226ebea4142f5b0d255c287c67"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tricks/displacement.md"
+hash = "8d4acb3ccd25ee34925297fe895089f820ebcd271e21ddc963f2cf8036c0f825"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tricks/functions.md"
+hash = "2c24a521a8d89a0977c8bc899573413586d66759f3aff426049ef2d8176271a6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tricks/imports.md"
+hash = "31f17babe380a0f75e2bee64c46a4e6202aed08136faffed52eee4a4b30b0af1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tricks/sable.md"
+hash = "16c0ea504188500f7ca7cd2ef6d181f7db32171878b4244d6b6577cf2a9b8db9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tricks/transmog.md"
+hash = "a5e552cd9a6bf22f505acf4e26927e943b61d44cd7911ef7f453ece1fc9cbc00"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tutorials/1_getting_started.md"
+hash = "5a8d405d521045e69671c258cef06a9e22427dfb0c443c1728b7d05949ce3d7c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tutorials/2_mana_basics.md"
+hash = "d6da47fd7c3d7fb5e175962d3266b56fc3cba92567ba3d3f9d2c0aa245aa3274"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tutorials/3_first_spell.md"
+hash = "dfce8c2103bb0e97e41cee6fc00ff0ea21896398030cfa252d94fbe2c05de7c7"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tutorials/4_easier_casting.md"
+hash = "681605f869b95d806436d6ffe973c1d34dfc204d119cf7dad9bf61178850a490"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tutorials/5_spell_structure.md"
+hash = "9c2b4601bb379ac47bd8adbc618b56abe77f8493373d708cfb5eb4f3234d4b95"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tutorials/6_functions.md"
+hash = "427905a858c66452de06d8681268c735bfaa931045bad1b6860295c8b9269136"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/lavender/entries/guidebook/ru_ru/tutorials/advanced_recursion.md"
+hash = "126ebcf659fa6ffc356093edd2aae992297cf2bda9e0034f4a0bbdc5c8b9c300"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/unfocused/lang/ru_ru.json"
+hash = "d390c6bb27df1a6789ba382abba4266a4ca3cacf7ec4ae58b132ff9e96d646ed"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/vanillabackport/lang/ru_ru.json"
+hash = "f8449a1ac1c3cb837f4908c3e4381133e8a343c1d03afc47792bb113cf564673"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/voicechat/lang/ru_ru.json"
+hash = "1fd64a89a60b59a31aca5b61a247ff496b4cc48bd38afad204a4c8c72f7226f1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/yungsapi/lang/ru_ru.json"
+hash = "aba482ac2c53bcdaf8f90ee80b9a7c9aaf8751f6f4faa21e5c9cde6e91b030fe"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/yungscavebiomes/lang/ru_ru.json"
+hash = "69d98c5d1e26556d552b9bfb41199fb68f4499ecf224381b7f7c691e380e7984"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/zoomify/lang/ru_ru.json"
+hash = "7c040d3011a125a789e5c4fc320ac8f34ffdd5d3558f10d32a02458891535e5f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/pack.mcmeta"
+hash = "0271cb30d7fff17596867bf03644a3e7407f8e1baf610af4663d44ddf0c23959"
+
+[[files]]
+file = "resourcepacks/Russian Translations/pack.png"
+hash = "bc9a0c887e3503bb6b89c26e59bef236888a2ad959ec1a359bd8d5a7bebf39d3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/versions.txt"
+hash = "f3da5c3399a99940b0f04427691b4b4ff9d95317e9f9a09b70d89364a310ec20"

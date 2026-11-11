@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:circle_talisman"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:circle_talisman"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Талисман круга",
+          "template": "modopedia:page/headered_text",
+          "text": "Талисманы поднимают и хранят меловые глифы с помощью $(b)$(el:circle_magic/rites/bind_talisman)ритуала связывания$(/el)$(/b) и незаменимы для магии круга.\n\nСложные узоры на талисмане также могут говорить о богатстве."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:circle_talisman",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Талисман круга"
+}

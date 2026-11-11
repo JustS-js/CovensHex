@@ -1,0 +1,35 @@
+{
+  "assigned_items": [
+    "enchanted:poppet"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:spinning_wheel"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Кукольная магия",
+          "template": "modopedia:page/headered_text",
+          "text": "Кукольная магия — это искусство создавать кукол, вплетая в них магические материалы на $(c:#582C69)$(b)$(el:blocks/spinning_wheel)прялке$(/el)$(/b)$(/c), и связывать их с живым существом, чтобы защитить его или навредить.\n\nКукла работает, только если лежит в инвентаре цели или на $(b)$(el:blocks/poppet_shelf)полке для кукол$(/el)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Создание кукол",
+          "template": "modopedia:page/headered_text",
+          "text": "Чтобы кукла получила эффект, после создания её нужно сплести с другими материалами на $(b)$(el:blocks/spinning_wheel)прялке$(/el)$(/b)."
+        },
+        {
+          "recipe": "enchanted:poppet",
+          "template": "modopedia:recipe/crafting",
+          "y": 69
+        }
+      ]
+    }
+  ],
+  "title": "Основы кукольной магии"
+}

@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:quicklime"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:quicklime"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Негашёная известь",
+          "template": "modopedia:page/headered_text",
+          "text": "Жжёная, или негашёная, известь — один из основных ингредиентов $(b)$(el:items/gypsum)гипса$(/el)$(/b). Её получают из кальцита.\n\nЕю можно бросить в игрока, чтобы ненадолго ослепить его."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:quicklime",
+          "template": "modopedia:page/cooking"
+        }
+      ]
+    }
+  ],
+  "title": "Негашёная известь"
+}

@@ -1,0 +1,43 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:shield"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Защита",
+          "template": "modopedia:page/headered_text",
+          "text": "Призывает непробиваемый купол, через который могут пройти только крадущиеся игроки.\n\nС $(b)$(el:circle_magic/rites/waystone)привязанным путевым камнем$(/el)$(/b) купол можно призвать в другом месте."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "rite": "enchanted:protection",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:protection_large",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:protection_waystone",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:protection_large_waystone",
+              "template": "enchanted:page/rite"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Защита"
+}

@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:feather"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Святость",
+          "template": "modopedia:page/headered_text",
+          "text": "Создаёт убежище внутри круга: мобы отталкиваются и не могут войти.\n\nЭтот прочный барьер всё же не непреодолим: снаряды и телепортация проходят сквозь него."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:sanctity",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Святость"
+}

@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:demonic_blood"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:demonic_blood"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Демоническая кровь",
+          "template": "modopedia:page/headered_text",
+          "text": "Кровь демона широко применяется в колдовстве. Обычно её получают от демонов, но можно и очистить из других материалов.\n\nВ основном она идёт на настои и проклятия."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:distilling/diamond_vapour_blaze_rod",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Демоническая кровь"
+}

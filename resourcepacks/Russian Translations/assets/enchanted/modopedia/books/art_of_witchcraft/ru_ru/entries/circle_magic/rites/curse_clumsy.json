@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:slime_ball"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Неуклюжесть",
+          "template": "modopedia:page/headered_text",
+          "text": "Цель быстро теряет ловкость, и ей трудно удержать предметы при взмахе.\n\nНа высоких уровнях предметы выпадают из рук чаще."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:curse_clumsy",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Неуклюжесть"
+}

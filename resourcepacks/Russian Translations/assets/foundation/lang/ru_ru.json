@@ -1,0 +1,21 @@
+{
+    "gui.foundation.recipe_book.ingredients": "Ингредиенты:",
+    "gui.foundation.wall_decoration.edit": "Написать",
+    "rarity.foundation.celestial": "Небесный",
+    "rarity.foundation.common": "Обычный",
+    "rarity.foundation.divine": "Божественный",
+    "rarity.foundation.epic": "Эпический",
+    "rarity.foundation.eternal": "Вечный",
+    "rarity.foundation.legendary": "Легендарный",
+    "rarity.foundation.mythic": "Мифический",
+    "rarity.foundation.rare": "Редкий",
+    "rarity.foundation.uncommon": "Необычный",
+    "tooltip.foundation.canbeplaced": "Можно поставить",
+    "tooltip.foundation.canbeplacedwall": "Можно повесить на стену",
+    "tooltip.foundation.hold_shift": "Удерживайте %s для подробностей",
+    "tooltip.foundation.recipe_unlocker.already_unlocked": "Вы уже знаете этот рецепт!",
+    "tooltip.foundation.recipe_unlocker.recipe_suffix": " (рецепт)",
+    "tooltip.foundation.recipe_unlocker.unlocked.prefix": "Рецепт открыт:",
+    "tooltip.foundation.recipe_unlocker.unlocks": "Открывает: ",
+    "tooltip.foundation.set_bonus": "Бонус полного комплекта:"
+}

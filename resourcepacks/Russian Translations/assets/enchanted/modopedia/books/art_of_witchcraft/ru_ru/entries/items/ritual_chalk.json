@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:ritual_chalk"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:ritual_chalk"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Ритуальный мел",
+          "template": "modopedia:page/headered_text",
+          "text": "Ритуальный мел — самый простой из четырёх видов мела, им рисуют основные круги в ритуалах.\n\nОсобых свойств у него нет: это просто мел, наполненный $(b)$(el:items/tear_of_the_goddess)Слезой Богини$(/el)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:ritual_chalk",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Ритуальный мел"
+}

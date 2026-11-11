@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:beef"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Жар",
+          "template": "modopedia:page/headered_text",
+          "text": "Призывает кольцо пламени, которое быстро готовит всю сырую еду, брошенную в круг.\n\nЖар так силён, что часть еды может сгореть."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:broiling",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Жар"
+}

@@ -1,0 +1,31 @@
+{
+  "assigned_items": [
+    "enchanted:icy_needle",
+    "enchanted:snowbell_seeds"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:icy_needle"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Подснежник",
+          "template": "modopedia:page/headered_text",
+          "text": "Styrax japonicus, в народе подснежник, — кустарник из семейства стираксовых.\n\nВопреки названию, он растёт в тёплых краях Азии. Его смола очищает, прогоняет гнев и снимает напряжение."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "block": "enchanted:snowbell[age=4]",
+          "template": "modopedia:page/block",
+          "text": "$(b)Где взять:$(/b)\nВыпадает из высокой и низкой травы"
+        }
+      ]
+    }
+  ],
+  "title": "Подснежник"
+}

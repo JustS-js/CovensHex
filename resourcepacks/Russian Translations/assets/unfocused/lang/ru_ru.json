@@ -1,0 +1,12 @@
+{
+  "extra.unfocused.button": "Кнопка «%1$s»",
+  "extra.unfocused.go_to": "Открыть страницу",
+  "extra.unfocused.go_to_external": "Открыть ссылку (%1$s)",
+  "extra.unfocused.unimplemented": "Эта возможность ещё не реализована.",
+  "extra.unfocused.unimplemented_2": "Если вы видите это и не включали тестовый мод намеренно, пожалуйста, сообщите об ошибке!",
+  "extra.unfocused.no_page": "Страница не указана, не удаётся открыть нужную страницу руководства!",
+  "extra.unfocused.close": "Закрыть",
+  "extra.unfocused.back": "Назад",
+  "extra.unfocused.prev_page": "Предыдущая страница",
+  "extra.unfocused.next_page": "Следующая страница"
+}

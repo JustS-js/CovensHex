@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:arthana"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Фамильяры",
+          "template": "modopedia:page/headered_text",
+          "text": "Связывает с вами фамильяра. Этот спутник даёт разные преимущества в зависимости от вида существа. Прирученное животное должно быть внутри круга.\n\nПодробнее об этом в главе $(b)$(cl:familiars)«Фамильяры»$(/cl)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:bind_familiar",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Фамильяры"
+}

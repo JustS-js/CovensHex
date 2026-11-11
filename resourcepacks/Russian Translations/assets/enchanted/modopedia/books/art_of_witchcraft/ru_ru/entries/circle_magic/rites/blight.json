@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:spider_eye"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Увядание",
+          "template": "modopedia:page/headered_text",
+          "text": "Заставляет растения на большой площади вянуть, траву и землю — гнить, животных — болеть, а жителей превращает в зомби."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:blight",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Увядание"
+}

@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:attuned_stone_charged"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:attuned_stone_charged"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Зарядка камней",
+          "template": "modopedia:page/headered_text",
+          "text": "Собирает силу, наполняя настроенный камень магической энергией.\n\nТакой камень можно использовать для разных целей, например вместо алтаря при ритуалах магии круга."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:charging_stone",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Зарядка камней"
+}

@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:ender_dew"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:ender_dew"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Эндер-роса",
+          "template": "modopedia:page/headered_text",
+          "text": "Эндер-жемчуг, позволяющий телепортироваться, можно перегнать в более чистую форму — эндер-росу.\n\nЭто вещество хранит свойства перемещения жемчуга в жидком виде и полезно при варке."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:distilling/ender_pearl",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Эндер-роса"
+}

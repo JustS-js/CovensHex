@@ -1,0 +1,43 @@
+{
+  "assigned_items": [
+    "enchanted:earth_poppet",
+    "enchanted:infused_earth_poppet",
+    "enchanted:sturdy_earth_poppet"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:earth_poppet"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Земля",
+          "template": "modopedia:page/headered_text",
+          "text": "Если подопечный получит смертельный урон от падения, он выживет с 1 единицей здоровья.\n\nНаполненная кукла ещё даёт $(b)$(t:Защищает от урона при падении)сопротивление падению$(/t)$(/b) на 10 секунд."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:spinning/earth_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/infused_earth_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/sturdy_earth_poppet",
+              "template": "enchanted:page/spinning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Земля"
+}

@@ -1,0 +1,51 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:skeleton_skull"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Черепа",
+          "template": "modopedia:page/headered_text",
+          "text": "Черепа увеличивают и запас силы, и скорость восстановления алтаря, но в разной степени.\n\nОсобенно хорошо энергию проводят человеческие черепа."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "block": "minecraft:skeleton_skull",
+              "offset_y": -20.0,
+              "scale": 1.6,
+              "template": "modopedia:page/block",
+              "text": "$(b)Череп:$()\n+1x к запасу силы\n+1x к восстановлению",
+              "text_offset": -25
+            },
+            {
+              "block": "minecraft:wither_skeleton_skull",
+              "offset_y": -20.0,
+              "scale": 1.6,
+              "template": "modopedia:page/block",
+              "text": "$(b)Череп визер-скелета:$()\n+2x к запасу силы\n+2x к восстановлению",
+              "text_offset": -25
+            },
+            {
+              "block": "minecraft:player_head",
+              "offset_y": -20.0,
+              "scale": 1.6,
+              "template": "modopedia:page/block",
+              "text": "$(b)Голова игрока:$()\n+2,5x к запасу силы\n+3x к восстановлению",
+              "text_offset": -25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Улучшения-черепа"
+}

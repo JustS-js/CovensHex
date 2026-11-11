@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:broom"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:broom"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Мётлы",
+          "template": "modopedia:page/headered_text",
+          "text": "Метла быстро сметает мел, и тратить время на стирание не нужно.\n\nА ещё метла при $(b)$(el:circle_magic/rites/infuse_broom)должной подготовке$(/el)$(/b) становится отличным транспортом."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:broom",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Мётлы"
+}

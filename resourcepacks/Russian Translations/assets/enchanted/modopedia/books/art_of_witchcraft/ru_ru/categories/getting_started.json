@@ -1,0 +1,23 @@
+{
+  "children": [
+    "getting_started/altars"
+  ],
+  "entries": [
+    "items/arthana",
+    "items/earmuffs",
+    "items/broom",
+    "items/taglock_kit",
+    "items/bone_needle",
+    "items/attuned_stone",
+    "items/waystone",
+    "items/wood_ash",
+    "items/quicklime",
+    "items/circle_talisman"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:arthana"
+  },
+  "landing_text": "Чтобы начать заниматься колдовством, нужно сперва узнать об основных инструментах и снаряжении ведьм.\n\nВ этой главе собрано всё, что нужно для начала.",
+  "title": "Первые шаги"
+}

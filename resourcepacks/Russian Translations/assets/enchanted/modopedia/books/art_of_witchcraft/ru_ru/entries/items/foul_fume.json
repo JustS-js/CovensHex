@@ -1,0 +1,46 @@
+{
+  "assigned_items": [
+    "enchanted:foul_fume"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:foul_fume"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Зловонный дым",
+          "template": "modopedia:page/headered_text",
+          "text": "Зловонный дым с серой. Его запах чувствуется рядом с демоническими созданиями и в Незере.\n\nЭтот газ содержится во многих растениях, пище и других источниках."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe1": "enchanted:byproduct/foul_fume_jungle_sapling",
+              "recipe2": "enchanted:byproduct/foul_fume_logs_that_burn",
+              "template": "enchanted:page/double_byproduct"
+            },
+            {
+              "recipe": "enchanted:byproduct/foul_fume_raw_foods",
+              "template": "enchanted:page/byproduct"
+            },
+            {
+              "recipe": "enchanted:distilling/breath_of_the_goddess_lapis_lazuli",
+              "template": "enchanted:page/distillery"
+            },
+            {
+              "recipe": "enchanted:distilling/diamond_vapour_ghast_tear",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Зловонный дым"
+}

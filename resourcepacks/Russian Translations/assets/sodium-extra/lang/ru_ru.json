@@ -1,0 +1,6 @@
+{
+    "sodium-extra.overlay.coordinates_unavailable": "Координаты недоступны (включён reducedDebugInfo).",
+    "sodium-extra.suggestRSO.header": "Совет: установите Reese’s Sodium Options",
+    "sodium-extra.suggestRSO.message": "Вместе с Sodium Extra настоятельно рекомендуется установить Reese’s Sodium Options. Функций становится всё больше, и без него в экране настроек графики Sodium сложно ориентироваться.",
+    "sodium-extra.units.blocks": "Блоков: %s"
+}

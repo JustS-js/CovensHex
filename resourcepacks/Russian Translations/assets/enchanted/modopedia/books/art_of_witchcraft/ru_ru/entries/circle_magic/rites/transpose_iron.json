@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:raw_iron"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Перемещение железа",
+          "template": "modopedia:page/headered_text",
+          "text": "Поднимает всё железо из-под круга на поверхность, оставляя камень на месте.\n\nРитуал забирает всю руду там, где проведён, поэтому после каждого применения круг надо переносить."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:transpose_iron",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Перемещение железа"
+}

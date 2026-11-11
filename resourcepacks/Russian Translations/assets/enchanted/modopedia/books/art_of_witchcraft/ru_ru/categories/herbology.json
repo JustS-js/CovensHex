@@ -1,0 +1,20 @@
+{
+  "children": [
+    "herbology/mutated_plants"
+  ],
+  "entries": [
+    "blocks/belladonna",
+    "blocks/water_artichoke",
+    "blocks/mandrake",
+    "blocks/snowbell",
+    "blocks/wolfsbane",
+    "blocks/garlic"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:wolfsbane_flower"
+  },
+  "landing_text": "Для колдовства часто нужны разные растения: одни встречаются повсюду, другие требуют мутации.\n\nЭта глава рассказывает, как их получить и на что они способны.",
+  "sort_num": 2,
+  "title": "Травничество"
+}

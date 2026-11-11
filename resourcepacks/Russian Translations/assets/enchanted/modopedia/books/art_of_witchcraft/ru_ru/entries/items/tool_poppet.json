@@ -1,0 +1,43 @@
+{
+  "assigned_items": [
+    "enchanted:tool_poppet",
+    "enchanted:infused_tool_poppet",
+    "enchanted:sturdy_tool_poppet"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:tool_poppet"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Инструмент",
+          "template": "modopedia:page/headered_text",
+          "text": "Защищает предмет в руке от поломки, частично восстанавливая прочность.\n\nНаполненная кукла инструмента восстанавливает прочность полностью."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:spinning/tool_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/infused_tool_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/sturdy_tool_poppet",
+              "template": "enchanted:page/spinning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Инструмент"
+}

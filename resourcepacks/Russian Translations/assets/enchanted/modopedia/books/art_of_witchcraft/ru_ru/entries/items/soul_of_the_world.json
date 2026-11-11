@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:soul_of_the_world"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:soul_of_the_world"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Душа мира",
+          "template": "modopedia:page/headered_text",
+          "text": "Душа мира — производная $(b)$(el:items/redstone_soup)редстоунового супа$(/el)$(/b), наполненная природной энергией. Она передаёт энергию человеку, давая особые способности.\n\nЭто зелье крайне ядовито, пить его нельзя."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/soul_of_the_world",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Душа мира"
+}

@@ -1,0 +1,41 @@
+{
+  "assigned_items": [
+    "enchanted:reek_of_misfortune"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:reek_of_misfortune"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Зловоние неудачи",
+          "template": "modopedia:page/headered_text",
+          "text": "Срубленная священная ольха будто кровоточит и приносит всем неудачу. Считается, что в ней живут души предков.\n\nДым от её сжигания можно собрать, и он сохранит эти свойства."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:byproduct/reek_of_misfortune_alder_sapling",
+              "template": "enchanted:page/byproduct"
+            },
+            {
+              "recipe": "enchanted:distilling/diamond_vapour_ghast_tear",
+              "template": "enchanted:page/distillery"
+            },
+            {
+              "recipe": "enchanted:distilling/ender_pearl",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Зловоние неудачи"
+}

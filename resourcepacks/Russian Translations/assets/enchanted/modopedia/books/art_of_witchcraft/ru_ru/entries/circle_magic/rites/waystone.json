@@ -1,0 +1,45 @@
+{
+  "assigned_items": [
+    "enchanted:bound_waystone"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:bound_waystone"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Путевой камень",
+          "template": "modopedia:page/headered_text",
+          "text": "$(b)$(el:items/waystone)Путевой камень$(/el)$(/b) можно привязать к месту, чтобы обозначать его в других ритуалах, особенно в $(b)$(cl:circle_magic/transposition)ритуалах перемещения.$(/cl)$(/b)\n\nКамень привязывается к месту проведения ритуала или копируется с другого камня."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "rite": "enchanted:waystone",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:waystone_charged",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:duplicate_waystone",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:duplicate_waystone_charged",
+              "template": "enchanted:page/rite"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Путевой камень"
+}

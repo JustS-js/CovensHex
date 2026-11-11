@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:spirit_of_otherwhere"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:spirit_of_otherwhere"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Дух иномирья",
+          "template": "modopedia:page/headered_text",
+          "text": "Как и $(b)$(el:items/soul_of_the_world)душа мира$(/el)$(/b), дух иномирья — производная $(b)$(el:items/redstone_soup)редстоунового супа$(/el)$(/b), но со свойствами Энда и его обитателей.\n\nЭтот настой крайне ядовит, пить его нельзя."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/spirit_of_otherwhere",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Дух иномирья"
+}

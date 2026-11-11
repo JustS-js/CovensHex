@@ -1,0 +1,14 @@
+{
+    "enchantment.galosphere.enfeeble": "Сковывание",
+    "enchantment.galosphere.enfeeble.desc": "Шипы розовой соли из скрижали замедляют поражённых существ.",
+    "enchantment.galosphere.rupture.desc": "Исчезая, шипы розовой соли из скрижали разлетаются осколками.",
+    "enchantment.galosphere.sifting.desc": "Даёт шанс, что подозрительный блок после очистки кистью можно будет очистить ещё раз.",
+    "enchantment.galosphere.sustain": "Затвердевание",
+    "enchantment.galosphere.sustain.desc": "Шипы розовой соли из скрижали держатся дольше.",
+    "item.galosphere.anchored_allurite_shard": "Закреплённый осколок аллюрита",
+    "trim_material.galosphere.allurite": "Аллюритовая",
+    "trim_material.galosphere.lumiere": "Люмьеровая",
+    "trim_material.galosphere.opal": "Опаловая",
+    "trim_material.galosphere.palladium": "Палладиевая",
+    "trim_material.galosphere.pink_salt": "Из розовой соли"
+}

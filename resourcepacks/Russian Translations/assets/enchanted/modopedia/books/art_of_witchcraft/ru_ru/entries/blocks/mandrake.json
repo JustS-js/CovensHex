@@ -1,0 +1,31 @@
+{
+  "assigned_items": [
+    "enchanted:mandrake_root",
+    "enchanted:mandrake_seeds"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:mandrake_root"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Мандрагоры",
+          "template": "modopedia:page/headered_text",
+          "text": "Мандрагоры — многолетние травянистые растения с длинными корнями, похожими на пастернак.\n\nПотревоженная мандрагора кричит так, что может ранить или убить. Защитят $(b)$(el:items/earmuffs)наушники$(/el)$(/b), а ночью мандрагоры спят."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "block": "enchanted:mandrake[age=4]",
+          "template": "modopedia:page/block",
+          "text": "$(b)Где взять:$(/b)\nВыпадает из высокой и низкой травы"
+        }
+      ]
+    }
+  ],
+  "title": "Мандрагоры"
+}

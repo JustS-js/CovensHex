@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:enchanted_broomstick"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:enchanted_broomstick"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Мётлы",
+          "template": "modopedia:page/headered_text",
+          "text": "Обычную $(b)$(el:items/broom)метлу$(/el)$(/b) можно наделить силой полёта с помощью $(b)$(el:items/flying_ointment)лётной мази$(/el)$(/b) и получить классический и надёжный транспорт.\n\nАссоциация ведьм советует тренироваться на малой высоте."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:infuse_broom",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Мётлы"
+}

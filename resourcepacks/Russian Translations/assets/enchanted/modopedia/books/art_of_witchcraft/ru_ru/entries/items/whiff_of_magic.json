@@ -1,0 +1,41 @@
+{
+  "assigned_items": [
+    "enchanted:whiff_of_magic"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:whiff_of_magic"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Дуновение магии",
+          "template": "modopedia:page/headered_text",
+          "text": "Рябина славится непревзойдённой склонностью к магии.\n\nЕё дым можно сгустить в чистую магическую энергию. Считается, что она защищает от злых существ."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:byproduct/whiff_of_magic_rowan_sapling",
+              "template": "enchanted:page/byproduct"
+            },
+            {
+              "recipe": "enchanted:distilling/ender_pearl",
+              "template": "enchanted:page/distillery"
+            },
+            {
+              "recipe": "enchanted:distilling/breath_of_the_goddess_lapis_lazuli",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Дуновение магии"
+}

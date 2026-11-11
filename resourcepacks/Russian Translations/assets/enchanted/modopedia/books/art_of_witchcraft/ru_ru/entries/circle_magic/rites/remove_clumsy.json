@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:slime_ball"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Снятие неуклюжести",
+          "template": "modopedia:page/headered_text",
+          "text": "Возвращает цели ловкость, и она снова может нормально пользоваться инструментами.\n\nПри неудаче ловкость проклятого упадёт ещё сильнее."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:remove_clumsy",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Снятие неуклюжести"
+}

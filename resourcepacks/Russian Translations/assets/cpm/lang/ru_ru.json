@@ -1,0 +1,18 @@
+{
+    "button.cpm.heldItem.spear": "Копьё",
+    "error.cpm.no_skin_url": "Внимание: свой скин не найден, используются стандартные варианты скина",
+    "label.cpm.copyTransform.multiply": "Умножить:",
+    "label.cpm.generatedArmorLayer": "Броня: %s",
+    "label.cpm.generatedArmorLayer.ct": "Трансформация (%s)",
+    "label.cpm.keybind.pivot": "Инструмент точки вращения",
+    "label.cpm.modelLoadingType.mannequin": "Манекен",
+    "label.cpm.pivot": "Точка вращения",
+    "label.cpm.pose.spear_left": "Копьё (левая рука)",
+    "label.cpm.pose.spear_right": "Копьё (правая рука)",
+    "label.cpm.reloadQuestion": "Вы изменили текстуру в редакторе.\\Перезаписать её из файла изображения?",
+    "label.cpm.safety.animCnt.gesture": "Анимаций жестов: %s/%s",
+    "label.cpm.safety.animCnt.layer": "Анимаций слоёв: %s/%s",
+    "label.cpm.safety.animCnt.layerCtrl": "Управляемых слоями: %s/%s",
+    "label.cpm.safety.animCnt.pose": "Анимаций поз: %s/%s",
+    "tooltip.cpm.copyTransform.multiply": "Умножить значения: %s"
+}

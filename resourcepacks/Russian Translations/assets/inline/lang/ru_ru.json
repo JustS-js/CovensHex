@@ -1,0 +1,15 @@
+{
+    "matcher.inline.entity.description": "Показывает сущность по ID её типа",
+    "matcher.inline.entity.title": "Сущность",
+    "matcher.inline.entity.title.styled": "Сущность [entity:pig]",
+    "matcher.inline.item.description": "Показывает предмет по его ID",
+    "matcher.inline.item.title": "Предмет",
+    "matcher.inline.item.title.styled": "Предмет [item:writable_book]",
+    "matcher.inline.modicon.description": "Показывает значок мода",
+    "matcher.inline.modicon.title": "Значок мода",
+    "matcher.inline.modicon.title.styled": "Значок мода [mod:inline]",
+    "matcher.inline.playerface.description": "Показывает голову игрока",
+    "matcher.inline.playerface.title": "Голова игрока",
+    "matcher.inline.playerface.title.styled": "Голова игрока [face:MHF_Steve]",
+    "ui.inline.nothingtoshowoff": "Нечего показать"
+}

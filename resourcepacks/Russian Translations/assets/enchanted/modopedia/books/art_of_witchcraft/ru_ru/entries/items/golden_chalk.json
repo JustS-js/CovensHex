@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:golden_chalk"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:golden_chalk"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Золотой мел",
+          "template": "modopedia:page/headered_text",
+          "text": "Мел необходим для магии круга, и золотой мел важнее всех остальных.\n\nИм рисуют $(b)$(el:circle_magic/tutorial/performing_rites)глиф сердца$(/el)$(/b) для $(b)$(cl:circle_magic)магии круга$(/cl)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/golden_chalk",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Золотой мел"
+}

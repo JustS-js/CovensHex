@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:flying_ointment"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:flying_ointment"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Лётная мазь",
+          "template": "modopedia:page/headered_text",
+          "text": "Лётная мазь будто бросает вызов гравитации: всё, что ею наполнено, обретает способность летать, как и выпившие её люди.\n\nПрежде всего ею можно $(b)$(el:circle_magic/rites/infuse_broom)наполнить метлу$(/el)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/flying_ointment",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Лётная мазь"
+}

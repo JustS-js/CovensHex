@@ -1,0 +1,15 @@
+{
+    "block.immersive_gateways.gateway": "Врата",
+    "immersive_gateways.automatic_generation_disabled": "Автоматическая генерация порталов отключена.",
+    "immersive_gateways.command.automatic_generation": "Автоматическая генерация порталов: %s.",
+    "immersive_gateways.command.detect": "Врата на %s ведут к %s.",
+    "immersive_gateways.command.detect_missing": "Сохранённых соединений врат для %s не сохранено.",
+    "immersive_gateways.command.dimension_mismatch": "Начало Врат в другом измерении. Сначала исполните здесь /gateway start.",
+    "immersive_gateways.command.finish": "Добавлено соединение врат.",
+    "immersive_gateways.command.look_at_gateway": "Сначала посмотрите на блок Врат.",
+    "immersive_gateways.command.start": "Начало Врат установлено на %s.",
+    "immersive_gateways.command.start_required": "Сначала исполните /gateway start first.",
+    "immersive_gateways.not_loaded_yet": "Всё ещё загружается...",
+    "immersive_gateways.outside_world_border": "Цель портала находится за границей мира.",
+    "item.immersive_gateways.gateway": "Врата"
+}

@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:chorus_fruit"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Призыв существа",
+          "template": "modopedia:page/headered_text",
+          "text": "Призывает существо с меткой, телепортируя его в круг. На носящих одежду охотника на ведьм может не подействовать.\n\nНезагруженных или исчезнувших существ призвать нельзя."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:summon_entity",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Призыв существа"
+}

@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:bone_needle"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:bone_needle"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Костяные иглы",
+          "template": "modopedia:page/headered_text",
+          "text": "Иглы входят во многие инструменты колдовства, особенно в $(b)$(el:items/taglock_kit)наборы для меток$(/el)$(/b) и $(b)куклы$(/b).\n\nПростую иглу можно вырезать из кости."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:bone_needle",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Костяные иглы"
+}

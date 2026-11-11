@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:arthana"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Призыв фамильяра",
+          "template": "modopedia:page/headered_text",
+          "text": "Призывает фамильяра заклинателя, телепортируя его в круг.\n\nЭтот ритуал может призвать отпущенных или погибших фамильяров."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:summon_familiar",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Призыв фамильяра"
+}

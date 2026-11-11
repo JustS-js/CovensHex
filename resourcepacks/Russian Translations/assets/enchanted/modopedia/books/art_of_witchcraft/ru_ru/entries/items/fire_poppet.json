@@ -1,0 +1,43 @@
+{
+  "assigned_items": [
+    "enchanted:fire_poppet",
+    "enchanted:infused_fire_poppet",
+    "enchanted:sturdy_fire_poppet"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:fire_poppet"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Огонь",
+          "template": "modopedia:page/headered_text",
+          "text": "Если подопечный сгорит насмерть, он выживет с 1 единицей здоровья, а огонь погаснет.\n\nНаполненная огненная кукла также даёт 30 секунд огнестойкости."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:spinning/fire_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/infused_fire_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/sturdy_fire_poppet",
+              "template": "enchanted:page/spinning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Огонь"
+}

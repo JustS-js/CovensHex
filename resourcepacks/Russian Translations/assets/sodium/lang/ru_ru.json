@@ -1,0 +1,7 @@
+{
+    "sodium.console.broken_nvidia_driver": "Драйверы видеокарты NVIDIA устарели!",
+    "sodium.console.core_shaders_error": "Эти ресурспаки несовместимы с Sodium:",
+    "sodium.console.core_shaders_info": "Подробности в журнале игры.",
+    "sodium.console.core_shaders_warn": "Эти ресурспаки могут быть несовместимы с Sodium:",
+    "sodium.console.game_restart": "Чтобы применить некоторые настройки графики, нужно перезапустить игру!"
+}

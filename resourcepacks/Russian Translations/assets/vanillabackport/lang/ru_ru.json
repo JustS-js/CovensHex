@@ -1,0 +1,10 @@
+{
+    "block_type.vanillabackport.shelf": "Полка: %s",
+    "bundled_tab.copper_age.title": "Медный век",
+    "bundled_tab.miscellaneous.title": "Разное",
+    "bundled_tab.mounts_of_mayhem.title": "Боевые скакуны",
+    "bundled_tab.wilderness_bound.title": "Дикая природа",
+    "enchantment.minecraft.lunge.desc": "Владелец делает выпад вперёд при использовании копья",
+    "entity.minecraft.custom_boat": "Лодка",
+    "entity.minecraft.custom_chest_boat": "Грузовая лодка"
+}

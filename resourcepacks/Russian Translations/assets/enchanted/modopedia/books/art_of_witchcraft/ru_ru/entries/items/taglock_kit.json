@@ -1,0 +1,30 @@
+{
+  "assigned_items": [
+    "enchanted:taglock",
+    "enchanted:taglock_kit"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:taglock"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Метки",
+          "template": "modopedia:page/headered_text",
+          "text": "Иногда для магии нужно как-то обозначить другого человека. Для этого есть $(b)набор для меток$(/b).\n\nПримените его на игроке или его кровати, чтобы собрать образец для магии."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:taglock_kit",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Метки"
+}

@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:drop_of_luck"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:drop_of_luck"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Капля удачи",
+          "template": "modopedia:page/headered_text",
+          "text": "Жидкая удача, или капля удачи, — зелье, которое приносит удачу выпившему. Она идёт в ритуалы и магические предметы.\n\nИзвестно, что это основа $(b)$(el:items/redstone_soup)редстоунового супа$()."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/drop_of_luck",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Капля удачи"
+}

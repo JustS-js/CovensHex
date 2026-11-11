@@ -1,0 +1,18 @@
+{
+  "display_on_front_page": false,
+  "entries": [
+    "circle_magic/tutorial/performing_rites",
+    "items/golden_chalk",
+    "items/ritual_chalk",
+    "items/nether_chalk",
+    "items/otherwhere_chalk",
+    "items/broom",
+    "items/circle_talisman"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:circle_talisman"
+  },
+  "landing_text": "Провести ритуал магии круга бывает непросто: нужны и меловые круги, и фокусы.\n\nВ этой главе изложены основы и описаны важные предметы.",
+  "title": "Основы теории"
+}

@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:waystone"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:waystone"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Путевой камень",
+          "template": "modopedia:page/headered_text",
+          "text": "Путевой камень можно привязать к положению блока или существа, чтобы обозначать его в магии круга.\n\nДля этого служит $(b)$(cl:circle_magic/binding)ритуал связывания$(/cl)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:waystone",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Путевой камень"
+}

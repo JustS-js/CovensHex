@@ -1,0 +1,12 @@
+{
+  "trickster.fragment.trickster-math-tricks.quaternion": "Кватернион",
+  "trickster.trick.trickster-math-tricks.math_lib": "Стратагема вычисления",
+  "trickster.revision.trickster-math-tricks.main_revision": "Правка вычисления",
+  "trickster.trick.trickster-math-tricks.extract_w": "Кватернионное искажение",
+  "trickster.trick.trickster-math-tricks.squared_magnitude": "Искажение квадрата модуля",
+  "trickster-math-tricks.math_trick.quat_from_axis": "Вращающее искажение",
+  "trickster-math-tricks.math_trick.quat_from_comp": "Кватернионное искажение поглощения",
+  "trickster-math-tricks.math_trick.quat_euler": "Кватернионное искажение угла",
+  "trickster-math-tricks.math_trick.caster_quaternion": "Отражение вращения",
+  "trickster-math-tricks.math_trick.entity_quaternion": "Вторжение вращения"
+}

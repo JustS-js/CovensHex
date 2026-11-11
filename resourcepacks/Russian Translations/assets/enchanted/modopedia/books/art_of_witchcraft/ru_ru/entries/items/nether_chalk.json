@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:nether_chalk"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:nether_chalk"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Мел преисподни",
+          "template": "modopedia:page/headered_text",
+          "text": "Огненный порошок связывает мел с Незером и позволяет ему лучше проводить тепло.\n\nМел преисподни нужен во многих ритуалах, связанных с Незером, демоническими созданиями или огнём."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/nether_chalk",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Мел преисподни"
+}

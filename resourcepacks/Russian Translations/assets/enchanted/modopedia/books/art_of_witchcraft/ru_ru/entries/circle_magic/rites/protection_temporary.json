@@ -1,0 +1,39 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:shulker_shell"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Временная защита",
+          "template": "modopedia:page/headered_text",
+          "text": "Призывает непробиваемый купол, через который ничто не пройдёт в течение минуты.\n\nС $(b)$(el:circle_magic/rites/waystone)привязанным$(/el)$(/b) или $(b)$(el:circle_magic/rites/waystone_blooded)окровавленным$(/el)$(/b) путевым камнем купол можно призвать в другом месте."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "rite": "enchanted:protection_temporary",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:protection_temporary_waystone",
+              "template": "enchanted:page/rite"
+            },
+            {
+              "rite": "enchanted:protection_temporary_blooded",
+              "template": "enchanted:page/rite"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Временная защита"
+}

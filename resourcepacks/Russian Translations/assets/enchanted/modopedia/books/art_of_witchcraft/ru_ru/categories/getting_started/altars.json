@@ -1,0 +1,15 @@
+{
+  "display_on_front_page": false,
+  "entries": [
+    "blocks/altar",
+    "getting_started/torch_upgrades",
+    "getting_started/skull_upgrades",
+    "getting_started/chalice_upgrades"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:altar"
+  },
+  "landing_text": "Алтарь служит источником магической энергии для меловых кругов и большинства инструментов ведьмы.\n\nЕго сила зависит от природной энергии вокруг. Обычно лучше всего работает разнообразие растений.",
+  "title": "Алтари"
+}

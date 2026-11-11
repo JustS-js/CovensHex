@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:brew_of_sprouting"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:brew_of_sprouting"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Зелье прорастания",
+          "template": "modopedia:page/headered_text",
+          "text": "Умение замедлить противника в бою может решить вопрос жизни и смерти.\n\nЗелье прорастания опутывает мобов и людей корнями.\n\n$(b)Эта функция появится позже.$(/b)"
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/brew_of_sprouting",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Зелье прорастания"
+}

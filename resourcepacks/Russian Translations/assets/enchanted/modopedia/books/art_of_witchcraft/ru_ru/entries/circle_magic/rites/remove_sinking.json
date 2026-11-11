@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:water_bucket"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Снятие утопления",
+          "template": "modopedia:page/headered_text",
+          "text": "Помогает проклятому сбросить вес, чтобы он снова мог плавать и летать как обычно.\n\nПри неудаче на его плечи ляжет ещё больший груз."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:remove_sinking",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Снятие утопления"
+}

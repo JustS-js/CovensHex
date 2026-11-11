@@ -1,0 +1,43 @@
+{
+  "assigned_items": [
+    "enchanted:voodoo_protection_poppet",
+    "enchanted:infused_voodoo_protection_poppet",
+    "enchanted:sturdy_voodoo_protection_poppet"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:voodoo_protection_poppet"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Защита от вуду",
+          "template": "modopedia:page/headered_text",
+          "text": "Защищает подопечного от кукол вуду: при воздействии ломается сама кукла вуду.\n\nНаполненная кукла ещё и ударит молнией того, кто держит куклу вуду."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:spinning/voodoo_protection_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/infused_voodoo_protection_poppet",
+              "template": "enchanted:page/spinning"
+            },
+            {
+              "recipe": "enchanted:spinning/sturdy_voodoo_protection_poppet",
+              "template": "enchanted:page/spinning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Защита от вуду"
+}

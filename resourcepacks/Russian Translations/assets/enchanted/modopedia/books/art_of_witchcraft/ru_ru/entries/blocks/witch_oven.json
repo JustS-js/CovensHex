@@ -1,0 +1,109 @@
+{
+  "assigned_items": [
+    "enchanted:witch_oven",
+    "enchanted:fume_funnel",
+    "enchanted:fume_funnel_filtered",
+    "enchanted:fume_filter"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:witch_oven"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Сбор дыма",
+          "template": "modopedia:page/headered_text",
+          "text": "Ведьмина печь — это доработанная печь для сбора побочных продуктов и дыма от сжигания материалов.\n\nРуду она не плавит. Положите $(b)$(el:items/clay_jar)глиняную банку$(/el)$(/b) в средний слот, чтобы собирать дым."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "type": "modopedia:header",
+          "text": "template.modopedia.crafting_recipe"
+        },
+        {
+          "type": "modopedia:separator",
+          "y": 10
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 50,
+          "multiblock": {
+            "type": "modopedia:dense",
+            "key": {
+              "W": {
+                "type": "modopedia:simple",
+                "states": [
+                  "enchanted:witch_oven[lit=true]"
+                ]
+              }
+            },
+            "pattern": [
+              [
+                "W"
+              ]
+            ]
+          },
+          "y": 10
+        },
+        {
+          "recipe": "enchanted:witch_oven",
+          "template": "modopedia:recipe/crafting",
+          "y": 70
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Дымоходные воронки",
+          "template": "modopedia:page/headered_text",
+          "text": "Дымоходные воронки слева и справа от ведьминой печи заметно увеличивают выход."
+        },
+        {
+          "recipe": "enchanted:fume_funnel",
+          "template": "modopedia:recipe/crafting",
+          "y": 68
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "multiblock_id": "enchanted:witch_oven",
+          "offset_y": -10.0,
+          "template": "modopedia:page/multiblock",
+          "text": "Третью воронку можно поставить на печь как декоративную трубу."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Фильтры для дыма",
+          "template": "modopedia:page/headered_text",
+          "text": "Фильтр для дыма в воронке ещё больше увеличивает выход. С двумя фильтрами успех гарантирован."
+        },
+        {
+          "recipe": "enchanted:fume_filter",
+          "template": "modopedia:recipe/crafting",
+          "y": 70
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "block": "enchanted:fume_funnel_filtered[lit=true]",
+          "template": "modopedia:page/block",
+          "text": "$(b)Где взять:$(/b)\nПримените фильтр для дыма на дымоходной воронке."
+        }
+      ]
+    }
+  ],
+  "title": "Сбор дыма"
+}

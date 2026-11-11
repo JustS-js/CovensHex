@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:happenstance_oil"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:happenstance_oil"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Масло случайности",
+          "template": "modopedia:page/headered_text",
+          "text": "Ясновидение незаменимо для ведьмы, которой нужны сведения.\n\nМасло случайности — ключевой компонент хрустальных шаров. Пить его не советуют, хотя оно и может улучшить зрение."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/happenstance_oil",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Масло случайности"
+}

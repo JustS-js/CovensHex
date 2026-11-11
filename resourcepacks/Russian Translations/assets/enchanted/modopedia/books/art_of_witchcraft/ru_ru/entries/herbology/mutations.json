@@ -1,0 +1,53 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:chorus_fruit"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Мутации",
+          "template": "modopedia:page/headered_text",
+          "text": "Многие растения встречаются в природе, но в травничестве ведьмам часто приходится мутировать имеющиеся.\n\nДля этого служат $(c:#582C69)$(b)$(el:items/mutandis)мутандис$(/el)$(/b)$(/c) и $(c:#582C69)$(b)$(el:items/mutandis_extremis)экстремальный мутандис$(/el)$(/b)$(/c)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Мутандис",
+          "template": "modopedia:page/headered_text",
+          "text": "Мутандис, применённый на блоке, запускает $(b)мутацию$(/b): через несколько минут блок может превратиться в другой в зависимости от ближайших $(b)мутагенов$(/b)."
+        },
+        {
+          "images": [
+            "enchanted:textures/gui/modopedia/mutation.png"
+          ],
+          "template": "enchanted:framed_image",
+          "x": 10,
+          "y": 78
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Мутагены",
+          "template": "modopedia:page/headered_text",
+          "text": "$(b)Мутагены$(/b) — это блоки, которые ведьма ставит вокруг мутирующего растения. Чем их больше, тем выше шанс мутации.\n\nБлок в центре — мутирующее растение, блоки вокруг — его мутагены."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "result": "enchanted:rowan_sapling",
+          "template": "enchanted:page/mutagen"
+        }
+      ]
+    }
+  ],
+  "title": "Мутации"
+}

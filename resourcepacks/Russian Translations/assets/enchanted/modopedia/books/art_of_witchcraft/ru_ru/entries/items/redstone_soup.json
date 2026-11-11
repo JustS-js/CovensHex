@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:redstone_soup"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:redstone_soup"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Редстоуновый суп",
+          "template": "modopedia:page/headered_text",
+          "text": "Редстоуновый суп в основном служит основой других настоев и зелий, иных эффектов за ним почти не замечено.\n\nВыпив его, можно ненадолго повысить здоровье."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/redstone_soup",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Редстоуновый суп"
+}

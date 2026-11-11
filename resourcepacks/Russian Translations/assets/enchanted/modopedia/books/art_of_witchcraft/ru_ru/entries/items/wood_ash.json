@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:wood_ash"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:wood_ash"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Древесная зола",
+          "template": "modopedia:page/headered_text",
+          "text": "У простой золы много применений: из неё делают $(b)$(el:items/ritual_chalk)ритуальный мел$(/el)$(/b), костную муку и не только.\n\nМагических свойств у неё нет, поэтому подойдёт сожжённый саженец любого дерева."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:wood_ash",
+          "template": "modopedia:page/cooking"
+        }
+      ]
+    }
+  ],
+  "title": "Древесная зола"
+}

@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:refined_evil"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:refined_evil"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Очищенное зло",
+          "template": "modopedia:page/headered_text",
+          "text": "Чистое сгущённое зло, очищенное алмазным паром.\n\nОчищенное зло в основном идёт на варку, но применяется и в демонологии."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:distilling/diamond_vapour_ghast_tear",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Очищенное зло"
+}

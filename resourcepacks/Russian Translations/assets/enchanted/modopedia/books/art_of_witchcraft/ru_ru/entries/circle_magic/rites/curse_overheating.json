@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:blaze_powder"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Перегрев",
+          "template": "modopedia:page/headered_text",
+          "text": "Проклятие перегрева: в жарких биомах существо время от времени загорается.\n\nДлительность горения растёт с уровнем проклятия."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:curse_overheating",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Перегрев"
+}

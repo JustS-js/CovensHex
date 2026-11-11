@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:oil_of_vitriol"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:oil_of_vitriol"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Купоросное масло",
+          "template": "modopedia:page/headered_text",
+          "text": "Прозрачная, слегка желтоватая жидкость, которая едко реагирует на живую материю, оставляя ожоги и черноту.\n\nОна растворяет большинство веществ, которых касается."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "recipe": "enchanted:distilling/foul_fume_quicklime",
+              "template": "enchanted:page/distillery"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Купоросное масло"
+}

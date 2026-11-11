@@ -1,0 +1,49 @@
+{
+  "assigned_items": [
+    "enchanted:chalice_filled",
+    "enchanted:chalice"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:chalice_filled"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Кубки",
+          "template": "modopedia:page/headered_text",
+          "text": "Кубок на алтаре увеличивает его запас силы. Наполнить кубок можно, применив на нём $(b)$(el:items/redstone_soup)редстоуновый суп$(/el)$(/b)."
+        },
+        {
+          "recipe": "enchanted:chalice",
+          "template": "modopedia:recipe/crafting",
+          "y": 70
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "block": "enchanted:chalice",
+              "offset_y": -20.0,
+              "scale": 2.0,
+              "template": "modopedia:page/block",
+              "text": "$(b)Кубок:$()\n+1x к запасу силы"
+            },
+            {
+              "block": "enchanted:chalice_filled",
+              "offset_y": -20.0,
+              "scale": 2.0,
+              "template": "modopedia:page/block",
+              "text": "$(b)Кубок (заполнен):$()\n+2x к запасу силы"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Улучшения-кубки"
+}

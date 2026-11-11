@@ -1,0 +1,11 @@
+{
+    "advancements.roomfortwo.multiple_sleep_in_bed.description": "Разделите кровать с другим существом",
+    "advancements.roomfortwo.multiple_sleep_in_bed.title": "Найдётся место для двоих?",
+    "commands.roomfortwo.bedcheck.empty": "Эта кровать пуста",
+    "commands.roomfortwo.bedcheck.no_bed": "Вам нужно смотреть на кровать",
+    "commands.roomfortwo.bedcheck.occupants": "На этой кровати лежат %s: %s",
+    "commands.roomfortwo.sleeppos.changed": "Позиция сна изменилась на %s",
+    "commands.roomfortwo.sleeppos.invalid": "Неверная позиция: %s. Используйте: left, right, front, back, none",
+    "commands.roomfortwo.sleeppos.query": "Текущая позиция сна: %s",
+    "commands.roomfortwo.sleeppos.set": "Позиция сна установлена на %s"
+}

@@ -1,0 +1,59 @@
+{
+  "assigned_items": [
+    "enchanted:distillery"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:distillery"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Перегонка",
+          "template": "modopedia:page/headered_text",
+          "text": "Перегонный куб разделяет материалы на составные части за счёт разницы температур кипения и конденсации.\n\nОн расходует $(b)$(el:blocks/altar)силу алтаря$(/el)$(/b), поэтому ставить его нужно рядом с алтарём."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "type": "modopedia:header",
+          "text": "template.modopedia.crafting_recipe"
+        },
+        {
+          "type": "modopedia:separator",
+          "y": 10
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 50,
+          "multiblock": {
+            "type": "modopedia:dense",
+            "key": {
+              "D": {
+                "type": "modopedia:simple",
+                "states": [
+                  "enchanted:distillery[lit=true]"
+                ]
+              }
+            },
+            "pattern": [
+              [
+                "D"
+              ]
+            ]
+          },
+          "y": 10
+        },
+        {
+          "recipe": "enchanted:distillery",
+          "template": "modopedia:recipe/crafting",
+          "y": 70
+        }
+      ]
+    }
+  ],
+  "title": "Перегонка"
+}

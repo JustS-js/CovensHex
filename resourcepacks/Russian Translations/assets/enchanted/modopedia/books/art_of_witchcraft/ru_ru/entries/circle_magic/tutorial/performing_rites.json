@@ -1,0 +1,74 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:circle_talisman"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Проведение ритуалов",
+          "template": "modopedia:page/headered_text",
+          "text": "Для магии круга ведьма делает три шага: рисует глифы нужного цвета, добавляет фокусы и активирует ритуал."
+        },
+        {
+          "images": [
+            "enchanted:textures/gui/modopedia/circle_magic.png"
+          ],
+          "template": "enchanted:framed_image",
+          "x": 10,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Глифы сердца",
+          "template": "modopedia:page/headered_text",
+          "text": "Каждый ритуал начинается с глифа сердца, символа, нарисованного $(b)$(el:items/golden_chalk)золотым мелом$(/el)$(/b).\n\nЭто центр ритуала: он проводит силу, а через него магию включают и выключают."
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 50,
+          "multiblock": {
+            "type": "modopedia:dense",
+            "key": {
+              "G": {
+                "type": "modopedia:simple",
+                "states": [
+                  "enchanted:golden_chalk"
+                ]
+              }
+            },
+            "pattern": [
+              [
+                "G"
+              ]
+            ]
+          },
+          "y": 80
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Глифы и фокусы",
+          "template": "modopedia:page/headered_text",
+          "text": "После глифа сердца нужны меловые круги: из $(b)$(el:items/ritual_chalk)ритуального мела$(/el)$(/b), $(b)$(el:items/nether_chalk)мела преисподни$(/el)$(/b) или $(b)$(el:items/otherwhere_chalk)мела иномирья$(/el)$(/b).\n\nФокусы, предметы или живые жертвы, кладут внутри кругов.\n\nКогда всё готово, глиф сердца можно активировать."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:charging_stone",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Проведение ритуалов"
+}

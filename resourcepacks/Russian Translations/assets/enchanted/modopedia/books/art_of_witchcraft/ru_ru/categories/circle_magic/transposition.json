@@ -1,0 +1,15 @@
+{
+  "display_on_front_page": false,
+  "entries": [
+    "circle_magic/rites/summon_entity",
+    "circle_magic/rites/summon_familiar",
+    "circle_magic/rites/transpose_caster",
+    "circle_magic/rites/transpose_iron"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:ender_pearl"
+  },
+  "landing_text": "Ритуалы перемещения меняют положение предмета или существа, например телепортируют его.\n\nПризыв тоже относится к перемещению: призванное существо переносится в круг.",
+  "title": "Перемещение"
+}

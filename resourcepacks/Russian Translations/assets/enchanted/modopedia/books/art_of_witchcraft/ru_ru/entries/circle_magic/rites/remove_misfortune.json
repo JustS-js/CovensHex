@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:ender_eye"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Снятие неудачи",
+          "template": "modopedia:page/headered_text",
+          "text": "Очищает цель от проклятия неудачи.\n\nЕсли снять его не удастся, цель постигнет ещё большая неудача."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:remove_misfortune",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Снятие неудачи"
+}

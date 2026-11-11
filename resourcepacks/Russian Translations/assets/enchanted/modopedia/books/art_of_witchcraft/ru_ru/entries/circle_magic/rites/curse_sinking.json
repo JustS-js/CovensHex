@@ -1,0 +1,27 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:water_bucket"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Утопление",
+          "template": "modopedia:page/headered_text",
+          "text": "Проклятый становится тяжелее и в воде, и в воздухе, и ему трудно плавать и летать.\n\nВес цели растёт с уровнем проклятия."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:curse_sinking",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Утопление"
+}

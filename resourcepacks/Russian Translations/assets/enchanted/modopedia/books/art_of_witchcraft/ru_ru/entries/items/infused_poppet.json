@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:infused_poppet"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:infused_poppet"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Наполненные куклы",
+          "template": "modopedia:page/headered_text",
+          "text": "$(b)Наполненная кукла$(/b) — улучшенная $(b)$(el:items/poppet)кукла$(/el)$(/b), усиливающая действие вплетённых в неё материалов.\n\nПри срабатывании она даёт дополнительный эффект."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:spinning/infused_poppet",
+          "template": "enchanted:page/spinning"
+        }
+      ]
+    }
+  ],
+  "title": "Наполненные куклы"
+}

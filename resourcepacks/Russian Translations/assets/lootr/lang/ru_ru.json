@@ -1,0 +1,11 @@
+{
+    "lootr.toast.decay.complete": "Контейнер распался!",
+    "lootr.toast.decay.message": "Осталось секунд: %s.",
+    "lootr.toast.decay.ongoing": "Контейнер распадается!",
+    "lootr.toast.decay.start": "Контейнер распадается!",
+    "lootr.toast.refresh.complete": "Контейнер обновлён!",
+    "lootr.toast.refresh.complete_message": "Появились новые предметы!",
+    "lootr.toast.refresh.message": "Осталось секунд: %s.",
+    "lootr.toast.refresh.ongoing": "Контейнер обновляется!",
+    "lootr.toast.refresh.start": "Контейнер обновляется!"
+}

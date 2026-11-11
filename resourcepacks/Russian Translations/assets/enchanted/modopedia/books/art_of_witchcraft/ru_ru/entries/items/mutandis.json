@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:mutandis"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:mutandis"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Мутандис",
+          "template": "modopedia:page/headered_text",
+          "text": "Мутандис превращает растения в другие виды, которые иначе не получить.\n\nПри подходящих условиях блок, на котором он применён, может $(b)$(el:herbology/mutations)мутировать$(/el)$(/b) в другой блок."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:kettle/mutandis",
+          "template": "enchanted:recipe/kettle"
+        }
+      ]
+    }
+  ],
+  "title": "Мутандис"
+}

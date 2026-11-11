@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:attuned_stone"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:attuned_stone"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Настроенные камни",
+          "template": "modopedia:page/headered_text",
+          "text": "Настроенный камень — это алмаз, наполненный магической энергией.\n\nЕго можно зарядить и носить как хранилище $(b)$(el:blocks/altar)силы алтаря$(/el)$(/b), чтобы использовать магию круга без алтаря. Он также нужен для создания многих магических инструментов."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:attuned_stone",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Настроенные камни"
+}
