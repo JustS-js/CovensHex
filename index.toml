@@ -169,7 +169,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "c1ac9d31b8d74ec571dddfa94f588679ec54fa0c3e1fc8e65e81d004872970d1"
+hash = "d83d3de28392a9d75f7f3e476717b19bcca1f4c06b5c0e6a7135a98d9d7dda18"
 metafile = true
 
 [[files]]
@@ -697,7 +697,7 @@ hash = "7e89803d750ecd8d344668a85a5629fce79c090f1fd4a483ebd459e9afef15fa"
 
 [[files]]
 file = "resourcepacks/Party Trick на русском.zip"
-hash = "9af8cad3340d13bc0a6b063ca6a64b52ee6c4538f8ed8a2586ed0b32799d15c1"
+hash = "489a02ef45d1850be03079394fea1aca161945a0ab8c7325890de85c24b48262"
 
 [[files]]
 file = "resourcepacks/Scriptor на русском.zip"
@@ -717,8 +717,8 @@ hash = "361c4d28651fc1c2cb4c59d19d1dfc68d98cd8aa149b6cf80af2a8b0ba56cc2b"
 
 [[files]]
 file = "resourcepacks/Trickster на русском.zip"
-hash = "654ccf0cb24f975f925abdd276ada4bb305dfec42610dc0443801282c0b73ffa"
+hash = "ea8e1d3f1d31b7812529b8f30d09197f2146e2b210d572640e6c9a8d1c96a8fc"
 
 [[files]]
 file = "resourcepacks/Общий русификатор.zip"
-hash = "7eb8943191a884c872ea83b2e96b7e8bb636a41481e5cc76c5471cc0d9775dbc"
+hash = "6c154840a11ae08489d286c60104098e66e76fb106bf39996276134f9ae4cb50"

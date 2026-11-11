@@ -1,8 +1,8 @@
 name = "Coven's Hex Patcher"
-filename = "covenshexpatcher-1.0.4.jar"
+filename = "covenshexpatcher-1.0.5.jar"
 side = "both"
 
 [download]
-url = "https://gitlab.com/api/v4/projects/88760971/packages/generic/covenshexpatcher/1.0.4/covenshexpatcher-1.0.4.jar"
+url = "https://gitlab.com/api/v4/projects/88760971/packages/generic/covenshexpatcher/1.0.5/covenshexpatcher-1.0.5.jar"
 hash-format = "sha256"
-hash = "4aa9ea65c0fbdea302465ac03040990210c46f3153b54e9369b854ba8345734c"
+hash = "a9113462f9b77fb0e13454987c1fececfa5ca60d665943da58d7d513ec4142c8"
