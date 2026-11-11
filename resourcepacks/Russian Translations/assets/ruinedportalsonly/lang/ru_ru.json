@@ -1,0 +1,20 @@
+{
+    "config.ruinedportalsonly.nether_portals_option.custom": "Свой список",
+    "config.ruinedportalsonly.nether_portals_option.custom.tooltip": "Порталы можно создавать только в биомах и структурах из файла настроек",
+    "config.ruinedportalsonly.nether_portals_option.everywhere": "Везде",
+    "config.ruinedportalsonly.nether_portals_option.everywhere.tooltip": "Порталы можно создавать в Незере где угодно",
+    "config.ruinedportalsonly.nether_portals_option.ruined_portals_only": "Только в разрушенных порталах",
+    "config.ruinedportalsonly.nether_portals_option.ruined_portals_only.tooltip": "Порталы можно создавать в Незере только внутри разрушенных порталов",
+    "config.ruinedportalsonly.nether_portals_option.tooltip": "Создание порталов в Незере",
+    "config.ruinedportalsonly.overworld_portals_option.custom": "Свой список",
+    "config.ruinedportalsonly.overworld_portals_option.custom.tooltip": "Порталы можно создавать только в биомах и структурах из файла настроек",
+    "config.ruinedportalsonly.overworld_portals_option.everywhere": "Везде",
+    "config.ruinedportalsonly.overworld_portals_option.everywhere.tooltip": "Порталы можно создавать в Верхнем мире где угодно",
+    "config.ruinedportalsonly.overworld_portals_option.ruined_portals_only": "Только в разрушенных порталах",
+    "config.ruinedportalsonly.overworld_portals_option.ruined_portals_only.tooltip": "Порталы можно создавать в Верхнем мире только внутри разрушенных порталов",
+    "config.ruinedportalsonly.overworld_portals_option.tooltip": "Создание порталов в Верхнем мире",
+    "message.ruinedportalsonly.notice_nether.custom": "Здесь портал не зажжётся. Попробуйте другой биом или структуру",
+    "message.ruinedportalsonly.notice_nether.ruined_portals_only": "Портал можно зажечь только внутри разрушенного портала — найдите и восстановите его",
+    "message.ruinedportalsonly.notice_overworld.custom": "Здесь портал не зажжётся. Попробуйте другой биом или структуру",
+    "message.ruinedportalsonly.notice_overworld.ruined_portals_only": "Портал можно зажечь только внутри разрушенного портала — найдите и восстановите его"
+}

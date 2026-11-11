@@ -1373,6 +1373,10 @@ file = "resourcepacks/Russian Translations/assets/roomfortwo/lang/ru_ru.json"
 hash = "4404d904d07603057b21b14ab950a011455fa53cac7e137d6fa12a65fd92d5aa"
 
 [[files]]
+file = "resourcepacks/Russian Translations/assets/ruinedportalsonly/lang/ru_ru.json"
+hash = "07d6581e2b95893199ebbc7360da00a05584e670d62294af04002433ac23fce3"
+
+[[files]]
 file = "resourcepacks/Russian Translations/assets/scriptor/lang/ru_ru.json"
 hash = "336e3e577bd722b92637d22056cb56898e0658867031a8cbd1c813caad8d6047"
 
