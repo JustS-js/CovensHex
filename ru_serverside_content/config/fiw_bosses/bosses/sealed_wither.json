@@ -293,7 +293,8 @@
     "damageLuck": 0.5,
     "maxChance": 0.9,
     "commands": [
-      "tellraw @a [{\"text\":\"Печать сломлена.\",\"color\":\"dark_purple\",\"bold\":true}]"
+      "tellraw @a [{\"text\":\"Печать сломлена.\",\"color\":\"dark_purple\",\"bold\":true}]",
+      "history global unlock nether"
     ],
     "participantCommands": [
       "xp add {player} 15 levels",
