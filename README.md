@@ -4,13 +4,25 @@
 
 You were cursed and cast out of the magical order. Now you are a coven of exiles, and every bit of magic has to be learned again from the start.
 
-Begin with the oldest craft: spells spoken word by word with Scriptor Magicae. Defeat the Warden of the Sealed Gate to break the first seal and open the Nether, where the rituals of Enchanted: Witchcraft await. Slay the Ender Dragon to break the second, and the far End will teach you the most refined magic of all: Trickster.
-
 Three ages of magic. Two seals. One coven.
+
+### The three ages
+
+1. **Scriptor Magicae** is the oldest craft and is open from the start. Spells are spoken word by word, and the words are different in every world: find tomes and scraps, work out what the words mean and write your own spells.
+2. **Enchanted: Witchcraft** opens for you the first time you set foot in the Nether. The first seal is the way there: an ordinary Nether portal will not light. Find a ruined portal, restore its frame and light it there. This works the same in the Nether, so guard your way back. A rare Scriptor artifact can also send you through.
+3. **Trickster** opens when you pass through an End gateway to the outer islands. The second seal is the Ender Dragon: a gateway appears only after it is slain.
+
+Each player unlocks Enchanted and Trickster on their own.
+
+### Good to know
+
+- Lost Trinkets do not unlock at random. Trinkets are found in structure chests, and bosses drop trinket pouches. A trinket works while it is worn as an accessory.
+- Ars Elixirum replaces vanilla brewing: elixirs are brewed in a glass cauldron, see its compendium.
 
 ### Notes
 
-- Coven's Hex Patcher fixes bugs in other mods and hardcoded text. You can remove `covenshexpatcher-[version].jar` if you don't trust it.
+- Coven's Hex Patcher fixes bugs in other mods and hardcoded text, and adds the trinket loot. You can remove `covenshexpatcher-[version].jar` if you don't trust it, but the trinkets will no longer appear in chests.
+- `ru_serverside_content/` holds the configs for the Russian-speaking server. They are not part of the client pack.
 
 ---
 
@@ -20,12 +32,29 @@ Three ages of magic. Two seals. One coven.
 
 Вас прокляли и изгнали из магического общества. Теперь вы ковен изгнанников, и всю магию придётся осваивать заново.
 
-Начинайте с самого древнего искусства: заклинаний, произнесённых слово за словом, в Scriptor Magicae. Победи Стража Запечатанных Врат, чтобы сломать первую печать и открыть Незер, где ждут ритуалы Enchanted: Witchcraft. Убей Эндер-дракона, чтобы сломать вторую, и дальний Край научит тебя самой изощрённой магии: Trickster.
-
 Три эпохи магии. Две печати. Один ковен.
+
+### Три эпохи
+
+1. **Scriptor Magicae** — самое древнее искусство, оно открыто с самого начала. Заклинания произносятся слово за словом, и в каждом мире слова свои: ищите тома и обрывки, разгадывайте значения слов и составляйте собственные заклинания.
+2. **Enchanted: Witchcraft** откроется вам, когда вы впервые попадёте в Незер. Путь туда и есть первая печать: обычный портал в Незер не зажигается. Найдите разрушенный портал, восстановите рамку и зажгите его там. В Незере правило то же, так что берегите обратный путь. Отправить туда может и редкий артефакт Scriptor.
+3. **Trickster** откроется, когда вы пройдёте через шлюз Края к дальним островам. Вторая печать — Эндер-дракон: шлюз появляется только после его убийства.
+
+Enchanted и Trickster каждый игрок открывает сам.
+
+### Полезно знать
+
+- Тринкеты Lost Trinkets не открываются случайно. Их находят в сундуках структур, а с боссов выпадают мешочки с тринкетами. Тринкет действует, пока надет как аксессуар.
+- Ars Elixirum заменяет обычное зельеварение: эликсиры варятся в стеклянном котле, подробности — в его справочнике.
+
+### На русском сервере
+
+- Незер закрыт, пока не побеждён рейдовый босс — Страж Запечатанных Врат. Победа открывает Незер для всех, а участники рейда сразу получают Enchanted. Остальные получат его при первом входе в Незер.
+- Край открывает администрация сервера.
+- Слова заклинаний Scriptor на сервере русские.
 
 ### Примечания
 
+- Русский перевод — ресурспак «Russian Translations». Включите его в «Настройки → Пакеты ресурсов».
 - В `ru_serverside_content/` лежат конфиги для русскоязычного сервера. В клиентскую сборку они не входят.
-- В сборке есть необязательные ресурспаки с русским переводом.
-- Coven's Hex Patcher исправляет ошибки других модов и захардкоженный текст. Если не доверяешь этому файлу, можно удалить `covenshexpatcher-[версия].jar`.
+- Coven's Hex Patcher исправляет ошибки других модов и захардкоженный текст, а также раскладывает тринкеты по сундукам. Если не доверяете этому файлу, можно удалить `covenshexpatcher-[версия].jar`, но тогда тринкетов в сундуках не будет.
