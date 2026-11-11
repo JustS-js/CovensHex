@@ -10,7 +10,7 @@ hash = "4258b16a0239ca100d60ef5e52a9b7e3a27f016dc91eaf52a3308fd922a25647"
 
 [[files]]
 file = "config/historystages/individual/witchcraft.json"
-hash = "8c709a41a5522b0ee63f82410bc74ac68ea3ec1e795a70fcb6ff44af780b3675"
+hash = "6a3313923e7366bae4adee6fc3e0b67fdce3940206e35f74805eea8d8c2d2571"
 
 [[files]]
 file = "config/historystages/settings/gameplay.toml"
@@ -500,6 +500,11 @@ metafile = true
 [[files]]
 file = "mods/room-for-two.pw.toml"
 hash = "a05a01bc4628b5346222784f80d2caa0f53baa90e30abecb5dba1ee95a431d7b"
+metafile = true
+
+[[files]]
+file = "mods/ruined-portals-only.pw.toml"
+hash = "254e694193355a3aaf6678277d0029431b853d339e00d42d03a74de0efd71562"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Ruined Portals Only"
+filename = "ruinedportalsonly-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LEKXhKHz/versions/OrGZQiyh/ruinedportalsonly-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "8a6326a0591287934004cd1043f6cb994bdc29496da3f0bfdaafe9ef68ddd20c710e5cd7cfe59ddbcc9ab3cb725cd6bcc40aa4aa78e5a35936ddaa27ce6c5d21"
+
+[update]
+[update.modrinth]
+mod-id = "LEKXhKHz"
+version = "OrGZQiyh"

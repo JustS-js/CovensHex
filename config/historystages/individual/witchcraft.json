@@ -6,10 +6,8 @@
     "mode": "any",
     "triggers": [
       {
-        "type": "stat",
-        "category": "killed",
-        "id": "minecraft:wither",
-        "count": 1
+        "type": "dimension",
+        "id": "minecraft:the_nether"
       }
     ]
   },
