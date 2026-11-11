@@ -169,7 +169,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "d83d3de28392a9d75f7f3e476717b19bcca1f4c06b5c0e6a7135a98d9d7dda18"
+hash = "44551285e33272061af094c3abb9bfcf7853a955bacec92699e0dd972356a00f"
 metafile = true
 
 [[files]]
@@ -680,8 +680,12 @@ file = "resourcepacks/Russian Translations/assets/cristellib/lang/ru_ru.json"
 hash = "f445e57fbb2e234eb433063b57bceca560bdbb839920d34d16559817e6fde67c"
 
 [[files]]
+file = "resourcepacks/Russian Translations/assets/elixirum/font/elixirum.json"
+hash = "9c7efdae0d02aae007ba635ad91a8e3c2ac422ee4ac2b99c4dd4330ecd9358b7"
+
+[[files]]
 file = "resourcepacks/Russian Translations/assets/elixirum/lang/ru_ru.json"
-hash = "d2a980a2b88e4b81b60344fedaed2410aa847ee479b98b58214ba478b17b6871"
+hash = "95803f12fd7cb6a30896d2a09d2606dcfc4721a686f3a93a20409182de1d4191"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/enchanted/lang/ru_ru.json"
@@ -1993,7 +1997,7 @@ hash = "0271cb30d7fff17596867bf03644a3e7407f8e1baf610af4663d44ddf0c23959"
 
 [[files]]
 file = "resourcepacks/Russian Translations/pack.png"
-hash = "bc9a0c887e3503bb6b89c26e59bef236888a2ad959ec1a359bd8d5a7bebf39d3"
+hash = "517a30d97df05c28daf10532270d59110d0184137fd9877f155e016202a6887c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/versions.txt"
