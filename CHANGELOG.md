@@ -2,6 +2,34 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [1.2.0] — 2026-11-13
+
+Existing worlds keep working.
+
+### Added
+- **Potion Sauce now works with Ars Elixirum.** Put food in the bottom slots of a brewing stand and a potion (drinkable, splash or lingering, from any mod) or an Ars Elixirum elixir in the top slot. The food gets the potion's effects, which apply when you eat it. They last a third as long, and instant effects are one level weaker. Hoppers can fill the bottom slots too, one food item per slot.
+- **Cardinal Components API** 6.1.3, a library for Trickster.
+- **OctoLib**, a library for YAGM.
+
+### Changed
+- Coven's Hex Patcher was updated to 1.0.8.
+- **YAGM** was updated to 0.3.2. For the first 72 hours after death, only the owner can open or break a gravestone; after that anyone can. It also improves compatibility with Accessories and Sophisticated Backpacks.
+- **Contractual** was removed.
+- You can no longer open a backpack that another player is wearing.
+- Trickster: the guidebook is no longer handed out when you first join. Craft it instead.
+- Trickster: spells can no longer move unbreakable blocks (bedrock, portal frames, spawners) or extended pistons.
+- Trickster: a scroll is always used up when cast, delays are limited to 0–24000 ticks, and moving Party Trick decorations costs mana.
+- Scriptor: every spell costs at least 1, so reagents no longer remove the cooldown.
+- New installs use English by default and have the Russian Translations resource pack enabled.
+- `options.txt` is no longer overwritten on updates, so your own settings are kept.
+- The Sophisticated Backpacks Battery Upgrade can no longer be crafted: no mod in the pack uses energy.
+
+### Fixed
+- Scriptor, Enchanted, Trickster and Sophisticated Backpacks/Storage: many item duplication bugs and ways to crash or freeze the server.
+- Sophisticated Backpacks: the XP Pump upgrade counted levels the vanilla way and, with Enchanting Overhauled, could create experience.
+- Sophisticated Backpacks: a bundle in an upgrade slot no longer duplicates its contents.
+- Sophisticated Backpacks: storage settings screens close when you walk away.
+
 ## [1.1.0] — 2026-11-12
 
 The pack is now called **Coven's Hex**. Existing worlds keep working.

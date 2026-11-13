@@ -73,6 +73,10 @@ file = "config/sophisticatedbackpacks-server.toml"
 hash = "8b2efbb6ce73997b0d70ea3e6c70f5abc281a6c65f3188df9871fd64874afc66"
 
 [[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "687bfb23fafb281ef8c4728f9b2d79351e2aad6aa18924a21a5956f24d51d70b"
+
+[[files]]
 file = "config/trickster-config.json5"
 hash = "aae88e50810858ea53806c70e894d0d9ad0fc67e696b44497aac2da451155d9d"
 
