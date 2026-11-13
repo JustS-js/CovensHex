@@ -1,6 +1,5 @@
 Мод и версия, под которую сделан перевод:
 Ars Elixirum 0.2.2
-Contractual 0.1.0-release
 Dungeons Dimensions: Nether 1.3.3
 Enchanted 4.2.7
 Enchanting Overhauled 2.1.6 (перевод: @oops_pio)

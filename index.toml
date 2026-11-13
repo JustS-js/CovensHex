@@ -69,6 +69,10 @@ file = "config/sodium-extra-options.json"
 hash = "00bb54da4f1e980681768471593d1d60f2555bf8e7be9d0c3f4e3e199fc39b98"
 
 [[files]]
+file = "config/trickster-config.json5"
+hash = "aae88e50810858ea53806c70e894d0d9ad0fc67e696b44497aac2da451155d9d"
+
+[[files]]
 file = "icon.png"
 hash = "94366965eeac6dddd2fcd942b91a873bca23fbc3009373ef83a077f244d1b610"
 
@@ -138,6 +142,11 @@ hash = "b949add92d8a4c1890c780d24eb8653bd4be8b54240a3066b89f86683653d743"
 metafile = true
 
 [[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
+metafile = true
+
+[[files]]
 file = "mods/cats-dont-care.pw.toml"
 hash = "a8d18cbf2a88041f019a41da5a0b98db239f3ae8ef849cafbdd369f0738bdcf8"
 metafile = true
@@ -168,13 +177,8 @@ hash = "6362cc6c134a44c59ed023b7b443c14afe955da58158dee421141976bdeb599f"
 metafile = true
 
 [[files]]
-file = "mods/contractual.pw.toml"
-hash = "8dd2c2ba3636216bf47efb030af040b2e329fac44653d07ba2b6a7270ff12fc1"
-metafile = true
-
-[[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "e6eb92bac1f7ad81e3881ad827524b05ddc1320b2ba8efa5df6933a2ace93a80"
+hash = "db88ebe9b257b6d5918595334186ff9fd7d10e5bc69feb4aa091cbfa1262f336"
 metafile = true
 
 [[files]]
@@ -523,6 +527,11 @@ hash = "72de69bd9152f84338651338424c81728e10d16e9e03cb03dfc97e7b62662bcd"
 metafile = true
 
 [[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "57251faf889ef2f05aac744cd6c4c753670fe246d596fe9e813a6b061ca07118"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "c321bf91a7e35e59f0495d7674f82eba07da57fe3cbeb81477c382970a88727d"
 metafile = true
@@ -639,7 +648,7 @@ metafile = true
 
 [[files]]
 file = "mods/yagm.pw.toml"
-hash = "ac9c3beffae11bed604ea1ef9652e4cdd76671c3d391804228904ed8d41049b3"
+hash = "b8a7da620fe113be59e240ba6c1469a78d64c7b3738a924345b6458d00bcfc22"
 metafile = true
 
 [[files]]
