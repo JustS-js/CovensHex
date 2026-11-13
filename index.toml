@@ -69,8 +69,16 @@ file = "config/sodium-extra-options.json"
 hash = "00bb54da4f1e980681768471593d1d60f2555bf8e7be9d0c3f4e3e199fc39b98"
 
 [[files]]
+file = "config/sophisticatedbackpacks-server.toml"
+hash = "8b2efbb6ce73997b0d70ea3e6c70f5abc281a6c65f3188df9871fd64874afc66"
+
+[[files]]
 file = "config/trickster-config.json5"
 hash = "aae88e50810858ea53806c70e894d0d9ad0fc67e696b44497aac2da451155d9d"
+
+[[files]]
+file = "config/yagm.yaml"
+hash = "b07f2322abca8c7ab4c02d02e53d4dc6233247cd52dd5463c230296c8c255ffc"
 
 [[files]]
 file = "icon.png"
@@ -691,10 +699,6 @@ hash = "14a46267f8c0f9b4b0464f803e581e46830f08d549f4012bf8cbec63cc3e6bc1"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/biolith/lang/ru_ru.json"
 hash = "6dff88bcd43b553167e351831c879abd76ccee60a279de44ac3509f8413534b2"
-
-[[files]]
-file = "resourcepacks/Russian Translations/assets/contractual/lang/ru_ru.json"
-hash = "bd4a789bdc34b4a2f4243576d648cb49b64db53427855888cad197d9bfb12ad8"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/cpm/lang/ru_ru.json"
@@ -2030,4 +2034,4 @@ hash = "517a30d97df05c28daf10532270d59110d0184137fd9877f155e016202a6887c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/versions.txt"
-hash = "f3da5c3399a99940b0f04427691b4b4ff9d95317e9f9a09b70d89364a310ec20"
+hash = "14fbac1ca0d5c6b7c8be322c93aa6d6e8d025cb27a3e731b091ee5be14d46c3d"
