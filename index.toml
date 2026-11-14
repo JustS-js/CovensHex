@@ -89,10 +89,6 @@ file = "icon.png"
 hash = "94366965eeac6dddd2fcd942b91a873bca23fbc3009373ef83a077f244d1b610"
 
 [[files]]
-file = "justsmp-gateways-config.patch"
-hash = "da901049118817451443b3bc69a341d1623b5c61184a654aeb8f9f55cb1b4186"
-
-[[files]]
 file = "mods/accessories-compat-layer.pw.toml"
 hash = "65fafb1360227deebc0ebebacacac77a39183588df734a02dc43199d7652b30d"
 metafile = true
@@ -194,7 +190,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "db88ebe9b257b6d5918595334186ff9fd7d10e5bc69feb4aa091cbfa1262f336"
+hash = "597bc02dadaf17daa7722b1d33df5e7d38ed0a7d9374935c4a636ce5e721bda9"
 metafile = true
 
 [[files]]

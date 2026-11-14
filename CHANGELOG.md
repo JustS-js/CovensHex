@@ -2,6 +2,43 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [1.2.1] — 2026-11-15
+
+Existing worlds keep working.
+
+### Changed
+- Coven's Hex Patcher was updated to 1.0.9.
+- **Antique Atlas / Surveyor:** maps are no longer shared. Each player sees only the terrain, structures and markers they have explored themselves. Other players appear on the map only when they are close enough to see.
+- **Surveyor:** a player can have at most 100 markers per dimension, and markers can't be added or removed faster than 5 per second.
+- **Immersive Gateways:** the paired gateway is now placed 1024–4096 blocks away instead of up to about 8000, and always inside the world border.
+- **Artistry:** posters can only be edited (drawing, images, resizing, signing) from close range and where you are allowed to build. Uploaded images are limited to 16 MB per player per server session and 4 GB for the whole server.
+- **Ars Elixirum:** a collection can hold at most 256 entries, and entries no longer keep custom names or descriptions.
+- **YAGM:** the death log keeps the last 10 deaths per player. Items with Curse of Vanishing disappear on death instead of going into the gravestone, and accessories follow Accessories' own drop rules.
+- **Copper golems** (VanillaBackport) only put items into vanilla chests and trapped chests.
+
+### Fixed
+- **YAGM:**
+- A gravestone holding a large inventory no longer disconnects players who come near it.
+- A gravestone removed by a mod or an explosion keeps its contents instead of spilling them.
+- A gravestone falling into the void now stays in place instead of disappearing.
+- Moving or dropping a gravestone no longer resets its 72-hour owner-only timer.
+- `/yagm restore` no longer duplicates items.
+- **Artistry:** a single image upload could make the server allocate up to 2 GB of memory.
+- **Accessories:** a player can no longer change the accessories of entities that are far away or not allowed. Invalid accessory packets no longer cause errors.
+- **Brewin' and Chewin':**
+- The keg no longer loses items when you click a recipe in the recipe book.
+- Moving a recipe into the keg with JEI can no longer pull items from the wrong slots or throw errors.
+- Filling the keg no longer uses up more containers than it can take.
+- **Golem Overhaul:** the barrel golem no longer duplicates items.
+- **Enchanting Overhauled:** upgrading an enchantment now takes the right amount of lapis lazuli.
+- **Galosphere:** cleansing a cursed enchanted book on the echo altar now removes only the curses and keeps the other enchantments.
+- **Naturalist:**
+- A raven no longer duplicates the item it picks up.
+- A backpack can no longer catch a baby animal that someone is riding, or another player's tamed baby.
+- **Lootr:** a client can no longer make the server load or generate far-away chunks.
+- **Let's Do Furniture:** a wardrobe drops its contents when it is destroyed by an explosion or a mod. Armor taken from a wardrobe with a full inventory drops at your feet instead of disappearing.
+- Copper golems no longer lose items in Lootr chests.
+
 ## [1.2.0] — 2026-11-13
 
 Existing worlds keep working.
