@@ -2,6 +2,20 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [2.1.0] — 2026-11-16
+
+Existing worlds keep working. New structure placements apply only to newly generated chunks.
+
+### Changed
+- Coven's Hex Patcher was updated to 1.0.11.
+- **Lost Trinkets:** trinkets can now be found in the new structures: witch huts, the Sorcerer Hut, the Illusioner Tower, the Illager Fort, the Labyrinth, Better Dungeons dungeons, ocean monuments, YUNG's Extras desert ruins, and the Eternal Nether Citadel and Catacombs.
+- **Eternal Nether:** Catacombs now also generate in Cinderscapes' Ashy Shoals, and Piglin Manors in Blackstone Shales.
+
+### Fixed
+- **Blackstone** mined without Silk Touch now drops Eternal Nether's cobbled blackstone, and the Stellarity Hematic Pickaxe bonus still works. Before, Stellarity's loot table replaced Eternal Nether's, so cobbled blackstone could not be obtained.
+- **Lost Trinkets:** End city treasure chests gave a trinket 3 % of the time instead of 15 %.
+- **Lost Trinkets:** houses in Stellarity's End villages gave trinkets twice as often as planned (about 6 % instead of 3 %).
+
 ## [2.0.0] — 2026-11-16
 
 **Start a new world.** The new structures generate only in new chunks, and dungeons, mineshafts, ocean monuments and witch huts now generate differently.
