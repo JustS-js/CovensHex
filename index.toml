@@ -190,7 +190,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "597bc02dadaf17daa7722b1d33df5e7d38ed0a7d9374935c4a636ce5e721bda9"
+hash = "831bd930c491e19b7ee620222d1d147a9b4fe8916e130d86d23ca303f05b3169"
 metafile = true
 
 [[files]]
@@ -231,6 +231,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "9097ec87434086c9a6ec3bdec9a25f65a4a6baefd7d37ab2a90a96e279550698"
+metafile = true
+
+[[files]]
+file = "mods/eternal-nether.pw.toml"
+hash = "a61f48a02513696c93bb0cc6fd1dc9c2a5c7ef2fb4f789dc6b9bc5df2c8a008d"
 metafile = true
 
 [[files]]
@@ -301,6 +306,11 @@ metafile = true
 [[files]]
 file = "mods/history-stages.pw.toml"
 hash = "691a050533931c4f9469cc2a40b8e21e9ebc3e6b877d69ee6ab1675d93e5bb50"
+metafile = true
+
+[[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "5b2241365555857a9878a938b6ee80210c02d4193468a58a253ae4c10b2b4762"
 metafile = true
 
 [[files]]
@@ -469,11 +479,6 @@ hash = "b78698a252cc78aea9aacd32f158e0248a336f50e58d1d1879064820f1f96c5f"
 metafile = true
 
 [[files]]
-file = "mods/patchouli.pw.toml"
-hash = "c0fb35b9b9754549845f905fa6651d7edc5227599bb4e32c4829ca1a975cd93e"
-metafile = true
-
-[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
@@ -491,6 +496,11 @@ metafile = true
 [[files]]
 file = "mods/potion-sauce.pw.toml"
 hash = "a65f343d56e97d46e51fc1c43296e847f6cb16dec974ba37b452e23e4d5088ae"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "989cde9caba6f1b61aae36f9048725335a8da1d90ad33dc57a58ef3c04d6858b"
 metafile = true
 
 [[files]]
@@ -674,8 +684,33 @@ hash = "7a564ec5d0bec615a12e11bc34b07bc1949d8bc1a5dd23ccd86123e9eb6fd98c"
 metafile = true
 
 [[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "08c12b515261f297770fa17af2508f263ccb9c2b30333979cd3c3b0fbbbef23f"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts.pw.toml"
+hash = "95a58cb02bde21978340d0b118c46c96fdfd00d4b34ebefaf4854f2d57ab0875"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-ocean-monuments.pw.toml"
+hash = "07e0336af8b05dfb80a7c1a4e02aad5336afc0b6092d26da6fb3f4a19b2025b6"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-witch-huts.pw.toml"
+hash = "5a719ef389f3637198db988bcef0cb3b444014b1eaa004505f869dae7d4a83fa"
+metafile = true
+
+[[files]]
 file = "mods/yungs-cave-biomes.pw.toml"
 hash = "57ae99f727e3fcd7a1abbc624bf14cafa5f092f2082dcf3edc609289efb25c15"
+metafile = true
+
+[[files]]
+file = "mods/yungs-extras.pw.toml"
+hash = "745fd5cd0b5ddaca6b0fba915428c63a47d32ee9e281c3661b41aa34dd8b653b"
 metafile = true
 
 [[files]]
@@ -707,10 +742,6 @@ hash = "6dff88bcd43b553167e351831c879abd76ccee60a279de44ac3509f8413534b2"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/cpm/lang/ru_ru.json"
 hash = "84739759b8b0f37862a85686dd2cc20470ea2354c5313e2c7ccac2d38b620ec4"
-
-[[files]]
-file = "resourcepacks/Russian Translations/assets/cristellib/lang/ru_ru.json"
-hash = "f445e57fbb2e234eb433063b57bceca560bdbb839920d34d16559817e6fde67c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/elixirum/font/elixirum.json"
@@ -1231,6 +1262,10 @@ hash = "50d22f7a06ca0046690b52766218f79721074dae9f382c02740b7f526d7379b9"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/entityculling/lang/ru_ru.json"
 hash = "ddf85b6a9ec15e2032c4b4b72623b84bc0f740b403ea0b301c7ec80d395ae2bb"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/eternalnether/lang/ru_ru.json"
+hash = "da8ac0a2f792b6d110844de58d4600e4fb4c0372b6e7c484c3762df374542ba8"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/fabric-data-attachment-api-v1/lang/ru_ru.json"
