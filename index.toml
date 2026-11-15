@@ -190,7 +190,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "831bd930c491e19b7ee620222d1d147a9b4fe8916e130d86d23ca303f05b3169"
+hash = "ae527d19f671a64293599a1c11bf67a8bf9fb7dfb2ca83845d3e758f044177e2"
 metafile = true
 
 [[files]]
