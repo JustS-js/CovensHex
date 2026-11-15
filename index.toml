@@ -1412,10 +1412,6 @@ file = "resourcepacks/Russian Translations/assets/partytrick/lavender/entries/gu
 hash = "c861b989ffb2ccde7135f27d7a920c2b244106e4e51b17c1b7237c8731d8e381"
 
 [[files]]
-file = "resourcepacks/Russian Translations/assets/patchouli/lang/ru_ru.json"
-hash = "e7a987d26aca9ef65aa2994e4a09abc53edbf339ca34d1c4c62f7837242105c9"
-
-[[files]]
 file = "resourcepacks/Russian Translations/assets/radial-hat/lang/ru_ru.json"
 hash = "7b4a296fd392501d4791094a2a223f9ebee1eb5ddf9c41b8dac3c978c5f0dda1"
 
@@ -2073,4 +2069,4 @@ hash = "517a30d97df05c28daf10532270d59110d0184137fd9877f155e016202a6887c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/versions.txt"
-hash = "14fbac1ca0d5c6b7c8be322c93aa6d6e8d025cb27a3e731b091ee5be14d46c3d"
+hash = "915bd7822ef628cd4d9c808bf117acabc70aefb0fd159ce2a3e138edc109f9a1"
