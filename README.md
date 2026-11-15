@@ -26,7 +26,7 @@ Each player unlocks Enchanted and Trickster on their own.
 
 ---
 
-# Coven's Hex
+# Проклятье Ковена
 
 **Minecraft 1.21.1 · Fabric 0.20.1**
 
@@ -36,20 +36,20 @@ Each player unlocks Enchanted and Trickster on their own.
 
 ### Три эпохи
 
-1. **Scriptor Magicae** — самое древнее искусство, оно открыто с самого начала. Заклинания произносятся слово за словом, и в каждом мире слова свои: ищите тома и обрывки, разгадывайте значения слов и составляйте собственные заклинания.
-2. **Enchanted: Witchcraft** откроется вам, когда вы впервые попадёте в Незер. Путь туда и есть первая печать: обычный портал в Незер не зажигается. Найдите разрушенный портал, восстановите рамку и зажгите его там. В Незере правило то же, так что берегите обратный путь. Однако, порталы — не единственный путь между мирами. Магия способна на безумные вещи!
-3. **Trickster** откроется, когда вы пройдёте через шлюз Края к дальним островам. Вторая печать — Эндер-дракон: шлюз появляется только после его убийства.
+1. **Scriptor Magicae** - самое древнее искусство, оно открыто с самого начала. Заклинания произносятся слово за словом, и в каждом мире слова свои: ищите тома и обрывки, разгадывайте значения слов и составляйте собственные заклинания.
+2. **Enchanted: Witchcraft** откроется вам, когда вы впервые попадёте в Незер. Путь туда и есть первая печать: обычный портал в Незер не зажигается. Найдите разрушенный портал, восстановите рамку и зажгите его там. В Незере правило то же, так что берегите обратный путь. Однако, порталы - не единственный путь между мирами. Магия способна на безумные вещи!
+3. **Trickster** откроется, когда вы пройдёте через шлюз Края к дальним островам. Вторая печать - Эндер-дракон: шлюз появляется только после его убийства.
 
 Enchanted и Trickster каждый игрок открывает сам.
 
 ### Полезно знать
 
 - Тринкеты Lost Trinkets не открываются случайно. Их находят в сундуках структур, а с боссов выпадают мешочки с тринкетами. Тринкет действует, пока надет как аксессуар.
-- Ars Elixirum заменяет обычное зельеварение: эликсиры варятся в стеклянном котле, подробности — в его справочнике.
+- Ars Elixirum заменяет обычное зельеварение: эликсиры варятся в стеклянном котле, подробности - в его справочнике.
 
 ### Примечания
 
-- Русский перевод — ресурспак «Russian Translations». Включите его в «Настройки → Пакеты ресурсов».
+- Русский перевод - ресурспак «Russian Translations». Включите его в «Настройки → Пакеты ресурсов».
 - Coven's Hex Patcher исправляет ошибки других модов и захардкоженный текст, а также раскладывает тринкеты по сундукам. Если не доверяете этому файлу, можно удалить `covenshexpatcher-[версия].jar`, но тогда тринкетов в сундуках не будет.
 
 ---
@@ -58,7 +58,7 @@ Enchanted и Trickster каждый игрок открывает сам.
 
 Coven's Hex is a list of links: every mod below is downloaded from its official Modrinth page and remains the work and property of its authors, under its own license. Coven's Hex does not include, re-upload or modify the mods' files. Bug and compatibility fixes are applied at runtime by a separate mod, Coven's Hex Patcher. Huge thanks to all the authors!
 
-Coven's Hex — это список ссылок: каждый мод ниже скачивается со своей официальной страницы Modrinth и остаётся работой и собственностью своих авторов на условиях своей лицензии. Coven's Hex не содержит, не перезаливает и не изменяет файлы модов. Исправления ошибок и совместимости применяются во время игры отдельным модом Coven's Hex Patcher. Огромное спасибо всем авторам!
+Coven's Hex - это список ссылок: каждый мод ниже скачивается со своей официальной страницы Modrinth и остаётся работой и собственностью своих авторов на условиях своей лицензии. Coven's Hex не содержит, не перезаливает и не изменяет файлы модов. Исправления ошибок и совместимости применяются во время игры отдельным модом Coven's Hex Patcher. Огромное спасибо всем авторам!
 
 **Amplified Nether** is made by [Stardust Labs](https://modrinth.com/organization/stardust-labs) ([mod page](https://modrinth.com/mod/amplified-nether)). **Stellarity** is made by kohara and the Prismatic Shards team ([mod page](https://modrinth.com/mod/stellarity)).
 **Amplified Nether** создан [Stardust Labs](https://modrinth.com/organization/stardust-labs). **Stellarity** создан kohara и командой Prismatic Shards.
@@ -94,6 +94,8 @@ Coven's Hex — это список ссылок: каждый мод ниже �
 | [Enchanting Overhauled](https://modrinth.com/mod/enchanting-overhauled) | JohnSmith474 | All Rights Reserved |
 | [Enchantments Encore](https://modrinth.com/mod/enchantments-encore) | Explorer's Eden | GPL-3.0-or-later |
 | [Entity Culling](https://modrinth.com/mod/entityculling) | vicisacat, Pelotrio, tr7zw | tr7zw Protective License |
+| [Eternal Nether](https://modrinth.com/mod/eternal-nether) | Fuzs, LunaPixelStudios, izofar, tamlighter, L2 | MIT |
+| [Extensible Enums](https://modrinth.com/mod/extensible-enums) (bundled in Illager Invasion / внутри Illager Invasion) | Fuzs | MPL-2.0 |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | Player7457, modmuss50 | Apache-2.0 |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | Player7457, modmuss50 | Apache-2.0 |
 | [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated) | MehVahdJukaar, vectorwing, Cassian, ProbablyEkho | MIT |
@@ -108,6 +110,7 @@ Coven's Hex — это список ссылок: каждый мод ниже �
 | [Headpat a Friend!](https://modrinth.com/mod/headpat) | enjarai, Crephan | MIT |
 | [Hide Invis Msgs](https://modrinth.com/mod/hide-invis-msgs) | Bluebird | All Rights Reserved |
 | [History Stages](https://modrinth.com/mod/history-stages) | Bananemdnsa, PixlStudios | History Stages License |
+| [Illager Invasion](https://modrinth.com/mod/illager-invasion) | Safro, LunaPixelStudios, ZekeZ, Fuzs, tamlighter, L2, cowsha | MIT |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RaphiMC | LGPL-3.0-or-later |
 | [Immersive Gateways](https://modrinth.com/mod/immersive-gateways) | Luke100000 | GPL-3.0-only |
 | [Inline](https://modrinth.com/mod/inline) | SamsTheNerd | LGPL-3.0-or-later |
@@ -140,10 +143,10 @@ Coven's Hex — это список ссылок: каждый мод ниже �
 | [Optimized Block Entities [OBE]](https://modrinth.com/mod/obe) | maDU59_ | LGPL-3.0-or-later |
 | [oωo (owo-lib)](https://modrinth.com/mod/owo-lib) | Wisp Forest, BasiqueEvangelist, chyzman, Blodhgarm, glisco | MIT |
 | [Party Trick](https://modrinth.com/mod/partytrick) | AshAxolotl | MIT |
-| [Patchouli](https://modrinth.com/mod/patchouli) | williewillus, Minecraftschurli, Vazkii | CC-BY-NC-SA-3.0 |
 | [Platform](https://modrinth.com/mod/platform) | ItsBlackgear | LGPL-3.0-only |
 | [Polymorph](https://modrinth.com/mod/polymorph) | TheIllusiveC4 | LGPL-3.0-or-later |
 | [Potion Sauce](https://modrinth.com/mod/potion-sauce) | MoriyaShiine, cybercat5555 | All Rights Reserved |
+| [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | Fuzs | MPL-2.0 |
 | [Reliable Recipes](https://modrinth.com/mod/reliable-recipes) | evanbones | MIT |
 | [Resourceful Config](https://modrinth.com/mod/resourceful-config) | Team Resourceful, epic_oreo, ThatGravyBoat | MIT |
 | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) | Team Resourceful, ThatGravyBoat, epic_oreo | MIT |
@@ -179,11 +182,16 @@ Coven's Hex — это список ссылок: каждый мод ниже �
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | isxander | LGPL-3.0-or-later |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | Refresh Studios, YUNGNICKYOUNG, Drullkus | LGPL-3.0-only |
 | [YUNG's Better Caves](https://modrinth.com/mod/yungs-better-caves) | Refresh Studios, YUNGNICKYOUNG | LGPL-3.0-only |
+| [YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons) | Refresh Studios, Acarii, YUNGNICKYOUNG, Drullkus | LGPL-3.0-only |
+| [YUNG's Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts) | Refresh Studios, YUNGNICKYOUNG, Drullkus | LGPL-3.0-only |
+| [YUNG's Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments) | Refresh Studios, TeraBuildsStuff, YUNGNICKYOUNG, Drullkus | LGPL-3.0-only |
+| [YUNG's Better Witch Huts](https://modrinth.com/mod/yungs-better-witch-huts) | Refresh Studios, YUNGNICKYOUNG, Acarii, Drullkus | LGPL-3.0-only |
 | [YUNG's Cave Biomes](https://modrinth.com/mod/yungs-cave-biomes) | Refresh Studios, GoesBySully, YUNGNICKYOUNG, jaskarth, InfernalStudios, HellionGames, LudoCrypt | All Rights Reserved |
+| [YUNG's Extras](https://modrinth.com/mod/yungs-extras) | Refresh Studios, YUNGNICKYOUNG, Acarii, Drullkus | LGPL-3.0-only |
 | [Zoomify (Zoom)](https://modrinth.com/mod/zoomify) | isxander | LGPL-3.0-only |
 
-**Made for Coven's Hex / Сделано для Coven's Hex:** Coven's Hex Patcher, Lost Trinkets Accessory Compat, Scriptor Voice Chat Integration — Just_S. Russian Translations resource pack — Just_S, oops_pio. The translations are fan translations; the original texts belong to the authors of the mods.
-Ресурспак Russian Translations — любительский перевод текстов модов; оригинальные тексты принадлежат авторам модов.
+**Made for Coven's Hex / Сделано для Coven's Hex:** Coven's Hex Patcher, Lost Trinkets Accessory Compat, Scriptor Voice Chat Integration - Just_S. Russian Translations resource pack - Just_S, oops_pio. The translations are fan translations; the original texts belong to the authors of the mods.
+Ресурспак Russian Translations - любительский перевод текстов модов; оригинальные тексты принадлежат авторам модов.
 
 Coven's Hex is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. / Coven's Hex не является официальным продуктом Minecraft и не связан с Mojang или Microsoft.
 

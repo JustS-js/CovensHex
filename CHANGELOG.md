@@ -2,6 +2,30 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [2.0.0] — 2026-11-16
+
+**Start a new world.** The new structures generate only in new chunks, and dungeons, mineshafts, ocean monuments and witch huts now generate differently.
+
+### Added
+- **Illager Invasion** — new illagers (Sorcerer, Necromancer, Archivist, Invoker, Firecaller, Marauder and others), the Illusioner Tower, Sorcerer Hut, Illager Fort, Labyrinth and Firecaller Hut, and the Imbuing Table. The Imbuing Table raises an enchantment one level above the usual maximum (up to level 4).
+- **Eternal Nether** — the Piglin Manor, the Citadel and the Catacombs with their mobs, the Netherite Bell and new blocks.
+- **YUNG's Better Dungeons, Better Mineshafts, Better Ocean Monuments, Better Witch Huts and YUNG's Extras** — redesigned dungeons, mineshafts, ocean monuments and witch huts, plus small surface structures.
+- **Puzzles Lib**, a library for Illager Invasion and Eternal Nether.
+- Russian translation of Eternal Nether in the Russian Translations resource pack.
+
+### Changed
+- Coven's Hex Patcher was updated to 1.0.10.
+- Dungeons, mineshafts and witch huts now also generate in Nature's Spirit, Galosphere and YUNG's Cave Biomes biomes, and dungeons and mineshafts also under oceans, rivers and beaches. Witch huts appear in every swamp, including Nature's Spirit marshes.
+- **Withered Bone Meal** (Eternal Nether) always uses one item per use and grows the plant up to three times.
+- Wither skeletons drop withered bones instead of bones (Eternal Nether).
+- **Patchouli** was removed: no mod in the pack used it.
+- The Russian translation of Cristel Lib was removed from the Russian Translations resource pack.
+
+### Fixed
+- **Illager Invasion:** the Firecaller's spell no longer replaces blocks under its targets with fire (chests, slabs, carpets, crops). Fire appears only on open ground and only when `mobGriefing` is on.
+- **Illager Invasion:** shift-clicking works with the ninth hotbar slot in the Imbuing Table.
+- **YUNG's Better Ocean Monuments:** ocean explorer maps no longer search for vanilla ocean monuments that never generate, so cartographers make them faster.
+
 ## [1.2.1] — 2026-11-15
 
 Existing worlds keep working.
