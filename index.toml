@@ -395,7 +395,7 @@ metafile = true
 
 [[files]]
 file = "mods/lost-trinkets-accessory-compat.pw.toml"
-hash = "a3384278c4407ef90df641a0ef9c8cc958f8cae061e52bce83ed20bda4316dcf"
+hash = "b8fea17b3dfc2c1a340be904de62cd2d4c44a3023ca42676f642a11aa3743233"
 metafile = true
 
 [[files]]
