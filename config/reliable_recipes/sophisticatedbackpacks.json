@@ -1,0 +1,1158 @@
+[
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_compacting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_deposit_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_feeding_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_filter_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_jukebox_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_magnet_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_magnet_upgrade_from_basic"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_pickup_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_pump_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_refill_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_restock_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:advanced_void_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:anvil_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:auto_blasting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:auto_smelting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:auto_smoking_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:battery_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:blasting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:compacting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:crafting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:deposit_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:everlasting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:feeding_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:filter_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:inception_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:jukebox_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:magnet_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:pickup_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:pump_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:refill_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:restock_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:smelting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:smithing_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:smoking_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_downgrade_tier_1"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_downgrade_tier_2"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_downgrade_tier_3"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_upgrade_omega_tier"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_1"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_1_from_starter"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_2"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_3"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_4"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:stonecutter_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:tank_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:tool_swapper_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:void_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedbackpacks:xp_pump_upgrade"
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/filter_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:string",
+          "count": 2
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:filter_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/pickup_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:sticky_piston",
+          "count": 1
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:pickup_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/compacting_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:piston",
+          "count": 1
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:compacting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/crafting_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:crafting_table",
+          "count": 1
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:crafting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stonecutter_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:stonecutter",
+          "count": 1
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:stonecutter_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/jukebox_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:jukebox",
+          "count": 1
+        },
+        {
+          "id": "enchanted:breath_of_the_goddess",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:jukebox_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/smelting_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:furnace",
+          "count": 1
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:smelting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/smoking_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:smoker",
+          "count": 1
+        },
+        {
+          "id": "enchanted:foul_fume",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:smoking_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/blasting_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:blast_furnace",
+          "count": 1
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:blasting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_downgrade_tier_1_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:flint",
+          "count": 3
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:stack_downgrade_tier_1",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_downgrade_tier_2_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:flint",
+          "count": 4
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:stack_downgrade_tier_2",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_downgrade_tier_3_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:flint",
+          "count": 5
+        },
+        {
+          "id": "enchanted:gypsum",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:stack_downgrade_tier_3",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_pickup_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:pickup_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_compacting_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:compacting_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_compacting_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_jukebox_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:jukebox_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_jukebox_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_deposit_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:deposit_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_deposit_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_restock_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:restock_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_restock_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_tool_swapper_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:tool_swapper_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_tool_swapper_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_filter_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:filter_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:gold_ingot",
+          "count": 2
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_filter_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/auto_smelting_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:smelting_upgrade",
+          "count": 1
+        },
+        {
+          "id": "enchanted:witch_oven",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:auto_smelting_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/auto_smoking_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:smoking_upgrade",
+          "count": 1
+        },
+        {
+          "id": "enchanted:witch_oven",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:auto_smoking_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/auto_blasting_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:blasting_upgrade",
+          "count": 1
+        },
+        {
+          "id": "enchanted:witch_oven",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:auto_blasting_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/smithing_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:smithing_table",
+          "count": 1
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:smithing_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/anvil_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:anvil",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:anvil_upgrade",
+        "count": 1
+      },
+      "power": 500
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/tool_swapper_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "id": "enchanted:exhale_of_the_horned_one",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:tool_swapper_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/deposit_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:chest",
+          "count": 1
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:deposit_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/restock_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:chest",
+          "count": 1
+        },
+        {
+          "id": "enchanted:hint_of_rebirth",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:restock_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/tank_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:glass",
+          "count": 4
+        },
+        {
+          "id": "enchanted:clay_jar",
+          "count": 2
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:tank_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/pump_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:bucket",
+          "count": 1
+        },
+        {
+          "id": "enchanted:tear_of_the_goddess",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:pump_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_pump_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:pump_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:dispenser",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_pump_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/battery_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:redstone_block",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone_charged",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:battery_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_upgrade_starter_tier_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:copper_block",
+          "count": 8
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_upgrade_tier_1_backpacks",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:iron_block",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_1",
+        "count": 1
+      },
+      "power": 500
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/kettle/feeding_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:kettle",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:golden_carrot",
+          "count": 1
+        },
+        {
+          "id": "minecraft:golden_apple",
+          "count": 1
+        },
+        {
+          "id": "minecraft:glistering_melon_slice",
+          "count": 1
+        },
+        {
+          "id": "enchanted:hint_of_rebirth",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:feeding_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/kettle/advanced_feeding_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:kettle",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:feeding_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "minecraft:golden_apple",
+          "count": 1
+        },
+        {
+          "id": "enchanted:rowan_berries",
+          "count": 1
+        },
+        {
+          "id": "enchanted:hint_of_rebirth",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:advanced_feeding_upgrade",
+        "count": 1
+      },
+      "power": 2000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/kettle/xp_pump_upgrade_backpacks",
+    "recipe": {
+      "type": "enchanted:kettle",
+      "ingredients": [
+        {
+          "id": "sophisticatedbackpacks:advanced_pump_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:experience_bottle",
+          "count": 1
+        },
+        {
+          "id": "minecraft:ender_eye",
+          "count": 1
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedbackpacks:xp_pump_upgrade",
+        "count": 1
+      },
+      "power": 2000
+    }
+  }
+]

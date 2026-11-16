@@ -1,0 +1,148 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "trickster:wand",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "category": "misc",
+      "ingredients": [
+        {
+          "item": "enchanted:ent_twig"
+        },
+        {
+          "item": "minecraft:iron_nugget"
+        },
+        {
+          "item": "minecraft:iron_nugget"
+        },
+        {
+          "tag": "c:inks/glowing"
+        }
+      ],
+      "result": {
+        "count": 1,
+        "id": "trickster:wand"
+      }
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "trickster:spell_core",
+    "recipe": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "iDi",
+        "SES",
+        "SAS"
+      ],
+      "key": {
+        "i": {
+          "item": "minecraft:leather"
+        },
+        "D": {
+          "item": "minecraft:gold_ingot"
+        },
+        "E": [
+          {
+            "item": "enchanted:ender_dew"
+          },
+          {
+            "item": "eternalnether:warped_ender_pearl"
+          }
+        ],
+        "S": {
+          "item": "minecraft:tuff"
+        },
+        "A": {
+          "item": "minecraft:amethyst_shard"
+        }
+      },
+      "result": {
+        "count": 1,
+        "id": "trickster:spell_core"
+      }
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "trickster:esoteric_mana",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "category": "misc",
+      "ingredients": [
+        {
+          "item": "minecraft:glass_bottle"
+        },
+        {
+          "item": "minecraft:glow_ink_sac"
+        },
+        {
+          "item": "minecraft:amethyst_shard"
+        },
+        {
+          "item": "enchanted:whiff_of_magic"
+        }
+      ],
+      "result": {
+        "count": 1,
+        "id": "trickster:esoteric_mana"
+      }
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "trickster:charging_array",
+    "recipe": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        " L ",
+        "TST"
+      ],
+      "key": {
+        "L": {
+          "item": "galosphere:lumiere_shard"
+        },
+        "S": {
+          "item": "minecraft:copper_ingot"
+        },
+        "T": {
+          "item": "minecraft:tuff"
+        }
+      },
+      "result": {
+        "count": 1,
+        "id": "trickster:charging_array"
+      }
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "trickster:witch_hat",
+    "recipe": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        " p ",
+        " pm",
+        "psp"
+      ],
+      "key": {
+        "p": {
+          "item": "minecraft:purple_wool"
+        },
+        "m": {
+          "item": "enchanted:spanish_moss"
+        },
+        "s": {
+          "tag": "trickster:scrolls"
+        }
+      },
+      "result": {
+        "count": 1,
+        "id": "trickster:witch_hat"
+      }
+    }
+  }
+]

@@ -1,0 +1,1404 @@
+[
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_compacting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_feeding_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_filter_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_hopper_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_jukebox_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_magnet_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_magnet_upgrade_from_basic"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_pickup_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:advanced_void_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:auto_blasting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:auto_smelting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:auto_smoking_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:basic_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:basic_to_copper_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:basic_to_diamond_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:basic_to_gold_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:basic_to_iron_tier_from_basic_to_copper_tier"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:basic_to_iron_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:basic_to_netherite_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:blasting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:compacting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:compression_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:copper_to_diamond_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:copper_to_gold_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:copper_to_iron_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:copper_to_netherite_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:crafting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:feeding_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:filter_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:gold_to_netherite_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:hopper_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:iron_to_diamond_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:iron_to_gold_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:iron_to_netherite_tier_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:jukebox_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:magnet_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:pickup_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:smelting_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:smoking_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_downgrade_tier_1"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_downgrade_tier_2"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_downgrade_tier_3"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_omega_tier"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_tier_1"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_tier_1_plus"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_tier_2"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_tier_2_from_tier_1_plus"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_tier_3"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_tier_4"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stack_upgrade_tier_5"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:stonecutter_upgrade"
+  },
+  {
+    "action": "remove",
+    "id": "sophisticatedstorage:void_upgrade"
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/filter_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:string",
+          "count": 2
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:filter_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/pickup_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:sticky_piston",
+          "count": 1
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:pickup_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/compacting_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:piston",
+          "count": 1
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:compacting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/crafting_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:crafting_table",
+          "count": 1
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:crafting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stonecutter_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:stonecutter",
+          "count": 1
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stonecutter_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/jukebox_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:jukebox",
+          "count": 1
+        },
+        {
+          "id": "enchanted:breath_of_the_goddess",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:jukebox_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/smelting_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:furnace",
+          "count": 1
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:smelting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/smoking_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:smoker",
+          "count": 1
+        },
+        {
+          "id": "enchanted:foul_fume",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:smoking_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/blasting_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:blast_furnace",
+          "count": 1
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:blasting_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_downgrade_tier_1_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:flint",
+          "count": 3
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stack_downgrade_tier_1",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_downgrade_tier_2_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:flint",
+          "count": 4
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stack_downgrade_tier_2",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_downgrade_tier_3_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:flint",
+          "count": 5
+        },
+        {
+          "id": "enchanted:gypsum",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stack_downgrade_tier_3",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_pickup_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:pickup_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:advanced_pickup_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_compacting_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:compacting_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:advanced_compacting_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_jukebox_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:jukebox_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:advanced_jukebox_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_hopper_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:hopper_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:advanced_hopper_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/advanced_filter_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:filter_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:gold_ingot",
+          "count": 2
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:advanced_filter_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/auto_smelting_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:smelting_upgrade",
+          "count": 1
+        },
+        {
+          "id": "enchanted:witch_oven",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:auto_smelting_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/auto_smoking_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:smoking_upgrade",
+          "count": 1
+        },
+        {
+          "id": "enchanted:witch_oven",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:auto_smoking_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/auto_blasting_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:blasting_upgrade",
+          "count": 1
+        },
+        {
+          "id": "enchanted:witch_oven",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:auto_blasting_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/compression_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:piston",
+          "count": 2
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:compression_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/hopper_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:hopper",
+          "count": 1
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:hopper_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_upgrade_tier_1_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "enchanted:rowan_log",
+          "count": 8
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stack_upgrade_tier_1",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_upgrade_tier_1_plus_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:stack_upgrade_tier_1",
+          "count": 1
+        },
+        {
+          "id": "minecraft:copper_block",
+          "count": 2
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_upgrade_tier_2_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:stack_upgrade_tier_1",
+          "count": 1
+        },
+        {
+          "id": "minecraft:iron_block",
+          "count": 2
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stack_upgrade_tier_2",
+        "count": 1
+      },
+      "power": 500
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/stack_upgrade_tier_2_from_stack_upgrade_tier_1_plus_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:stack_upgrade_tier_1_plus",
+          "count": 1
+        },
+        {
+          "id": "minecraft:iron_block",
+          "count": 2
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:stack_upgrade_tier_2",
+        "count": 1
+      },
+      "power": 500
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/basic_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "minecraft:redstone_torch",
+          "count": 1
+        },
+        {
+          "id": "minecraft:stick",
+          "count": 4
+        },
+        {
+          "id": "enchanted:wood_ash",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:basic_tier_upgrade",
+        "count": 1
+      },
+      "power": 100
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/basic_to_copper_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "minecraft:redstone_torch",
+          "count": 1
+        },
+        {
+          "id": "minecraft:copper_ingot",
+          "count": 8
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:basic_to_copper_tier_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/basic_to_diamond_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:basic_to_gold_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:basic_to_diamond_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/basic_to_gold_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:gold_ingot",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:basic_to_gold_tier_upgrade",
+        "count": 1
+      },
+      "power": 500
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/basic_to_iron_tier_from_basic_to_copper_tier_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:basic_to_copper_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/basic_to_iron_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "minecraft:redstone_torch",
+          "count": 1
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 8
+        },
+        {
+          "id": "enchanted:whiff_of_magic",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/basic_to_netherite_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:basic_to_diamond_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:netherite_ingot",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone_charged",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:basic_to_netherite_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/copper_to_diamond_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:copper_to_gold_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:copper_to_diamond_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/copper_to_gold_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:copper_to_iron_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:gold_ingot",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:copper_to_gold_tier_upgrade",
+        "count": 1
+      },
+      "power": 500
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/copper_to_iron_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "minecraft:redstone_torch",
+          "count": 1
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "id": "enchanted:quicklime",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:copper_to_iron_tier_upgrade",
+        "count": 1
+      },
+      "power": 300
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/copper_to_netherite_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:copper_to_diamond_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:netherite_ingot",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone_charged",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:copper_to_netherite_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/diamond_to_netherite_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "minecraft:redstone_torch",
+          "count": 1
+        },
+        {
+          "id": "minecraft:netherite_ingot",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone_charged",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/gold_to_diamond_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "minecraft:redstone_torch",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/gold_to_netherite_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:netherite_ingot",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone_charged",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:gold_to_netherite_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/iron_to_diamond_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:iron_to_gold_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:iron_to_diamond_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/iron_to_gold_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "minecraft:redstone_torch",
+          "count": 1
+        },
+        {
+          "id": "minecraft:gold_ingot",
+          "count": 8
+        },
+        {
+          "id": "enchanted:attuned_stone",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:iron_to_gold_tier_upgrade",
+        "count": 1
+      },
+      "power": 500
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/wheel/iron_to_netherite_tier_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:wheel",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:iron_to_diamond_tier_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:netherite_ingot",
+          "count": 1
+        },
+        {
+          "id": "enchanted:attuned_stone_charged",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:iron_to_netherite_tier_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/kettle/feeding_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:kettle",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:upgrade_base",
+          "count": 1
+        },
+        {
+          "id": "minecraft:golden_carrot",
+          "count": 1
+        },
+        {
+          "id": "minecraft:golden_apple",
+          "count": 1
+        },
+        {
+          "id": "minecraft:glistering_melon_slice",
+          "count": 1
+        },
+        {
+          "id": "enchanted:hint_of_rebirth",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:feeding_upgrade",
+        "count": 1
+      },
+      "power": 1000
+    }
+  },
+  {
+    "action": "add_recipe",
+    "id": "covenshexpatcher:sophisticated/kettle/advanced_feeding_upgrade_storage",
+    "recipe": {
+      "type": "enchanted:kettle",
+      "ingredients": [
+        {
+          "id": "sophisticatedstorage:feeding_upgrade",
+          "count": 1
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "id": "minecraft:golden_apple",
+          "count": 1
+        },
+        {
+          "id": "enchanted:rowan_berries",
+          "count": 1
+        },
+        {
+          "id": "enchanted:hint_of_rebirth",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "sophisticatedstorage:advanced_feeding_upgrade",
+        "count": 1
+      },
+      "power": 2000
+    }
+  }
+]

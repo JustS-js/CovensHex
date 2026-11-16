@@ -2,7 +2,7 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
-## [3.1.0] — 2026-11-16
+## [3.1.1] — 2026-11-16
 
 Existing worlds keep working. The new Ars Elixirum essences and the fixed essences of Enchanted ingredients appear only in a **new world**: Ars Elixirum assigns essences to ingredients once, when the world is created. New structure loot applies to every chest that has not been opened yet.
 

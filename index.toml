@@ -66,7 +66,19 @@ hash = "34e6af921070c0084418a7a2f143b3380230df65dbd8ed0b27196a73568f8f99"
 
 [[files]]
 file = "config/reliable_recipes/enchanted.json"
-hash = "187833428161922fdc38cc1bcb0001a9bfe475f827a18756c4c0c83bd3d75b45"
+hash = "0e27ff3533edf78ac9eeae97038ca0883134e038e77cc424eb2862f0d418166b"
+
+[[files]]
+file = "config/reliable_recipes/sophisticatedbackpacks.json"
+hash = "6d6fa3fc91252e82b68551fba562474313651687f1055099d4fd22ad70b942b4"
+
+[[files]]
+file = "config/reliable_recipes/sophisticatedstorage.json"
+hash = "967e32358c6bf3eb181da543bccebe92b740752bb35f115849867ae5817cccc9"
+
+[[files]]
+file = "config/reliable_recipes/trickster.json"
+hash = "6362b3c6229fef32aded6aa755dcd721b5e54ccf798d42bcb9e18b6e6665248f"
 
 [[files]]
 file = "config/sodium-extra-options.json"
