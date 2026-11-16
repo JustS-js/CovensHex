@@ -205,12 +205,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-player-models.pw.toml"
-hash = "16a9acc63ac8d1c74a4e54991feb27aabbdfeb05e83a8673e1ea15fd3cade039"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-dimensions-nether.pw.toml"
-hash = "83e9a57ea429b594c8cc290ba6ac3079a80e02f01687cc1833c238081d028471"
+hash = "67de5a51f2c05fd5cb2f79a97b04e23700ba7d23ce2c52ddde9e988af5564d18"
 metafile = true
 
 [[files]]
@@ -446,6 +441,11 @@ metafile = true
 [[files]]
 file = "mods/neruina.pw.toml"
 hash = "2c24a522f7dea9eca02ab7157bc5904041192f55eb95c251ca5b34f7f28fd346"
+metafile = true
+
+[[files]]
+file = "mods/nether-depths-upgrade.pw.toml"
+hash = "420f7f2730c1d7c3ad9d441aabab4f52c53603dded334d82395d6965b0f22f77"
 metafile = true
 
 [[files]]
@@ -694,6 +694,11 @@ hash = "95a58cb02bde21978340d0b118c46c96fdfd00d4b34ebefaf4854f2d57ab0875"
 metafile = true
 
 [[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "c2c1d617091130e57b25c1e5fb95d757465432c71e38302eafa1a1d89498d8ce"
+metafile = true
+
+[[files]]
 file = "mods/yungs-better-ocean-monuments.pw.toml"
 hash = "07e0336af8b05dfb80a7c1a4e02aad5336afc0b6092d26da6fb3f4a19b2025b6"
 metafile = true
@@ -720,7 +725,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "b58657f38f4499e040276b396814983576568ade98e27122ae6ec25c73a1dd14"
+hash = "2e111338ddb9f26dcd774a28c302da3526dab176ca61c0363b6aafd28a814203"
 preserve = true
 
 [[files]]
@@ -1330,10 +1335,6 @@ hash = "31860298c17ad3ff8bdc3e0509a4aeaf3ccac83dfb6686a3a97eaffb23f82e6a"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/losttrinkets/lang/ru_ru.json"
 hash = "aa5c4191787f2e69c098eebb70c4e832badea14c61e4ec3a89f90971b178ab30"
-
-[[files]]
-file = "resourcepacks/Russian Translations/assets/mcd_d_nether/lang/ru_ru.json"
-hash = "27f05b20af224aff12af522eec7dbb4294b532aea99fcc8c9c82b5311252199b"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/minecraft/font/alt.json"

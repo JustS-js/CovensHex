@@ -89,7 +89,6 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [Crash Assistant](https://modrinth.com/mod/crash-assistant) | KostromDan | KostromDan MML 1.1.3 |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | Cristelknight | CC-BY-NC-ND-4.0 |
 | [Customizable Player Models](https://modrinth.com/mod/custom-player-models) | tom5454 | MIT |
-| [Dungeons Dimensions: Nether](https://modrinth.com/mod/dungeons-dimensions-nether) | Redupro | CC-BY-NC-SA-4.0 |
 | [Enchanted: Witchcraft](https://modrinth.com/mod/enchanted-witchcraft) | Favouriteless | All Rights Reserved |
 | [Enchanting Overhauled](https://modrinth.com/mod/enchanting-overhauled) | JohnSmith474 | All Rights Reserved |
 | [Enchantments Encore](https://modrinth.com/mod/enchantments-encore) | Explorer's Eden | GPL-3.0-or-later |
@@ -136,6 +135,7 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [Naturalist](https://modrinth.com/mod/naturalist) | crispytwig, mattdearga | custom |
 | [Nature's Delight](https://modrinth.com/mod/natures-delight) | Team Hibiscus, Eko0087 | custom (MIT code, ARR assets) |
 | [Nature's Spirit](https://modrinth.com/mod/natures-spirit) | Team Hibiscus, Eko0087 | custom (MIT code, ARR assets) |
+| [Nether Depths Upgrade](https://modrinth.com/mod/nether-depths-upgrade) | Scouter567 | MIT |
 | [Neruina - Ticking Entity Fixer](https://modrinth.com/mod/neruina) | Bawnorton | MIT |
 | [New Visual Keybing](https://modrinth.com/mod/new-visual-keybing) | CancriRecoleta, zirranYa | LGPL-3.0-only |
 | [Night Lights](https://modrinth.com/mod/nightlights) | Joo5h, Flechazo098 | LGPL-3.0-only |
@@ -184,14 +184,15 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [YUNG's Better Caves](https://modrinth.com/mod/yungs-better-caves) | Refresh Studios, YUNGNICKYOUNG | LGPL-3.0-only |
 | [YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons) | Refresh Studios, Acarii, YUNGNICKYOUNG, Drullkus | LGPL-3.0-only |
 | [YUNG's Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts) | Refresh Studios, YUNGNICKYOUNG, Drullkus | LGPL-3.0-only |
+| [YUNG's Better Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses) | Refresh Studios, YUNGNICKYOUNG, Acarii, Drullkus | LGPL-3.0-only |
 | [YUNG's Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments) | Refresh Studios, TeraBuildsStuff, YUNGNICKYOUNG, Drullkus | LGPL-3.0-only |
 | [YUNG's Better Witch Huts](https://modrinth.com/mod/yungs-better-witch-huts) | Refresh Studios, YUNGNICKYOUNG, Acarii, Drullkus | LGPL-3.0-only |
 | [YUNG's Cave Biomes](https://modrinth.com/mod/yungs-cave-biomes) | Refresh Studios, GoesBySully, YUNGNICKYOUNG, jaskarth, InfernalStudios, HellionGames, LudoCrypt | All Rights Reserved |
 | [YUNG's Extras](https://modrinth.com/mod/yungs-extras) | Refresh Studios, YUNGNICKYOUNG, Acarii, Drullkus | LGPL-3.0-only |
 | [Zoomify (Zoom)](https://modrinth.com/mod/zoomify) | isxander | LGPL-3.0-only |
 
-**Made for Coven's Hex / Сделано для Coven's Hex:** Coven's Hex Patcher, Lost Trinkets Accessory Compat, Scriptor Voice Chat Integration - Just_S. Russian Translations resource pack - Just_S, oops_pio. The translations are fan translations; the original texts belong to the authors of the mods.
-Ресурспак Russian Translations - любительский перевод текстов модов; оригинальные тексты принадлежат авторам модов.
+**Made for Coven's Hex / Сделано для Coven's Hex:** Coven's Hex Patcher, Lost Trinkets Accessory Compat, Scriptor Voice Chat Integration - Just_S. Russian Translations resource pack - Just_S, oops_pio. Icons - artwork by oops_pio, all rights reserved (see LICENSE). The translations are fan translations; the original texts belong to the authors of the mods.
+Иконки нарисовала oops_pio, все права принадлежат ей (см. LICENSE). Ресурспак Russian Translations - любительский перевод текстов модов; оригинальные тексты принадлежат авторам модов.
 
 Coven's Hex is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. / Coven's Hex не является официальным продуктом Minecraft и не связан с Mojang или Microsoft.
 

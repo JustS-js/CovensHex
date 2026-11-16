@@ -2,6 +2,17 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.0.0] — 2026-11-16
+
+The Nether needs new chunks: Nether chunks generated before this update keep Dungeons Dimensions: Nether blocks, which become unknown blocks.
+
+### Added
+- **Nether Depths Upgrade** — fish, seagrass and other plants in lava seas, lava fishing.
+- **YUNG's Better Nether Fortresses** — the Nether fortress is replaced by a large redesigned fortress.
+
+### Removed
+- **Dungeons Dimensions: Nether** — its license (CC BY-NC-SA) does not allow it on a paid server, and the author declined permission.
+
 ## [2.1.0] — 2026-11-16
 
 Existing worlds keep working. New structure placements apply only to newly generated chunks.

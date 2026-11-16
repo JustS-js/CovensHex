@@ -1,9 +1,13 @@
 Coven's Hex modpack: license and third-party rights
 ====================================================
 
-Short version: our own work in this repository is CC0 (public domain).
-The mods, and everything that belongs to their authors, are NOT ours and
-are NOT covered by CC0. They stay under their authors' own licenses.
+Short version:
+  - Our own work in this repository is licensed under CC BY 4.0: you may reuse
+    it, but you must credit "Coven's Hex by Just_S and contributors".
+  - The artwork (icons) belongs to its artist, oops_pio. All rights reserved:
+    it is NOT covered by CC BY 4.0 and may not be reused without her permission.
+  - The mods, and everything that belongs to their authors, are not ours.
+    They stay under their authors' own licenses.
 
 1. Mods are not part of this repository
 ---------------------------------------
@@ -15,38 +19,54 @@ full list of mods with authors, links and licenses is in README.md
 ("Mods and authors"). Nothing in this file grants any right to any mod.
 
 Some of the mods are licensed for NON-COMMERCIAL use only (for example
-Jade, Dungeons Dimensions: Nether, William Wythers' Overhauled
-Overworld, Cristel Lib, Entity Culling, Room For Two). This modpack, and any
-server running it, must not be used commercially (paid access, sale, paid
-perks) unless the authors of those mods allow it. The authors of Jade, Room
-For Two, William Wythers' Overhauled Overworld and Cristel Lib have given
-Just_S permission to use their mods on the Coven's Hex server. This
-permission is personal: it does not extend to anyone else who uses this
-modpack.
+Jade, William Wythers' Overhauled Overworld, Cristel Lib, Entity Culling,
+Room For Two). This modpack, and any server running it, must not be used
+commercially (paid access, sale, paid perks) unless the authors of those mods
+allow it. The authors of Jade, Room For Two, William Wythers' Overhauled
+Overworld and Cristel Lib have given Just_S permission to use their mods on the
+Coven's Hex server. This permission is personal: it does not extend to anyone
+else who uses this modpack.
 
-2. Our own work: CC0 1.0
-------------------------
-To the extent possible under law, Just_S and the contributors have waived
-all copyright and related rights in their own original work in this
-repository under CC0 1.0 Universal (full text below). This covers only what
-we created ourselves:
+2. Artwork: all rights reserved
+-------------------------------
+The following images are original artwork by oops_pio:
+  - `icon.png`
+  - `ru_serverside_content/icon.png`
+
+Copyright (c) 2026 oops_pio. All rights reserved.
+They are used in Coven's Hex with the artist's permission. No license is
+granted to anyone else: you may not copy, modify, redistribute or reuse them
+(including in other modpacks, servers, mods or forks of this repository)
+without the artist's written permission. Forks of this repository must remove
+or replace these images. Showing them as part of Coven's Hex as published
+(for example on its Modrinth or GitLab page, or in a launcher) is fine.
+
+3. Our own work: CC BY 4.0
+--------------------------
+Copyright (c) 2026 Just_S and contributors.
+Our own original work in this repository is licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+This covers only what we created ourselves:
   - the modpack manifest and index files (`pack.toml`, `index.toml`,
     `mods/*.pw.toml`), the mod selection and the README text;
   - the values we chose in the configuration files (`config/`,
     `ru_serverside_content/config/`) and `options.txt`;
   - the data pack `ru_serverside_content/datapacks/scriptor-cyrillic-words.zip`;
-  - `icon.png` and `ru_serverside_content/icon.png`;
   - the translators' own contribution to the resource pack
-    `resourcepacks/Russian Translations` (see section 3).
+    `resourcepacks/Russian Translations` (see section 4).
+Attribution: "Coven's Hex by Just_S and contributors",
+with a link to https://gitlab.com/Just_S/covens-hex and to this license.
 
-3. What CC0 does NOT cover
---------------------------
+4. What CC BY 4.0 does NOT cover
+--------------------------------
+  - The artwork listed in section 2.
   - Translations. `resourcepacks/Russian Translations` contains Russian
     translations of texts written by the mods' authors. The original texts,
-    and the rights to translate them, belong to those authors. CC0 applies only
-    to the translators' own contribution and only as far as the rights of the
-    original authors allow. If an author asks us to remove a translation of
-    their mod, we will remove it.
+    and the rights to translate them, belong to those authors. CC BY 4.0
+    applies only to the translators' own contribution and only as far as the
+    rights of the original authors allow. If an author asks us to remove a
+    translation of their mod, we will remove it.
   - Configuration files are generated by the mods. Comments, option names and
     default texts inside them belong to the mods' authors; only our chosen
     values are ours.
@@ -60,144 +80,38 @@ we created ourselves:
     official Minecraft product and is not approved by or associated with Mojang
     or Microsoft.
 
-4. Contact
+5. Earlier versions
+-------------------
+Versions up to and including 2.1.0 stated CC0 1.0 for our own work. From the
+next version on, CC BY 4.0 applies as described above. The icons were never
+ours to release: they have always been the work of oops_pio, and the earlier
+CC0 statement did not and does not apply to them.
+
+6. Contact
 ----------
 If you are the author of a mod used here and want anything credited
 differently, changed or removed, please open an issue at
 https://gitlab.com/Just_S/covens-hex/-/issues and we will do it.
+For any use of the artwork, ask oops_pio.
+You can also contact Just_S directly via Discord account @justs_js.
 
 ----------------------------------------------------------------------------
-Кратко по-русски: наша собственная работа в репозитории (манифест сборки,
-выбор модов, значения настроек, текст README, иконки, датапак слов Scriptor,
-вклад переводчиков) передана в общественное достояние по CC0 1.0. Моды в
+Кратко по-русски: иконки сборки (`icon.png`, `ru_serverside_content/icon.png`)
+нарисовала oops_pio, все права на них принадлежат ей. В Coven's Hex они
+используются с её разрешения; копировать, изменять и использовать их где-либо
+ещё без её письменного разрешения нельзя, в форках репозитория их нужно убрать
+или заменить. Наша собственная работа в репозитории (манифест сборки, выбор
+модов, значения настроек, текст README, датапак слов Scriptor, вклад
+переводчиков) распространяется по лицензии CC BY 4.0: её можно использовать,
+указав авторство «Coven's Hex by Just_S and contributors». Версии до 2.1.0
+включительно были под CC0; на иконки CC0 никогда не распространялась. Моды в
 репозиторий не входят: они скачиваются с официальных страниц и остаются
 собственностью авторов на условиях их лицензий (список — в README). Оригинальные
 тексты модов, их права на перевод, тексты внутри файлов настроек и файлы модов,
-которые переопределяет Coven's Hex Patcher, принадлежат авторам модов и под CC0
-не подпадают. Часть модов разрешена только для некоммерческого использования,
-поэтому сборку и сервер с ней нельзя использовать коммерчески без согласия их
-авторов. Авторы Jade, Room For Two, William Wythers' Overhauled Overworld и
-Cristel Lib разрешили Just_S использовать их моды на сервере Coven's Hex; это
-разрешение не распространяется на других пользователей сборки. По просьбе
-автора мода любой перевод или упоминание будет изменено или
-удалено.
-----------------------------------------------------------------------------
-
-Full text of CC0 1.0 Universal, which applies to the content listed in section 2:
-
-CC0 1.0 Universal
-
-Statement of Purpose
-
-The laws of most jurisdictions throughout the world automatically confer
-exclusive Copyright and Related Rights (defined below) upon the creator and
-subsequent owner(s) (each and all, an "owner") of an original work of
-authorship and/or a database (each, a "Work").
-
-Certain owners wish to permanently relinquish those rights to a Work for the
-purpose of contributing to a commons of creative, cultural and scientific
-works ("Commons") that the public can reliably and without fear of later
-claims of infringement build upon, modify, incorporate in other works, reuse
-and redistribute as freely as possible in any form whatsoever and for any
-purposes, including without limitation commercial purposes. These owners may
-contribute to the Commons to promote the ideal of a free culture and the
-further production of creative, cultural and scientific works, or to gain
-reputation or greater distribution for their Work in part through the use and
-efforts of others.
-
-For these and/or other purposes and motivations, and without any expectation
-of additional consideration or compensation, the person associating CC0 with a
-Work (the "Affirmer"), to the extent that he or she is an owner of Copyright
-and Related Rights in the Work, voluntarily elects to apply CC0 to the Work
-and publicly distribute the Work under its terms, with knowledge of his or her
-Copyright and Related Rights in the Work and the meaning and intended legal
-effect of CC0 on those rights.
-
-1. Copyright and Related Rights. A Work made available under CC0 may be
-protected by copyright and related or neighboring rights ("Copyright and
-Related Rights"). Copyright and Related Rights include, but are not limited
-to, the following:
-
-  i. the right to reproduce, adapt, distribute, perform, display, communicate,
-  and translate a Work;
-
-  ii. moral rights retained by the original author(s) and/or performer(s);
-
-  iii. publicity and privacy rights pertaining to a person's image or likeness
-  depicted in a Work;
-
-  iv. rights protecting against unfair competition in regards to a Work,
-  subject to the limitations in paragraph 4(a), below;
-
-  v. rights protecting the extraction, dissemination, use and reuse of data in
-  a Work;
-
-  vi. database rights (such as those arising under Directive 96/9/EC of the
-  European Parliament and of the Council of 11 March 1996 on the legal
-  protection of databases, and under any national implementation thereof,
-  including any amended or successor version of such directive); and
-
-  vii. other similar, equivalent or corresponding rights throughout the world
-  based on applicable law or treaty, and any national implementations thereof.
-
-2. Waiver. To the greatest extent permitted by, but not in contravention of,
-applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and
-unconditionally waives, abandons, and surrenders all of Affirmer's Copyright
-and Related Rights and associated claims and causes of action, whether now
-known or unknown (including existing as well as future claims and causes of
-action), in the Work (i) in all territories worldwide, (ii) for the maximum
-duration provided by applicable law or treaty (including future time
-extensions), (iii) in any current or future medium and for any number of
-copies, and (iv) for any purpose whatsoever, including without limitation
-commercial, advertising or promotional purposes (the "Waiver"). Affirmer makes
-the Waiver for the benefit of each member of the public at large and to the
-detriment of Affirmer's heirs and successors, fully intending that such Waiver
-shall not be subject to revocation, rescission, cancellation, termination, or
-any other legal or equitable action to disrupt the quiet enjoyment of the Work
-by the public as contemplated by Affirmer's express Statement of Purpose.
-
-3. Public License Fallback. Should any part of the Waiver for any reason be
-judged legally invalid or ineffective under applicable law, then the Waiver
-shall be preserved to the maximum extent permitted taking into account
-Affirmer's express Statement of Purpose. In addition, to the extent the Waiver
-is so judged Affirmer hereby grants to each affected person a royalty-free,
-non transferable, non sublicensable, non exclusive, irrevocable and
-unconditional license to exercise Affirmer's Copyright and Related Rights in
-the Work (i) in all territories worldwide, (ii) for the maximum duration
-provided by applicable law or treaty (including future time extensions), (iii)
-in any current or future medium and for any number of copies, and (iv) for any
-purpose whatsoever, including without limitation commercial, advertising or
-promotional purposes (the "License"). The License shall be deemed effective as
-of the date CC0 was applied by Affirmer to the Work. Should any part of the
-License for any reason be judged legally invalid or ineffective under
-applicable law, such partial invalidity or ineffectiveness shall not
-invalidate the remainder of the License, and in such case Affirmer hereby
-affirms that he or she will not (i) exercise any of his or her remaining
-Copyright and Related Rights in the Work or (ii) assert any associated claims
-and causes of action with respect to the Work, in either case contrary to
-Affirmer's express Statement of Purpose.
-
-4. Limitations and Disclaimers.
-
-  a. No trademark or patent rights held by Affirmer are waived, abandoned,
-  surrendered, licensed or otherwise affected by this document.
-
-  b. Affirmer offers the Work as-is and makes no representations or warranties
-  of any kind concerning the Work, express, implied, statutory or otherwise,
-  including without limitation warranties of title, merchantability, fitness
-  for a particular purpose, non infringement, or the absence of latent or
-  other defects, accuracy, or the present or absence of errors, whether or not
-  discoverable, all to the greatest extent permissible under applicable law.
-
-  c. Affirmer disclaims responsibility for clearing rights of other persons
-  that may apply to the Work or any use thereof, including without limitation
-  any person's Copyright and Related Rights in the Work. Further, Affirmer
-  disclaims responsibility for obtaining any necessary consents, permissions
-  or other rights required for any use of the Work.
-
-  d. Affirmer understands and acknowledges that Creative Commons is not a
-  party to this document and has no duty or obligation with respect to this
-  CC0 or use of the Work.
-
-For more information, please see
-<http://creativecommons.org/publicdomain/zero/1.0/>
+которые переопределяет Coven's Hex Patcher, принадлежат авторам модов и под
+CC BY 4.0 не подпадают. Часть модов разрешена только для некоммерческого
+использования, поэтому сборку и сервер с ней нельзя использовать коммерчески
+без согласия их авторов. Авторы Jade, Room For Two, William Wythers' Overhauled
+Overworld и Cristel Lib разрешили Just_S использовать их моды на сервере
+Coven's Hex; это разрешение не распространяется на других пользователей сборки.
+По просьбе автора мода любой перевод или упоминание будет изменено или удалено.
