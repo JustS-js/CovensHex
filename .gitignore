@@ -1,3 +1,4 @@
 # Exclude exported Modrinth modpacks
 *.mrpack
 /permissions
+/ru_serverside_content/resourcepacks
