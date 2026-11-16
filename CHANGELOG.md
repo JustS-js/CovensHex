@@ -2,6 +2,37 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.1.0] — 2026-11-16
+
+Existing worlds keep working. The new Ars Elixirum essences and the fixed essences of Enchanted ingredients appear only in a **new world**: Ars Elixirum assigns essences to ingredients once, when the world is created. New structure loot applies to every chest that has not been opened yet.
+
+### Changed
+- Coven's Hex Patcher was updated to 1.1.0.
+- **Sophisticated Backpacks and Sophisticated Storage:** all upgrades are now made with Enchanted. Most are spun on the spinning wheel, the feeding and XP pump upgrades are brewed in the witch kettle, and the magnet, void, refill, inception, everlasting and higher stack upgrades are made with new rites. Upgrades found in the world keep working.
+- **Ars Elixirum and Enchanted:**
+  - advanced Enchanted brews and poppets take any elixir instead of a potion;
+  - Enchanted herbs and by-products have fixed essences (new world only);
+  - new essences from Enchanted, Farmer's Delight, Naturalist and Nether Depths Upgrade effects (new world only).
+- **YUNG's Better Witch Huts:** huts may contain elixirs and Enchanted herb seeds.
+- **Scriptor:**
+  - new reagents: Galosphere allurite and lumiere shards, Cinderscapes sulfur, Enchanted Whiff of Magic and Demonic Blood. Their words are learned from new spell scraps;
+  - a Silver Tongue elixir essence shortens spell cooldowns (new world only);
+  - spell scraps, tomes and notes can be found in Illager Invasion sorcerer huts and illusioner towers, Ribbits sorcerer huts and YUNG's skeleton and zombie dungeons.
+- **Trickster:**
+  - Drain Matter now gives mana from Enchanted herbs (more than wheat), Farmer's Delight crops, Cinderscapes, Galosphere, Ribbits, YUNG's Cave Biomes and Nature's Spirit plants, and from tall flowers;
+  - new recipe ingredients: the Wand needs an Ent Twig, the Spell Core Ender Dew or a Warped Ender Pearl, Esoteric Mana a Whiff of Magic, the Charging Array a Lumiere Shard and the Witch Hat Spanish Moss.
+- **Enchanted:**
+  - Nature's Spirit, Ribbits, Galosphere, YUNG's Cave Biomes and Cinderscapes plants power the altar, each up to its own limit;
+  - Galosphere light stands work as altar candles;
+  - Nature's Spirit saplings give witch oven by-products, and raw meat and fish from other mods give Foul Fume;
+  - new distillery recipes: Cinderscapes sulfur gives Oil of Vitriol, Cinderscapes ectoplasm gives Ender Dew;
+  - curse rite variants with a scorpion poison gland, illusionary dust or an eyeball fish eye, and a pink salt circle of protection;
+  - Mutandis turns mushrooms near mud or mangrove roots into Ribbits toadstools.
+- **Brewin' and Chewin':** sweet berry jam can be made with Enchanted rowan berries.
+
+### Fixed
+- **Enchanted:** the witch kettle could never brew recipes that need a potion (Flying Ointment, Happenstance Oil, Mystic Unguent, Soul of the World, Spirit of Otherwhere), and a thrown bottle spoiled the brew.
+
 ## [3.0.0] — 2026-11-16
 
 The Nether needs new chunks: Nether chunks generated before this update keep Dungeons Dimensions: Nether blocks, which become unknown blocks.

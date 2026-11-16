@@ -1,0 +1,18 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "brewinandchewin:cooking/sweet_berry_jam",
+    "recipe": {
+      "type": "farmersdelight:cooking",
+      "container": {"count": 1, "id": "minecraft:glass_bottle"},
+      "experience": 1.0,
+      "ingredients": [
+        [{"item": "minecraft:sweet_berries"}, {"item": "enchanted:rowan_berries"}],
+        [{"item": "minecraft:sweet_berries"}, {"item": "enchanted:rowan_berries"}],
+        [{"item": "minecraft:sweet_berries"}, {"item": "enchanted:rowan_berries"}],
+        {"item": "minecraft:sugar"}
+      ],
+      "result": {"count": 1, "id": "brewinandchewin:sweet_berry_jam"}
+    }
+  }
+]

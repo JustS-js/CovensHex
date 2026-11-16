@@ -61,6 +61,10 @@ file = "config/newvisualkeybing/ui_textures/pack.json"
 hash = "96890913620621d26f7036b15e94a2bf7d62713b186a92adf216029fef51a277"
 
 [[files]]
+file = "config/reliable_recipes/brewinandchewin.json"
+hash = "34e6af921070c0084418a7a2f143b3380230df65dbd8ed0b27196a73568f8f99"
+
+[[files]]
 file = "config/reliable_recipes/enchanted.json"
 hash = "187833428161922fdc38cc1bcb0001a9bfe475f827a18756c4c0c83bd3d75b45"
 
@@ -190,7 +194,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "ae527d19f671a64293599a1c11bf67a8bf9fb7dfb2ca83845d3e758f044177e2"
+hash = "9aef5b2123d56ea4055739bc1063d967dca79b8230baba68f04a8143beeff06e"
 metafile = true
 
 [[files]]
