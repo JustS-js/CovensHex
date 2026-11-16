@@ -41,6 +41,10 @@ file = "config/jade/sort-order.json"
 hash = "c302f4304f9e843e2371a5ab849424ebdaed21f989ceb355f9e8f8421eec25d8"
 
 [[files]]
+file = "config/jei/client/jei-client.ini"
+hash = "33177d993e1a164e0f1f214177c1dae9816e8bc6c559fbfdb12595d2c3cbe0d9"
+
+[[files]]
 file = "config/losttrinkets-common.toml"
 hash = "4beb29a3210340c45519d2fa58c5c6e92d699386f13adbb548ff34a0db303735"
 
@@ -1358,7 +1362,7 @@ hash = "c0287481edc5affafd356a8112fc3ce1e6ad36dda4dc58d9669f203562394018"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/minecraft/lang/ru_ru.json"
-hash = "b57140621a4d2643a5b33b4e2d2670f29cc7efa696cf87a4f8ad461b57d8d124"
+hash = "cbd672786eeb580cce64f23ef9e21af1ef873aff055e842ac5e07b6ebb4df38d"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/modernfix/lang/ru_ru.json"
@@ -1383,6 +1387,10 @@ hash = "2f906060ffaf492d92f52b25c5d2f47b2447b791f44c8bd0cd9f9d9c66887257"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/natures_spirit/lang/ru_ru.json"
 hash = "3e133abf116ecca629c5a1d0e288d1400bedaa7f01a727fdfb7b85e4f7506daa"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/netherdepthsupgrade/lang/ru_ru.json"
+hash = "020cdccf79135e3a6bc7c27834f6eff2d675bd8c1e96a50af69b0e973752fc11"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/newvisualkeybing/lang/ru_ru.json"
@@ -2086,4 +2094,4 @@ hash = "517a30d97df05c28daf10532270d59110d0184137fd9877f155e016202a6887c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/versions.txt"
-hash = "915bd7822ef628cd4d9c808bf117acabc70aefb0fd159ce2a3e138edc109f9a1"
+hash = "e193bf5d4ed2da301319c89c1e6860e8b5099b9cc72f033f06c6fb3d77426acf"
