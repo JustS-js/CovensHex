@@ -2,6 +2,31 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.1.3] — 2026-11-17
+
+Existing worlds keep working. The Nether Depths Upgrade fixes and the new altar recipes work right away.
+
+### Added
+- **Stellarity Altar of the Accursed:** two new recipes. The new core keeps the spell and the name of the old one.
+  - Ominous Spell Core: Spell Core + 4 Diamond Vapour (Enchanted) + 2 Enderite Shards;
+  - Torment Spell Core: Torment Spell Core Shell + Soul of the World (Enchanted) + 4 Enderite Shards.
+- The Russian server has a styled chat and player list (Styled Chat, Styled Player List).
+
+### Changed
+- Coven's Hex Patcher was updated to 1.1.2.
+- Lost Trinkets Accessory Compat was updated to 1.1.0: trinkets can be shown on the player model from a resource pack.
+- AudioPlayer, Chunky, Customizable Player Models, Ledger and Multi World Borders are no longer part of the client pack. They now run only on the Russian server (`ru_serverside_content/mods/`). To see player models there, install Customizable Player Models yourself.
+
+### Fixed
+- **Nether Depths Upgrade:**
+  - eyeballs, fortress grouper plates and soul sucker leather are now cut on the Farmer's Delight cutting board with shears; the shears are no longer used up;
+  - the soul sucker no longer turns soul sand into soul soil when `mobGriefing` is off;
+  - lava fishing gives treasure only in open lava, like vanilla fishing in open water;
+  - the Treble Hooks trinket and Party Trick fishing triggers now also work with the lava fishing rod.
+
+### Removed
+- Text Placeholder API: nothing in the pack used it. Styled Chat brings its own copy on the server.
+
 ## [3.1.1] — 2026-11-16
 
 Existing worlds keep working. The new Ars Elixirum essences and the fixed essences of Enchanted ingredients appear only in a **new world**: Ars Elixirum assigns essences to ingredients once, when the world is created. New structure loot applies to every chest that has not been opened yet.

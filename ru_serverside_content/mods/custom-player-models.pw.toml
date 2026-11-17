@@ -1,5 +1,5 @@
 name = "Customizable Player Models"
-side = "both"
+side = "server"
 filename = "CustomPlayerModels-Fabric-1.21-0.6.27a.jar"
 
 [update.modrinth]

@@ -22,7 +22,7 @@ Each player unlocks Enchanted and Trickster on their own.
 ### Notes
 
 - Coven's Hex Patcher fixes bugs in other mods and hardcoded text, and adds the trinket loot. You can remove `covenshexpatcher-[version].jar` if you don't trust it, but the trinkets will no longer appear in chests.
-- `ru_serverside_content/` holds the configs for the Russian-speaking server. They are not part of the client pack.
+- `ru_serverside_content/` holds the configs and the server-only mods of the Russian-speaking server. They are not part of the client pack. `sh ru_serverside_content/install-mods.sh <server>/mods` downloads those mods from Modrinth and checks their hashes.
 
 ---
 
@@ -51,6 +51,7 @@ Enchanted и Trickster каждый игрок открывает сам.
 
 - Русский перевод - ресурспак «Russian Translations». Включите его в «Настройки → Пакеты ресурсов».
 - Coven's Hex Patcher исправляет ошибки других модов и захардкоженный текст, а также раскладывает тринкеты по сундукам. Если не доверяете этому файлу, можно удалить `covenshexpatcher-[версия].jar`, но тогда тринкетов в сундуках не будет.
+- Модели игроков Customizable Player Models на русском сервере видны, только если поставить этот мод себе самостоятельно: в сборку он больше не входит.
 
 ---
 
@@ -166,9 +167,10 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [StackDeobfuscator](https://modrinth.com/mod/stackdeobf) | booky10 | LGPL-3.0-only |
 | [StateObserver](https://modrinth.com/mod/stateobserver) | Favouriteless | LGPL-3.0-or-later |
 | [Stellarity](https://modrinth.com/mod/stellarity) | kohara, voided_ptr, Opliz, BananaKingXO, BushMoss, Alligatorgamer, Void7676_, MidasDaEpik | custom |
+| [Styled Chat](https://modrinth.com/mod/styled-chat) | Patbox | LGPL-3.0-only |
+| [Styled Player List](https://modrinth.com/mod/styledplayerlist) | Patbox | LGPL-3.0-only |
 | [Surveyor Map Framework](https://modrinth.com/mod/surveyor) | sleepingdragoninn, exaptations | LGPL-3.0-or-later |
 | [TerraBlender](https://modrinth.com/mod/terrablender) | Adubbz | LGPL-3.0-only |
-| [Text Placeholder API](https://modrinth.com/mod/placeholder-api) | Patbox | LGPL-3.0-only |
 | [Toast Control [FABRIC]](https://modrinth.com/mod/toast-control-fabric) | 1Influence | MIT |
 | [Trickster](https://modrinth.com/mod/trickster) | Trans Fish, enjarai, aurakle | MIT |
 | [Trickster Math Tricks](https://modrinth.com/mod/trickster-math-tricks) | TheJebForge | CC0-1.0 |
@@ -190,6 +192,8 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [YUNG's Cave Biomes](https://modrinth.com/mod/yungs-cave-biomes) | Refresh Studios, GoesBySully, YUNGNICKYOUNG, jaskarth, InfernalStudios, HellionGames, LudoCrypt | All Rights Reserved |
 | [YUNG's Extras](https://modrinth.com/mod/yungs-extras) | Refresh Studios, YUNGNICKYOUNG, Acarii, Drullkus | LGPL-3.0-only |
 | [Zoomify (Zoom)](https://modrinth.com/mod/zoomify) | isxander | LGPL-3.0-only |
+
+**Russian server only / Только на русском сервере** (`ru_serverside_content/mods/`): AudioPlayer, Chunky, Customizable Player Models, Ledger, Multi World Borders, Styled Chat, Styled Player List.
 
 **Made for Coven's Hex / Сделано для Coven's Hex:** Coven's Hex Patcher, Lost Trinkets Accessory Compat, Scriptor Voice Chat Integration - Just_S. Russian Translations resource pack - Just_S, oops_pio. Icons - artwork by oops_pio, all rights reserved (see LICENSE). The translations are fan translations; the original texts belong to the authors of the mods.
 Иконки нарисовала oops_pio, все права принадлежат ей (см. LICENSE). Ресурспак Russian Translations - любительский перевод текстов модов; оригинальные тексты принадлежат авторам модов.
