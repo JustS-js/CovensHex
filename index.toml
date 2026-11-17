@@ -159,11 +159,6 @@ hash = "c7c99b2464bdf646d70f30f1863eb458f3777740000a66cc24e7e1f418de4098"
 metafile = true
 
 [[files]]
-file = "mods/audioplayer.pw.toml"
-hash = "a77830f11c321ef40ace0c3f9c3974e206dc3b788dfc9c767248152ccda7f53b"
-metafile = true
-
-[[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "4f27399e9400a258f420278a83180bef71278d67850d0d7e478a41181661e87c"
 metafile = true
@@ -181,11 +176,6 @@ metafile = true
 [[files]]
 file = "mods/cats-dont-care.pw.toml"
 hash = "a8d18cbf2a88041f019a41da5a0b98db239f3ae8ef849cafbdd369f0738bdcf8"
-metafile = true
-
-[[files]]
-file = "mods/chunky.pw.toml"
-hash = "f4b5fee7d5956ef7c1cbc906c5abe36e49506d9579bfc9cb1227a38bc04f6925"
 metafile = true
 
 [[files]]
@@ -210,7 +200,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "9aef5b2123d56ea4055739bc1063d967dca79b8230baba68f04a8143beeff06e"
+hash = "2706b5fe234efe87a04c13cca5128b0e55f9b2c0e5ce4e00ab4f3f8c7459ffe5"
 metafile = true
 
 [[files]]
@@ -221,11 +211,6 @@ metafile = true
 [[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "aa2c192c435e084d54b48ed426e7ebae469d162b636f7dccbd0e68ba8f79764e"
-metafile = true
-
-[[files]]
-file = "mods/custom-player-models.pw.toml"
-hash = "67de5a51f2c05fd5cb2f79a97b04e23700ba7d23ce2c52ddde9e988af5564d18"
 metafile = true
 
 [[files]]
@@ -369,11 +354,6 @@ hash = "7dc27df21d8bd6b4e5387592063817c7de24a7e3ce8c90bb6bf3a9e22199d5e5"
 metafile = true
 
 [[files]]
-file = "mods/ledger.pw.toml"
-hash = "c12090d1aa1239085a4b3d790900823ad14a40eacbd8fa42d9626d22995a8a80"
-metafile = true
-
-[[files]]
 file = "mods/lets-do-furniture.pw.toml"
 hash = "ecff7c7f5189b3a2bf256e30459faa0e1331a26019259021f8cdfaae00b4b236"
 metafile = true
@@ -496,11 +476,6 @@ metafile = true
 [[files]]
 file = "mods/partytrick.pw.toml"
 hash = "b78698a252cc78aea9aacd32f158e0248a336f50e58d1d1879064820f1f96c5f"
-metafile = true
-
-[[files]]
-file = "mods/placeholder-api.pw.toml"
-hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
 
 [[files]]
@@ -671,11 +646,6 @@ metafile = true
 [[files]]
 file = "mods/voice-chat-interaction.pw.toml"
 hash = "49e0d115696502d893eaf3d83e88fb70829ee644cbd4abf0bcc0a1dd3f61d82f"
-metafile = true
-
-[[files]]
-file = "mods/worldborderfix.pw.toml"
-hash = "bbca07ab3625bc7f627831ae682fb83d8439e4ab52fee27662e01ae6988c547c"
 metafile = true
 
 [[files]]
