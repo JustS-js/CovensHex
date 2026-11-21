@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Second Seal\"}",
+    "subtitle": "{\"text\": \"The dragon and the End gateway\"}",
+    "description": [
+      "The last door is locked the tightest. Trickster is sealed by the second seal, and only defeating the Ender Dragon breaks it.",
+      "- **The End**: find a stronghold and light the portal with 12 eyes of ender.",
+      "- **The dragon**: in this pack the Stellarity dragon replaces it. Each death opens **one** End gateway.",
+      "- **The gateway**: step into it. You get the \"Remote Getaway\" advancement and the \"The Tricks of Outer Islands\" stage.",
+      "",
+      "Go prepared: bring your best spells, poppets and plenty of food. Beyond the gateway lie the outer End islands, where Stellarity hides its best finds.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:end/enter_end_gateway"
+      ]
+    }
+  },
+  "rewards": {}
+}

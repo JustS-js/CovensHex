@@ -1,0 +1,63 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:ritual_chalk",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Chalk and Circles\"}",
+    "subtitle": "{\"text\": \"Getting ready for rituals\"}",
+    "description": [
+      "A witch's strongest magic happens inside a circle, and circles are drawn in chalk.",
+      "",
+      "Ritual Chalk: 6 wood ash, a Tear of the Goddess, gypsum and **Scriptor chalk**, the same chalk used to write spells on the ground. In this pack witches borrowed a trick from the scribes. The other chalks are brewed in the kettle:",
+      "- **Golden Chalk**: ritual chalk, gold nugget, mandrake root;",
+      "- **Nether Chalk**: ritual chalk, nether wart, blaze powder;",
+      "- **Otherwhere Chalk**: ritual chalk, nether wart, Tear of the Goddess, ender pearl.",
+      "",
+      "How a circle works:",
+      "- **golden chalk** goes in the centre;",
+      "- a ring of chalk goes around it: **small** at 3 blocks from the centre, **medium** at 5, **large** at 7;",
+      "- the ritual's JEI page shows which chalk and which ring it needs.",
+      "",
+      "The most common mistake is the distance to the ring, so measure it carefully.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          648,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_distillery"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:ritual_chalk",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:golden_chalk",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

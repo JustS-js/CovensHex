@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:wand",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Wand\"}",
+    "subtitle": "{\"text\": \"The trickster's tool\"}",
+    "description": [
+      "Redrawing a spell every time is slow. A **wand** stores a spell and casts it on demand.",
+      "",
+      "Recipe (pack recipe): an Enchanted **Ent Twig**, 2 iron nuggets and a glow ink sac.",
+      "",
+      "The Ent Twig is made with Enchanted: a stick, Breath of the Goddess and anointing paste. See, witchcraft pays off again.",
+      "",
+      "The textbook explains how to store a spell in the wand and cast it.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_mana"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:wand",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

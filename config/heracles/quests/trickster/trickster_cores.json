@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:ominous_spell_core",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Special Cores\"}",
+    "subtitle": "{\"text\": \"Ominous and torment cores\"}",
+    "description": [
+      "Some cores cannot be made on a crafting table.",
+      "- The **ominous core** is normally found only in trial vaults.",
+      "- The **torment core** is built around a shell taken from a spawner.",
+      "",
+      "**In this pack** there is an easier way: both can be made at the Stellarity **Altar of the Accursed**. The ominous core needs Diamond Vapour, the torment core needs Enchanted Soul of the World. JEI shows the recipes.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          540,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_construct"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Get an ominous or torment core",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "trickster:ominous_spell_core",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:ominous_spell_core"
+          ]
+        },
+        "a2": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:spawner_spell_core"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

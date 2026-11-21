@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:dictionary",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Scriptionary\"}",
+    "subtitle": "{\"text\": \"Your dictionary\"}",
+    "description": [
+      "You cannot keep every word in your head. Start a **Scriptionary**, your own dictionary.",
+      "",
+      "Recipe: 3 leather, 3 paper, ink sac, gold ingot, feather.",
+      "",
+      "It works on its own while it sits in your inventory:",
+      "- a word from a restored scrap is written into it right away;",
+      "- right-clicking a chalk word with it copies that word.",
+      "",
+      "To note down meanings and tidy up your entries, put the Scriptionary into a Writing Desk.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          108,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:dictionary",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

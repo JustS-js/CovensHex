@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:attuned_stone_charged",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Your First Ritual\"}",
+    "subtitle": "{\"text\": \"Charging an attuned stone\"}",
+    "description": [
+      "Time to put the circle to work. A good first ritual is **Charging Stone**: it is simple, and its result, a charged attuned stone, is needed for Sophisticated upgrades and poppets.",
+      "- circle: small or medium ring of ritual chalk, golden chalk in the centre;",
+      "- items: attuned stone, wood ash, quicklime, glowstone dust, redstone;",
+      "- altar power: 2000.",
+      "",
+      "How to run it:",
+      "- drop the items inside the circle;",
+      "- right-click the golden chalk;",
+      "- an altar must be nearby with enough power.",
+      "",
+      "If nothing happens, do not panic: check the ring size, the chalk and the item list in JEI. It is almost always one of those.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          702,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_chalk"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:attuned_stone_charged",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

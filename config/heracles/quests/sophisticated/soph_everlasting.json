@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:everlasting_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Everlasting and Inception\"}",
+    "subtitle": "{\"text\": \"Rituals for a nether star\"}",
+    "description": [
+      "The most valuable upgrades need the most valuable finds.",
+      "- **Everlasting**: the backpack cannot burn or despawn. Everlasting ritual on a medium ring of ritual chalk: base, nether star, end crystal, Soul of the World; 5000 power.",
+      "- **Inception**: upgrades of backpacks stored inside a backpack keep working. Inception ritual on a medium ring of Otherwhere chalk: base, nether star, eye of ender, diamond, Spirit of Otherwhere; 5000 power.",
+      "",
+      "The nether star comes from the Wither, the end crystal from the End. These are late-game goals, but a backpack that does not fear lava is worth the effort.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_stack"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Everlasting or inception",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:everlasting_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:everlasting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:inception_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

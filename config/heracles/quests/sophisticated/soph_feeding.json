@@ -1,0 +1,75 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:feeding_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Feeding from the Kettle\"}",
+    "subtitle": "{\"text\": \"A backpack that feeds you\"}",
+    "description": [
+      "Ever had your stomach growl in the middle of a fight or a build? The **feeding** upgrade eats food from your backpack for you when you are hungry. It and a couple of related upgrades are brewed in the **Enchanted kettle**; throw the items in order:",
+      "- **feeding** (1000 power): base, golden carrot, golden apple, glistering melon slice, Hint of Rebirth;",
+      "- **advanced feeding** (2000): feeding upgrade, diamond, golden apple, rowan berries, Hint of Rebirth;",
+      "- **XP pump** (2000): advanced pump, bottle o' enchanting, eye of ender, Whiff of Magic.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_kettle",
+    "soph_base"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Brew an upgrade in the kettle",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:feeding_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:feeding_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_feeding_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:xp_pump_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

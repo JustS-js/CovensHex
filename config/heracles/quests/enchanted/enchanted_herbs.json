@@ -1,0 +1,80 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:belladonna_seeds",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Witch's Garden\"}",
+    "subtitle": "{\"text\": \"Herbs grow from day one\"}",
+    "description": [
+      "Every witch starts with a garden. Witch herb seeds sometimes drop when you break grass, and witch hut chests have them too.",
+      "- **Belladonna**: for soups and ointments.",
+      "- **Mandrake**: a ripe one **screams** when harvested and may come alive. Earmuffs protect you later; for now, pick it with care.",
+      "- **Wolfsbane**, **Snowbell** (gives icy needles), **Water Artichoke**, **Garlic**.",
+      "",
+      "Plant them now, without waiting for the Nether. The beds pay you back three times: a stock of herbs, power for your future altar and the mutagens you need to breed witch trees.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:belladonna_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:mandrake_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t3": {
+      "type": "heracles:item",
+      "item": "enchanted:wolfsbane_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t4": {
+      "type": "heracles:item",
+      "item": "enchanted:snowbell_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t5": {
+      "type": "heracles:item",
+      "item": "enchanted:water_artichoke_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t6": {
+      "type": "heracles:item",
+      "item": "enchanted:garlic",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

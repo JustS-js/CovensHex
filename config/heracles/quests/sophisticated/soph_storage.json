@@ -1,0 +1,78 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:chest",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Storage\"}",
+    "subtitle": "{\"text\": \"Chests and barrels with upgrades\"}",
+    "description": [
+      "Sooner or later the coven will have a home, and a home needs a storeroom. Sophisticated storage is available from day one:",
+      "- chest: 8 planks and a redstone torch (or a vanilla chest and a torch);",
+      "- barrel: 6 planks, 2 slabs, a redstone torch;",
+      "- limited barrel: 7 planks, a slab, a redstone torch.",
+      "",
+      "Like backpacks, they have upgrade slots and tiers (copper, iron, gold, diamond, netherite). Storage **tier upgrades** are made at the Enchanted spinning wheel.",
+      "",
+      "Handy:",
+      "- **packing tape** (slime ball and paper) lets you carry a storage block with its contents: great for moving house;",
+      "- the paintbrush and decoration table change how it looks.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          0,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Get Sophisticated storage",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedstorage:chest",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedstorage:chest",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedstorage:barrel",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedstorage:limited_barrel_1",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

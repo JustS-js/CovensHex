@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:mirror_of_evaluation",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"First Trick\"}",
+    "subtitle": "{\"text\": \"A spell that changes the world\"}",
+    "description": [
+      "Time to move from testing to doing. Cast a trick that spends mana and affects the world.",
+      "",
+      "Mana is measured in **gandalfs** (G), and drain per tick in **merlins** (M). Until you have knots, tricks spend your own small mana pool. Watch your reserve: the knot in the next quest solves this.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_wand"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:cast_spell"
+      ]
+    }
+  },
+  "rewards": {}
+}

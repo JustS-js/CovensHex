@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:wand",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Tricks of the Outer Islands\"}",
+    "subtitle": "{\"text\": \"The third step: magic as a language\"}",
+    "description": [
+      "## The most advanced magic",
+      "You have learned Scriptor's words and mastered witchcraft. The last and hardest step is **Trickster**, magic as a language. Here a spell is not spoken or brewed but drawn with the mouse as a tree of glyphs. It is, in fact, a real programming language: functions, recursion, spells that run for a long time and survive relogging.",
+      "## When it opens",
+      "Trickster and Party Trick are locked behind the **\"The Tricks of Outer Islands\"** stage. It opens when you enter an **End gateway**, and gateways only appear after the dragon is defeated.",
+      "## What you need",
+      "This pack's recipes use ingredients from the earlier steps: the Ent Twig, Whiff of Magic, Ender Dew, Spanish moss (Enchanted) and the lumiere shard (Galosphere). Everything you learned before comes in handy here.",
+      "## Important",
+      "- Progression is knowledge-based: the authors ask you not to peek at the creative tab. The joy of tricks is figuring them out yourself.",
+      "- The mod is in beta: back up your world more often, just in case.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

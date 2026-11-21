@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:candle",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Altar Power\"}",
+    "subtitle": "{\"text\": \"A varied garden beats a field\"}",
+    "description": [
+      "The altar does not draw power out of thin air. It builds it up from nature nearby: herbs, crops, flowers, trees, mushrooms, moss. Each kind has its own cap, so **variety pays** more than a field of one crop. Witch herbs are worth more than vanilla crops; flowers and mushrooms less.",
+      "",
+      "**In this pack** plants from other mods count too: foxglove, lavender, bleeding heart, black iris (Nature's Spirit), toadstool and swamp daisy (Ribbits), lichens (Galosphere), frost lily (YUNG's Cave Biomes), Cinderscapes plants. So bring something new for the garden from every trip.",
+      "",
+      "Upgrades go on top of the altar: candles or a candelabra, a chalice, skulls. Galosphere lights count as candles. The candelabra and chalice need an attuned stone.",
+      "",
+      "Look ahead: the pack's top rituals need 5000 to 8000 power. For those you will want a big, colourful garden.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          324,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

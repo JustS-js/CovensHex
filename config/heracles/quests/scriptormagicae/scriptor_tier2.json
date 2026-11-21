@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier2",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Arcane Archiver\"}",
+    "subtitle": "{\"text\": \"Every tier 2 tome\"}",
+    "description": [
+      "Tier 2 is no longer tricks but a real craft. 16 spells, including **bound tools** (sword, axe, pickaxe, shovel), healing, paints, poisons, a high jump, blinding and mining a whole ore vein.",
+      "",
+      "With a bound pickaxe and vein mining, your mining trips get a lot shorter.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          54,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tier1"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_2"
+      ]
+    }
+  },
+  "rewards": {}
+}

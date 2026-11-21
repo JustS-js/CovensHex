@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Reagents\"}",
+    "subtitle": "{\"text\": \"Items that change a spell's price\"}",
+    "description": [
+      "Spell too expensive? Or do you want to pour more power into it? That is what **reagents** are for: descriptors that are items. A reagent is used up on every cast and either lowers the cost or adds power.",
+      "- Redstone: discount 35",
+      "- Amethyst: discount 30",
+      "- Gold: power 10",
+      "",
+      "**Added by this pack:**",
+      "- Allurite shard (Galosphere caves): discount 25",
+      "- Lumiere shard (Galosphere caves): power 6",
+      "- Sulfur (Cinderscapes, Nether): power 4",
+      "- Whiff of Magic (Enchanted): discount 40",
+      "- Demonic Blood (Enchanted): power 20",
+      "",
+      "The words for the new reagents only appear on tier 2 and tier 3 scraps, so you still have to find them. And remember: cost never drops below 1, there are no free spells.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_quill"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

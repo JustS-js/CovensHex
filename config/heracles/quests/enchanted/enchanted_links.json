@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:ent_twig",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Witchcraft in This Pack\"}",
+    "subtitle": "{\"text\": \"How Enchanted ties into other mods\"}",
+    "description": [
+      "A witch in this pack does not sit alone in her garden: every other craft needs her substances. Here is where they come in:",
+      "- **Ars Elixirum:** an elixir replaces the potion in kettle and spinning wheel recipes.",
+      "- **Sophisticated:** backpack and storage upgrades come from the spinning wheel, the kettle and rituals (see the Sophisticated chapter).",
+      "- **Scriptor:** Whiff of Magic and Demonic Blood are spell reagents.",
+      "- **Trickster:** the Ent Twig (stick, Breath of the Goddess, anointing paste) goes into the wand, Whiff of Magic into esoteric mana, Ender Dew into spell cores, Spanish moss into the witch hat. Enchanted herbs give lots of mana when drained.",
+      "- **Stellarity:** Diamond Vapour and Soul of the World are used at the Altar of the Accursed.",
+      "",
+      "A good garden and a stock of jars pay off in every chapter at once.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          702,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

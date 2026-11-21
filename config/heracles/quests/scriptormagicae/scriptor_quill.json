@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:writable_spellbook",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Spellbook and Quill\"}",
+    "subtitle": "{\"text\": \"Write your first own spell\"}",
+    "description": [
+      "Other people's spells are nice, but sooner or later you will want your own. For that you need a **Spellbook and Quill**:",
+      "- Spellbook Binder: leather, purple wool, gold ingot, string;",
+      "- Spellbook and Quill: binder, 3 paper, feather, ink sac.",
+      "",
+      "Write the words like in a normal book and sign it: it becomes a Spellbook. A signed vanilla book also works: binder plus written book on a crafting table.",
+      "",
+      "Word order: delivery, action, descriptors. If nothing happens, do not worry: a word is wrong or in the wrong place. That is how you learn.",
+      "",
+      "Little touches: dye a spellbook to colour it, and a glow ink sac hides its text from prying eyes.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:writable_spellbook",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:upgrade_base",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Upgrade Base\"}",
+    "subtitle": "{\"text\": \"The blank for every upgrade\"}",
+    "description": [
+      "Every upgrade starts from a blank: an **upgrade base**.",
+      "",
+      "Backpack upgrade base: 4 string, 4 iron ingots, leather. Storage has its own base: 5 planks and 4 iron ingots.",
+      "",
+      "You can make bases now and stockpile them; turning them into upgrades needs witchcraft (your first Nether visit). Later, backpack and storage upgrades can be swapped for each other on a crafting table.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_backpack"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

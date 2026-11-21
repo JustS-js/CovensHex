@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:charging_array",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Recharging\"}",
+    "subtitle": "{\"text\": \"Where mana comes from\"}",
+    "description": [
+      "An empty knot is no problem: you can charge it again. There are several ways:",
+      "- **The sky**: knots charge at night under the open sky, faster at full moon.",
+      "- **Charging Array** (pack recipe): tuff, a copper ingot and a Galosphere **lumiere shard**.",
+      "- **Charging Belt** charges knots while you walk.",
+      "- **Feyflower** charges fast but wears out.",
+      "",
+      "For a trickster, a night walk under the full moon is not romance, it is work.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

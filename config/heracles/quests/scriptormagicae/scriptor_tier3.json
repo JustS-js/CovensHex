@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier3",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Occult Librarian\"}",
+    "subtitle": "{\"text\": \"Every tier 3 tome\"}",
+    "description": [
+      "Tier 3 is power that earns respect. 14 spells: lightning, walking through stone, a pocket smelter and sponge, walls and traps, emergency healing, charging a weapon.",
+      "",
+      "Some of these tomes sit in places you should visit well prepared. Bring healing and an escape route.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          108,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tier2"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_3"
+      ]
+    }
+  },
+  "rewards": {}
+}

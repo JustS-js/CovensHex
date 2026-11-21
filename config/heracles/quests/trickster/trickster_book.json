@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:guidebook",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Teacher's Language\"}",
+    "subtitle": "{\"text\": \"The textbook of tricks\"}",
+    "description": [
+      "Trickster does not reward rushing in; you learn it from a book. **The Teacher's Language** is the textbook of this magic.",
+      "",
+      "Recipe: a book and a glow ink sac.",
+      "",
+      "It explains glyphs, mana, knots and every trick. New pages unlock as you make progress, so check back often.",
+      "",
+      "Read it in order: Trickster teaches step by step, and each step builds on the last. Skip a chapter, and you will spend a long time wondering why nothing works.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_gate"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:guidebook",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:spellbook",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Casting from a Book\"}",
+    "subtitle": "{\"text\": \"The safest way to cast\"}",
+    "description": [
+      "The book from a tome is ready to use. Hold it and **right-click**: congratulations, that is your first spell since the exile.",
+      "",
+      "A book is the calmest way to cast:",
+      "- its cooldown is about six times shorter than speaking the spell;",
+      "- it never costs hunger or health.",
+      "",
+      "Now take a closer look at the words inside. The tome's name hints at what the spell does, and the words themselves are the first entries of your future dictionary. Compare tomes: the same word in different spells means the same thing.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tome"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Cast a spell from a book",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

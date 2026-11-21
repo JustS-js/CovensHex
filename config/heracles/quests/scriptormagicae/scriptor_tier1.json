@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier1",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Collector of Tricks\"}",
+    "subtitle": "{\"text\": \"Every tier 1 tome\"}",
+    "description": [
+      "Tier 1 is everyday magic. 12 simple but very handy spells: Break Block, Magelight, Reposition, Bottomless Bucket, Bring Animal, Escape Route, Repair Tool, Fetch Item, Underwater Build Prep, Expedite Travel, Hasten Mining and Night Vision.",
+      "",
+      "Collect them all: every new tome brings not just a spell but new words for your dictionary.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          0,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tome"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_1"
+      ]
+    }
+  },
+  "rewards": {}
+}

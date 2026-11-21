@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:witch_oven",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Witch's Oven\"}",
+    "subtitle": "{\"text\": \"An oven that catches smoke\"}",
+    "description": [
+      "A normal furnace just burns. The **Witch's Oven** burns with purpose: it catches the smoke and keeps it.",
+      "",
+      "Pack recipe: 5 iron ingots, iron bars and **blaze powder**.",
+      "",
+      "It smelts like a furnace, but when it burns saplings and some other items it bottles a \"fume\" into a **clay jar**: a by-product you will later turn into almost everything. Without a jar, the fume just drifts away.",
+      "- Soft clay jar: 4 clay balls. Fire it to get a clay jar.",
+      "- Burning a sapling normally gives wood ash.",
+      "- A fume funnel (or filtered funnel) next to the oven speeds it up.",
+      "",
+      "Make jars in bulk: they go fast.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_book"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:witch_oven",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:clay_jar",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

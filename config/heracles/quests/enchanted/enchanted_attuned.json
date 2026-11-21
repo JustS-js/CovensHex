@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:attuned_stone",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Attuned Stone\"}",
+    "subtitle": "{\"text\": \"The key to almost everything\"}",
+    "description": [
+      "If witchcraft has a master key, it is the **Attuned Stone**. You need it for almost everything next: the distillery, spinning wheel, poppets, candelabra, chalice, circle talisman and advanced Sophisticated upgrades.",
+      "",
+      "Recipe: Whiff of Magic, a diamond and a lava bucket.",
+      "",
+      "Whiff of Magic comes from rowan saplings in the oven with a jar. In this pack Nature's Spirit wisteria works too: handy if your rowan has not grown yet.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          540,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_trees"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:attuned_stone",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

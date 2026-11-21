@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_nugget",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Silver Tongue\"}",
+    "subtitle": "{\"text\": \"Alchemy helps a word mage\"}",
+    "description": [
+      "If you cast a lot and for long stretches, cooldowns will start to annoy you. A neighbouring craft can help: Ars Elixirum has a **Silver Tongue** essence. Its Silver Tongue effect halves spell cooldowns.",
+      "",
+      "Its fixed carrier is the **palladium nugget** from Galosphere. Every other ingredient has random properties in each world, so you will find them by experiment.",
+      "",
+      "A Silver Tongue elixir is a good companion for long evenings over your dictionary.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_voice"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

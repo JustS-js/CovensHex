@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:controller",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Storage Network\"}",
+    "subtitle": "{\"text\": \"Everything in one window\"}",
+    "description": [
+      "Once you have more than a dozen chests, finding anything becomes an adventure of its own. A **Controller** joins them into one network.",
+      "",
+      "Controller: 4 stone, 2 comparators, 2 planks and a wooden storage block.",
+      "",
+      "Storage touching the controller or each other joins one network. The controller window shows and searches items across the network.",
+      "- a **storage link** (ender pearl, planks, repeater, stone) connects storage at a distance; a controller and an ender pearl give three links;",
+      "- storage **input and output** blocks connect hoppers and pipes to the network.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          54,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_storage"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "sophisticatedstorage:controller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

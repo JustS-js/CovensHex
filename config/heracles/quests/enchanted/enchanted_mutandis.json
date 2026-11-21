@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:mutandis",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Mutandis\"}",
+    "subtitle": "{\"text\": \"Plants that change\"}",
+    "description": [
+      "Some plants simply do not exist in the world: you have to breed them. That is what **mutandis** is for.",
+      "",
+      "Mutandis: mandrake root, Horned One's Exhale and an egg in the kettle.",
+      "",
+      "Right-click a plant with mutandis: in time it turns into another plant. **Mutagens**, specific blocks within 2 blocks around it, decide which one. More mutagens, faster change.",
+      "",
+      "Examples:",
+      "- cave vines near rowan: glint weed;",
+      "- vines near glow lichen: **Spanish moss** (for poppets and the Trickster hat);",
+      "- snowbell near netherrack: ember moss;",
+      "- **this pack:** a mushroom near mud or mangrove roots: Ribbits toadstool.",
+      "",
+      "Mutandis Extremis (mutandis plus nether wart) unlocks rare mutations such as the blood poppy. All of them are in the book and JEI. Do not be afraid to experiment with a plant's neighbours.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          432,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_kettle"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:mutandis",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

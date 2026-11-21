@@ -1,0 +1,134 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Advanced Upgrades\"}",
+    "subtitle": "{\"text\": \"Attuned stone and a diamond\"}",
+    "description": [
+      "Common upgrades are good, but advanced ones have more settings and more to offer. They are also made at the spinning wheel, 1000 altar power:",
+      "- the upgrade, a diamond and an **attuned stone** (the filter takes 2 gold ingots instead of a diamond);",
+      "- advanced pump: pump, dispenser, attuned stone.",
+      "",
+      "**Auto-furnaces** (auto-smelting, auto-smoking, auto-blasting): the plain furnace upgrade, a witch's oven and an attuned stone.",
+      "",
+      "Battery: base, a redstone block and a charged attuned stone.",
+      "",
+      "One trap: moving to an advanced upgrade does not keep filter settings, so you will have to set them again.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_attuned",
+    "soph_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Make an advanced upgrade",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_pickup_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_filter_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_compacting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_deposit_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_restock_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a6": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_tool_swapper_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a7": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_jukebox_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a8": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_pump_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a9": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:auto_smelting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a10": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:auto_smoking_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a11": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:auto_blasting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a12": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:battery_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

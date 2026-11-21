@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:breath_of_the_goddess",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"First Fumes\"}",
+    "subtitle": "{\"text\": \"What each sapling gives\"}",
+    "description": [
+      "Every tree has its own smoke. Here is what the oven bottles with a clay jar:",
+      "- birch: **Breath of the Goddess**;",
+      "- oak: **Horned One's Exhale**;",
+      "- rowan: Whiff of Magic;",
+      "- spruce: Hint of Rebirth;",
+      "- alder: Reek of Misfortune;",
+      "- hawthorn: Odour of Purity;",
+      "- jungle, logs, raw meat and fish: Foul Fume.",
+      "",
+      "Nature's Spirit saplings work too: aspen and maples act like birch, and **wisteria gives Whiff of Magic** like rowan. JEI has the full list.",
+      "",
+      "Start with birch and oak: the altar needs Breath of the Goddess and Horned One's Exhale.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_oven"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:breath_of_the_goddess",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:exhale_of_the_horned_one",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

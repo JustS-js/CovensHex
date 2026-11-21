@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:writing_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Writing Desk\"}",
+    "subtitle": "{\"text\": \"Scrolls and dictionary work\"}",
+    "description": [
+      "Once you have a lot of notes, they need a proper home. The **Writing Desk** is a word mage's workplace.",
+      "",
+      "Recipe: glass bottle, paper, 5 wooden slabs, purple wool.",
+      "",
+      "At the desk you can:",
+      "- edit your Scriptionary entries and write down what each word means;",
+      "- write **Spell Scrolls**. A scroll: copper ingot, paper, string.",
+      "",
+      "A scroll is single-use, but it holds a slightly stronger spell than a book and its cooldown is shorter. Worth carrying a couple for when you need something heavier.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_quill"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:writing_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

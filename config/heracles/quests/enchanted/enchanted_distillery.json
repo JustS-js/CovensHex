@@ -1,0 +1,64 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:distillery",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Distillery\"}",
+    "subtitle": "{\"text\": \"Distilling the fumes\"}",
+    "description": [
+      "Bottled fumes are only raw material. To turn them into real witch substances, you distill them. The **Distillery** runs on altar power and fills clay jars with the results.",
+      "",
+      "Recipe: 2 clay jars, 4 iron ingots, 2 gold nuggets, an attuned stone.",
+      "",
+      "Key recipes:",
+      "- Breath of the Goddess and lapis: **Tear of the Goddess**, Whiff of Magic and more;",
+      "- Foul Fume and quicklime: **gypsum**, Oil of Vitriol;",
+      "- **this pack:** Cinderscapes sulfur and quicklime: Oil of Vitriol and gypsum;",
+      "- diamond and Oil of Vitriol: Diamond Vapour;",
+      "- Diamond Vapour and a blaze rod: Demonic Blood;",
+      "- ender pearl: **Ender Dew**;",
+      "- **this pack:** Cinderscapes ectoplasm: Ender Dew.",
+      "",
+      "Quicklime comes from smelting calcite. Ritual chalk needs Tear of the Goddess and gypsum, so start with those. The last part of the recipe, Scriptor chalk, is made from 2 calcite, so keep some calcite for it too.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          594,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_attuned"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:distillery",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:tear_of_the_goddess",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

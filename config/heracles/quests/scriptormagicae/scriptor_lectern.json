@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:casting_lectern",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Casting Lectern\"}",
+    "subtitle": "{\"text\": \"Your first magical automation\"}",
+    "description": [
+      "Sooner or later you get tired of lighting your fields every evening and chasing zombies from your door. That is what the **Casting Lectern** is for: it reads the spell for you. It is the first real automation a word mage gets.",
+      "",
+      "Recipe: 5 wooden slabs, a bookshelf and purple wool.",
+      "",
+      "Place a spellbook on the lectern (right-click with the book). From then on it casts by itself, again and again, toward the side its back faces, never up or down. It rests between casts: the more expensive the spell, the longer the rest. It costs no hunger or health, but its cost limit is lower than yours. A spell that is too expensive just fizzles, and the lectern goes quiet for 10 seconds.",
+      "",
+      "Need it to stop? Give it a redstone signal: a lever next to it works as an off switch.",
+      "",
+      "To aim the lectern at something other than straight ahead, give it a **Casting Crystal** (8 redstone around an amethyst shard). Crafted with a tag, it becomes:",
+      "- player-focused: paper, cyan wool, ink sac;",
+      "- coordinate-focused: paper, blue wool, ink sac (up to 4 points, right-click a block; the lectern takes them in turn);",
+      "- mob-focused: paper, rotten flesh, ink sac;",
+      "- animal-focused: paper, egg, ink sac.",
+      "",
+      "A crystal reaches 16 blocks. To reset its target, craft the crystal on its own.",
+      "",
+      "Where to start: light over a field, healing for whoever stands by the lectern, a yard fence that monsters cannot cross. Begin with cheap spells, then see what else you can hand over to the lectern.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_desk"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:casting_lectern",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "scriptor:casting_crystal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

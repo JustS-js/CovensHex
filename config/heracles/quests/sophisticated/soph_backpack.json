@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:backpack",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Backpack\"}",
+    "subtitle": "{\"text\": \"More room from day one\"}",
+    "description": [
+      "An exile has nobody to leave things with, so you carry everything you own. Your inventory fills up fast, and the first thing worth making is a **backpack**.",
+      "",
+      "Recipe: 4 string, 4 leather and a wooden chest.",
+      "",
+      "- Open it: right-click with it in hand, or use the open-backpack key (see Controls).",
+      "- **Shift right-click** a block to place the backpack; pick it up the same way, contents included.",
+      "- A backpack has slots for **upgrades**: pickup, magnet, filter, smelting, crafting and many more.",
+      "## The pack's rule",
+      "Backpacks, storage and upgrade bases are crafted as usual. But **upgrades themselves are made only through Enchanted** (stage 2): at the spinning wheel, in the kettle and by rituals. So a good backpack is one more reason to take up witchcraft. Upgrades found in the world work with no restrictions.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "sophisticatedbackpacks:backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

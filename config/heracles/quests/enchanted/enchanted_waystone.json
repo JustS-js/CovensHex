@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:bound_waystone",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Waystone\"}",
+    "subtitle": "{\"text\": \"Rituals at a distance\"}",
+    "description": [
+      "A ritual normally acts where its circle is drawn. But sometimes you need it to work somewhere else. That is what a **Waystone** is for.",
+      "",
+      "Waystone: flint and a bone needle.",
+      "",
+      "The **binding** ritual (small ring of ritual chalk, a waystone, Ender Dew, glowstone dust, 500 power) stores the ritual's location in the stone.",
+      "",
+      "Bound waystones are used in transport and protection rituals, so the ritual acts on the stored place instead of the circle.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          756,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_ritual"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:bound_waystone",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

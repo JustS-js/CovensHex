@@ -1,0 +1,83 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:astral_knot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Special Knots\"}",
+    "subtitle": "{\"text\": \"Quartz, echo, prismarine, star\"}",
+    "description": [
+      "In time, ordinary knots will not be enough. **Special knots** have their own properties, and their materials are scattered all over the world: a good excuse to travel:",
+      "- **quartz**: Nether quartz;",
+      "- **echo**: an echo shard from an ancient city;",
+      "- **prismatic**: prismarine from an ocean monument;",
+      "- **astral**: a nether star, which means defeating the Wither.",
+      "",
+      "The textbook covers each one.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          540,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Create a special knot",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "trickster:astral_knot",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:quartz_knot"
+          ]
+        },
+        "a2": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:echo_knot"
+          ]
+        },
+        "a3": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:prismatic_knot"
+          ]
+        },
+        "a4": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:astral_knot"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

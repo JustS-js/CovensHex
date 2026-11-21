@@ -1,0 +1,63 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:altar",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Altar\"}",
+    "subtitle": "{\"text\": \"The heart of witchcraft\"}",
+    "description": [
+      "Without an altar, a witch is just a gardener. Kettles, distilleries, spinning wheels and rituals draw power from a nearby altar and do nothing without one.",
+      "",
+      "One altar block: Breath of the Goddess, Horned One's Exhale, a bottle (a water bottle works), 4 stone bricks and 2 **scorched hyphae** (they replace rowan logs in this pack).",
+      "",
+      "The altar is **6 blocks placed in a 3 by 2 rectangle**. Once the rectangle is complete, the blocks merge into one altar. Right-click it to see how much power it holds.",
+      "",
+      "Pick the spot wisely: your garden will grow around the altar, and all your stations will stand next to it.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_fumes"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:altar",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "title": "Open the assembled altar (right-click)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "enchanted:altar",
+          "count": 1
+        }
+      },
+      "type": "heracles:block_interaction",
+      "block": "enchanted:altar"
+    }
+  },
+  "rewards": {}
+}

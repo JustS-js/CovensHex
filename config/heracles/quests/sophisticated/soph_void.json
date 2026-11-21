@@ -1,0 +1,83 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:void_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Void and Refill\"}",
+    "subtitle": "{\"text\": \"Two more rituals\"}",
+    "description": [
+      "Two upgrades that take the chores off your hands: one throws out the junk, the other makes sure you never run out of what you need.",
+      "- **Void** (destroys unwanted items): Void ritual on a small ring of **Otherwhere chalk**; base, Ender Dew, obsidian, Reek of Misfortune; 1000 power.",
+      "- **Refill** (keeps chosen slots stocked): Refill ritual on a small ring of ritual chalk; base, chest, Ender Dew, Whiff of Magic; 1000 power.",
+      "",
+      "Advanced versions (2000 power) are made from the plain ones with a diamond and a **charged** attuned stone.",
+      "",
+      "Set the void to cobblestone and dirt, and forget about a full backpack after mining.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_magnet"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Void or refill",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:void_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:void_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:refill_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_void_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_refill_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

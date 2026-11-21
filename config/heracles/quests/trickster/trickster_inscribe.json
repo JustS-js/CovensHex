@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:written_scroll",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Inscription\"}",
+    "subtitle": "{\"text\": \"A spell on an item\"}",
+    "description": [
+      "A good spell is a shame to redraw. You can inscribe it onto an item, so it is always at hand.",
+      "",
+      "It gets even more convenient from here: hats that hold several scrolls, and the macro ring for your own shortcuts.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:inscribe_spell"
+      ]
+    }
+  },
+  "rewards": {}
+}

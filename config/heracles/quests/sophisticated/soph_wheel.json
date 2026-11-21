@@ -1,0 +1,175 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:pickup_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Spinning Wheel Upgrades\"}",
+    "subtitle": "{\"text\": \"Base, a themed item and a witch material\"}",
+    "description": [
+      "Here is where the spinning wheel comes in. Common upgrades are made at the **Enchanted spinning wheel**: base, a themed item and a witch material. Altar power: 300.",
+      "- pickup: sticky piston, Whiff of Magic;",
+      "- crafting: crafting table, wood ash;",
+      "- filter: 2 string, Whiff of Magic;",
+      "- smelting: furnace, wood ash;",
+      "- compacting: piston, quicklime;",
+      "- deposit and restock: a chest with Whiff of Magic or Hint of Rebirth;",
+      "- tool swapper: 4 iron ingots, Horned One's Exhale;",
+      "- tank: 4 glass, 2 clay jars; pump: bucket, Tear of the Goddess;",
+      "- starter stack: 8 copper blocks, Whiff of Magic.",
+      "",
+      "Anvil and stack tier 1 (8 iron blocks) take an attuned stone and 500 power. JEI lists everything.",
+      "",
+      "Not sure where to start? Start with pickup: the backpack will collect what you pick up for you.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_wheel",
+    "soph_base"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Make any upgrade at the spinning wheel",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:pickup_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:pickup_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:crafting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:filter_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:smelting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:compacting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a6": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:deposit_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a7": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:restock_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a8": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:tool_swapper_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a9": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stonecutter_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a10": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:jukebox_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a11": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:tank_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a12": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:pump_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a13": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:smoking_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a14": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:blasting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a15": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:smithing_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a16": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_starter_tier",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a17": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_tier_1",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a18": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:anvil_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

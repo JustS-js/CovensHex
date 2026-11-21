@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:enchanted_broomstick",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Broomstick\"}",
+    "subtitle": "{\"text\": \"A witch's flight\"}",
+    "description": [
+      "And now for what every witch dreams of: flight. A flying broom takes three steps:",
+      "- **Broom**: 2 sticks and 3 hawthorn saplings.",
+      "- **Flying Ointment** in the kettle: Redstone Soup, an **elixir**, a diamond, a feather, Wool of Bat, a belladonna flower.",
+      "- **Broom infusion ritual**: small or medium ring of ritual chalk, the broom and the ointment, 3000 power.",
+      "",
+      "The finished Enchanted Broomstick flies. The sky is yours.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          756,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_ritual"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:broom",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:flying_ointment",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t3": {
+      "type": "heracles:item",
+      "item": "enchanted:enchanted_broomstick",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

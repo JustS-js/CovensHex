@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:mandrake_root",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Garden Feeds Mana\"}",
+    "subtitle": "{\"text\": \"Witch herbs as trick fuel\"}",
+    "description": [
+      "Remember the witch's garden? It is back in business. The **drain matter** trick turns a block into mana, and in this pack plants from other mods give plenty of it:",
+      "- Enchanted herbs: 40 mana (mandrake and blood poppy: 48); wheat: 32;",
+      "- Farmer's Delight crops: 32;",
+      "- Cinderscapes, Galosphere, Ribbits, YUNG's Cave Biomes, Nature's Spirit plants and tall flowers give mana too.",
+      "",
+      "The garden that once fed your altar now fuels your tricks as well.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

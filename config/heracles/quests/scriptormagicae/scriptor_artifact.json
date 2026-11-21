@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:artifact_1",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Artifact Chamber\"}",
+    "subtitle": "{\"text\": \"Magic without limits\"}",
+    "description": [
+      "Every way of casting has a cost ceiling. Every way except **artifacts**: special spell items with no cost limit. They cannot be crafted, only found.",
+      "",
+      "Where to look:",
+      "- the **artifact chamber**, an underground structure in almost every Overworld biome;",
+      "- ancient cities;",
+      "- later, bastions and End cities.",
+      "",
+      "Careful with what you find: they say one artifact drags its holder down into the deep pits of hell.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          54,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_nominomist"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Find an artifact chamber",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "scriptor:artifact_1",
+          "count": 1
+        }
+      },
+      "type": "heracles:structure",
+      "structures": "scriptor:artifact_chamber"
+    }
+  },
+  "rewards": {}
+}

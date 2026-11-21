@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:red_dye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Party Trick\"}",
+    "subtitle": "{\"text\": \"Tricks for fun\"}",
+    "description": [
+      "Not all magic has to be serious. The **Party Trick** add-on brings fun tricks: colouring blocks and items, sounds, glowing, riding, armour stands.",
+      "",
+      "For a start, try recolouring a block or a harmless sheep with a trick.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          378,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:color_block"
+      ]
+    }
+  },
+  "rewards": {}
+}

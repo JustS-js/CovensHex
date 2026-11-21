@@ -1,0 +1,85 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Expansion\"}",
+    "subtitle": "{\"text\": \"More items per slot\"}",
+    "description": [
+      "Too few slots and too many things? Stack upgrades let one slot hold more items. The higher the tier, the harder the ritual:",
+      "- starter and tier 1: spinning wheel;",
+      "- **tier 2**: Expansion ritual, small ring; tier 1, 8 gold blocks, attuned stone; 2000 power;",
+      "- **tier 3**: medium ring; tier 2, 8 diamond blocks, charged attuned stone, Diamond Vapour; 3000;",
+      "- **tier 4**: medium ring of Otherwhere chalk; tier 3, 8 netherite blocks, Spirit of Otherwhere; 5000;",
+      "- **omega**: medium ring of Otherwhere chalk; tier 4, a nether star, 2 netherite blocks, Soul of the World, Spirit of Otherwhere; 8000.",
+      "",
+      "Storage has its own stack ladder (one tier longer); JEI shows it. Omega is a late-game goal, no rush.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_advanced",
+    "soph_magnet"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Get a stack upgrade by ritual",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_tier_2",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_tier_3",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_tier_4",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_omega_tier",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

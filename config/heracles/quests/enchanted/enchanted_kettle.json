@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:kettle",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Kettle\"}",
+    "subtitle": "{\"text\": \"Brewing witch concoctions\"}",
+    "description": [
+      "What is a witch without a kettle? It brews mutandis, chalks, redstone soup, ointments and brews.",
+      "",
+      "Recipe: cauldron, 3 string, 2 sticks.",
+      "",
+      "How to brew:",
+      "- put the kettle over fire, a campfire, lava or a magma block;",
+      "- pour in a bucket of water;",
+      "- throw in the ingredients of a recipe, one by one.",
+      "",
+      "The kettle needs power from a nearby altar.",
+      "",
+      "One thing specific to this pack: recipes that ask for a \"potion\" take an **Ars Elixirum elixir**. Normal potions cannot be brewed here, so make friends with an alchemist.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:kettle",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

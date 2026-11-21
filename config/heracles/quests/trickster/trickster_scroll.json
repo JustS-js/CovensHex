@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Scroll and Quill\"}",
+    "subtitle": "{\"text\": \"A canvas for spells\"}",
+    "description": [
+      "A trickster needs a canvas: the **Scroll and Quill**.",
+      "",
+      "Recipe: paper, feather, glow ink sac.",
+      "",
+      "Right-click to open the circle where you draw a spell: connect dots with the mouse to form a glyph. Glyphs build a tree.",
+      "",
+      "At first it feels like a puzzle, and that is fine. Start simple: the first textbook pages show how to draw your first trick.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_book"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:scroll_and_quill",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

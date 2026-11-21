@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:book_of_books",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Book of Books\"}",
+    "subtitle": "{\"text\": \"A whole library in one slot\"}",
+    "description": [
+      "More and more spells, but no more inventory slots. Sound familiar? A **Book of Books** holds many spellbooks at once.",
+      "",
+      "Recipe: 6 leather, 2 string and a spellbook binder.",
+      "",
+      "Your whole library in one slot, and your hands stay free for a sword and torches.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_quill"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:book_of_books",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

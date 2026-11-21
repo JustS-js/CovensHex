@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:spinning_wheel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Spinning Wheel\"}",
+    "subtitle": "{\"text\": \"Poppets and upgrades\"}",
+    "description": [
+      "A witch does not only brew, she spins. The **Spinning Wheel** turns thread and altar power into things you cannot get any other way.",
+      "",
+      "Recipe: wool, 4 rowan stairs, a stick, 2 alder planks, an attuned stone.",
+      "",
+      "It makes:",
+      "- **poppets** of every tier;",
+      "- **almost every Sophisticated backpack and storage upgrade** (in this pack their crafting table recipes are gone).",
+      "",
+      "So if you want a better backpack, the road goes through the spinning wheel. JEI lists all recipes.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          594,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_attuned"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:spinning_wheel",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier2",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The First Tome\"}",
+    "subtitle": "{\"text\": \"Ancient tomes hold ready-made spells\"}",
+    "description": [
+      "Starting from scratch is easier when someone has already written the spell for you. Old mages left **tomes** behind, and they still gather dust in Overworld chests:",
+      "- mineshafts, dungeons (including YUNG's), villages;",
+      "- desert temples, igloos, ocean ruins, shipwrecks;",
+      "- strongholds, mansions, ancient cities;",
+      "- in this pack also sorcerer huts, the illusioner tower and the Stellarity fortress.",
+      "Evokers carry tomes too.",
+      "",
+      "Tomes come in four tiers: Worn, Ancient, Well-Preserved and Exquisite.",
+      "",
+      "Found one? **Dust it off (right-click)**. Inside is a book with a named, working spell. Your very first tome also comes with the mod's guide book: open it whenever you want the details.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tome"
+      ]
+    }
+  },
+  "rewards": {}
+}

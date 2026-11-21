@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:mandrake_root",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Witchcraft\"}",
+    "subtitle": "{\"text\": \"The second step: garden, kettles, chalk and poppets\"}",
+    "description": [
+      "## A witch's magic",
+      "Words are fine, but a witch lives differently. Her magic does not throw fireballs: it grows in the garden, bubbles in the kettle, smokes in the oven and hides in poppets. Your own garden, a witch's oven, a kettle, a distillery, a spinning wheel, chalk rituals: that is **Enchanted**. And the heart of it all is the **altar**, fed by the plants around it.",
+      "## When it opens",
+      "Almost the whole mod is locked behind the **\"The Witchery of Nether\"** stage. It opens **the first time you enter the Nether**. Until then, items say you cannot use them yet and show a lock in JEI.",
+      "",
+      "But there is no need to sit and wait: you can gather and plant witch herbs right now. Start early, and you will have a stock when witchcraft opens.",
+      "",
+      "Every step is described in the Art of Witchcraft book and in JEI.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

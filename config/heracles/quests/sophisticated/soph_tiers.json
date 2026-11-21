@@ -1,0 +1,90 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:iron_backpack",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Bigger Backpack\"}",
+    "subtitle": "{\"text\": \"Copper, iron, gold, diamond, netherite\"}",
+    "description": [
+      "Your backpack grows with you. You upgrade it on a crafting table, and its contents stay right where they are:",
+      "- backpack and 8 copper ingots: copper;",
+      "- backpack and 8 iron ingots (or copper backpack and 4 iron): iron;",
+      "- iron backpack and 8 gold ingots: gold;",
+      "- gold backpack and 8 diamonds: diamond;",
+      "- diamond backpack, a netherite ingot and a netherite upgrade template at a smithing table: netherite.",
+      "",
+      "Every tier adds slots for both items and upgrades. Copper is cheap and a good first step.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          54,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_backpack"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Upgrade your backpack",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:iron_backpack",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:copper_backpack",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:iron_backpack",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:gold_backpack",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:diamond_backpack",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:netherite_backpack",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

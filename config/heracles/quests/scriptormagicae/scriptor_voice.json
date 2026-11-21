@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:goat_horn",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Speaking Aloud\"}",
+    "subtitle": "{\"text\": \"A risky way to experiment\"}",
+    "description": [
+      "Sometimes you want to test a guess right now, without book and quill. You can simply **speak** a spell: type its words in chat.",
+      "",
+      "But your voice is a risky tool:",
+      "- an expensive spoken spell costs hunger, and a very expensive one costs health, even your life;",
+      "- casting makes you hoarse (the Hoarse effect): until it wears off, your voice will not obey.",
+      "",
+      "With Simple Voice Chat you can also say the spell into your microphone, if speech recognition is enabled.",
+      "",
+      "Advice from those who got burned: learn from books, and use your voice to test guesses on cheap spells.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Got it",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

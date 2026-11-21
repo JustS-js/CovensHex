@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:chalk",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Chalk\"}",
+    "subtitle": "{\"text\": \"A spell written on the ground\"}",
+    "description": [
+      "A book is handy, but it has its limits. When a spell outgrows a book, you write it in **chalk** right on the ground, word by word.",
+      "",
+      "Chalk: 2 calcite. Calcite can be crafted from cobblestone, 2 bone meal and sand. Calcite shards from Nature's Spirit work too.",
+      "",
+      "Chalk chains can branch, and chalk has a higher cost limit than a lectern. See the mod's guide book for details.",
+      "",
+      "A nice side effect: right-clicking a chalk word with a Scriptionary adds it to your dictionary. A handy way to pick up words from your covenmates.",
+      "",
+      "Witches need this chalk too: in this pack it is part of the Enchanted ritual chalk recipe.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_dictionary"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:chalk",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

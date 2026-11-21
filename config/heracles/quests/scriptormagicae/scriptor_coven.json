@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:writable_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Coven's Dictionary\"}",
+    "subtitle": "{\"text\": \"Knowledge grows faster together\"}",
+    "description": [
+      "You are not alone in exile. Words are the same for every player in a world, so the whole coven can build one dictionary:",
+      "- keep a shared book or a chest of scraps at your base;",
+      "- write down meanings in your Scriptionary;",
+      "- write key words in chalk on a wall: others can copy them with a Scriptionary.",
+      "",
+      "Whoever decodes a word first saves everyone else hours of experiments. Next time, someone will return the favour.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_scraps"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Sharing words with the coven",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

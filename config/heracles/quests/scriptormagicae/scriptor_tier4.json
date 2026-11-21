@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier4",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Master of Magicks\"}",
+    "subtitle": "{\"text\": \"Every tier 4 tome\"}",
+    "description": [
+      "Tier 4 is what mages once risked their lives for. The 5 rarest spells: speed up time, amethyst bullet, cheap trick, summon rain, harm another.",
+      "",
+      "The strongest tomes are guarded by dangerous places and bosses. Some sources only open later: Nether bastions and fortresses, the Wither, End cities and the dragon. No rush: this goal spans the whole game.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tier3"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_4"
+      ]
+    }
+  },
+  "rewards": {}
+}

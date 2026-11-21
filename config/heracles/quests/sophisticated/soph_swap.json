@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:pickup_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Crafting Table Swaps\"}",
+    "subtitle": "{\"text\": \"One upgrade for two mods\"}",
+    "description": [
+      "Good news to finish with: you do not have to run every ritual twice. A few swaps stay on the crafting table and cost no power:",
+      "- a backpack upgrade turns into the same storage upgrade and back;",
+      "- a smelting upgrade turns into smoking or blasting (auto versions too).",
+      "",
+      "So a magnet or stack upgrade from a ritual works for both backpacks and storage.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          108,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_network",
+    "soph_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Got it",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

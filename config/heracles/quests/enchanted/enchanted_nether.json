@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crying_obsidian",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The First Seal\"}",
+    "subtitle": "{\"text\": \"Entering the Nether opens witchcraft\"}",
+    "description": [
+      "Witchcraft is sealed, and the key lies on the other side of a portal: you must enter the Nether. But a portal built in the open will not light. The fire only takes in a **ruined portal**: find one, complete it and light it.",
+      "",
+      "On your first visit the \"The Witchery of Nether\" stage opens and chat tells you so.",
+      "",
+      "While you are there, do not leave empty-handed. Grab these right away:",
+      "- **nether wart** (Nether fortresses);",
+      "- **blaze powder** (blazes);",
+      "- **scorched hyphae**: trunks of scorched trees in the Ashy Shoals biome (Cinderscapes).",
+      "",
+      "You will need all of them in your very first recipes.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_herbs"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Enter the Nether",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:netherrack",
+          "count": 1
+        }
+      },
+      "type": "heracles:changed_dimension",
+      "to": "minecraft:the_nether"
+    }
+  },
+  "rewards": {}
+}

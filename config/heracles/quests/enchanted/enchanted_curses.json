@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:nether_chalk",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Curses and Protection\"}",
+    "subtitle": "{\"text\": \"The dark side of chalk\"}",
+    "description": [
+      "Witchcraft has a dark side too. **Nether Chalk** powers curses: misfortune, clumsiness, overheating and sinking. A **taglock** picks the target (taglock kit: a bottle and a bone needle). Every curse has a removal ritual, so nothing is forever.",
+      "",
+      "**This pack** adds curse variants using other mods' ingredients (Naturalist, Illager Invasion, Nether Depths Upgrade) and a \"Salt Circle\": protection with a Galosphere pink salt shard instead of obsidian.",
+      "",
+      "One warning: rituals, voodoo poppets and taglocks affect players without their consent. Cursing covenmates without an agreement is a bad idea. The coven is already in exile; no need to fight among yourselves too.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          810,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_waystone"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

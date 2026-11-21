@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:witch_hat",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Witch Hat\"}",
+    "subtitle": "{\"text\": \"Several scrolls on your head\"}",
+    "description": [
+      "What is a mage without a hat? Here it is useful too: a **Witch Hat** holds several scrolls and lets you switch between them.",
+      "",
+      "Recipe (pack recipe): 3 purple wool, Enchanted **Spanish moss** and a scroll.",
+      "",
+      "With Trickster Radial Menu you pick scrolls from a radial menu.",
+      "",
+      "There are also the top hat and fez: pick your style. Glasses and the monocle show mana.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          486,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_inscribe"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:witch_hat",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

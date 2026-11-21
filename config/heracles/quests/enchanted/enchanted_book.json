@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Art of Witchcraft\"}",
+    "subtitle": "{\"text\": \"The witch's handbook\"}",
+    "description": [
+      "Witchcraft is a craft of a hundred details, and you do not have to keep them in your head. Make yourself a handbook.",
+      "",
+      "Recipe: book, ink sac, feather and **nether wart** (it replaces belladonna seeds in this pack).",
+      "",
+      "The book covers stations, plants, rituals, poppets and mutations. JEI shows the recipes too, including this pack's rituals. When something does not work, look there first.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_nether"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Craft Art of Witchcraft",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:book",
+          "count": 1
+        }
+      },
+      "type": "heracles:recipe",
+      "recipes": [
+        "enchanted:art_of_witchcraft"
+      ]
+    }
+  },
+  "rewards": {}
+}

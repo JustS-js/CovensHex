@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:esoteric_mana",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Esoteric Mana and the Mirror\"}",
+    "subtitle": "{\"text\": \"Testing spells\"}",
+    "description": [
+      "In Trickster, mistakes are costly: a bad trick can do real damage. So you test a spell first.",
+      "- **Esoteric Mana** (pack recipe): glass bottle, glow ink sac, amethyst shard and Enchanted **Whiff of Magic**.",
+      "- **Mirror of Evaluation**: esoteric mana, 3 gold ingots, a glass pane.",
+      "",
+      "The mirror shows what a spell evaluates to without touching the world. It is your main debugging tool. The habit of testing tricks in the mirror before casting will save you a lot of grief.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_scroll"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:esoteric_mana",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "trickster:mirror_of_evaluation",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

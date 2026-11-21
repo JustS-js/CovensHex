@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lead",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Familiar\"}",
+    "subtitle": "{\"text\": \"A witch's companion\"}",
+    "description": [
+      "Sooner or later a true witch gets a companion: a **familiar**. It takes two rituals, both on a **medium** ring of ritual chalk:",
+      "- **summon familiar**: Breath of the Goddess, Hint of Rebirth, Whiff of Magic; 1000 power;",
+      "- **bind familiar**: Tear of the Goddess, Odour of Purity, Whiff of Magic, Demonic Blood, a diamond; 8000 power.",
+      "",
+      "The second ritual is one of the most expensive in witchcraft. Before it, you will need to grow your garden and add altar upgrades. But then you will never walk alone.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          810,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_broom"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

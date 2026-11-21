@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:poppet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Poppets\"}",
+    "subtitle": "{\"text\": \"Protection that triggers by itself\"}",
+    "description": [
+      "A long fall, lava, deep water, a pickaxe breaking at the worst moment: a witch guards against all of these with **poppets**.",
+      "",
+      "Poppet: 4 wool, 2 Spanish moss, a bone needle, string, an attuned stone. Bone needles: flint and a bone.",
+      "",
+      "The spinning wheel turns a plain poppet into a protective one: against death (earth), fire, drowning, hunger, tool and armour breaking, magic, the void, voodoo. Each comes in three tiers: normal, sturdy and infused.",
+      "",
+      "A poppet works on its own while it sits in your inventory. A **Poppet Shelf** keeps poppets active in the world.",
+      "",
+      "**In this pack** poppet recipes take an **Ars Elixirum elixir** instead of a potion.",
+      "",
+      "An earth poppet in your pocket is the best friend of anyone heading somewhere dangerous.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          648,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:poppet",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

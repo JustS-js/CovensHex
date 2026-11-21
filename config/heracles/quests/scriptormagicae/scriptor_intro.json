@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier1",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Words of Power\"}",
+    "subtitle": "{\"text\": \"The old art your coven starts with\"}",
+    "description": [
+      "## The coven starts from scratch",
+      "You were cursed and cast out of the magical order. Staves, potions, rituals: all of that is behind a locked door now. But one kind of magic cannot be taken away, the kind that lives in words. **Scriptor Magicae** is with you from day one.",
+      "## How a spell works",
+      "A spell is a sentence. It has:",
+      "- **delivery**: self, touch, projectile, beam, rune, meteor…",
+      "- **action**: fire, healing, lightning, teleport, breaking and placing blocks, water, weather…",
+      "- **descriptors**: power, duration, reagents, conditions, colours.",
+      "",
+      "The catch: **words and grammar are random in every world**. You will have to work out what each word means from tomes, scraps and your own experiments. The good news is that every player in a world shares the same words, so whatever you decode is worth sharing.",
+      "",
+      "These quests are a guide. They point to what comes next and track what you have done. They give no rewards: the reward is what you learn.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

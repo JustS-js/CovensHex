@@ -1,0 +1,72 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:magnet_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Magnet\"}",
+    "subtitle": "{\"text\": \"The Attraction ritual\"}",
+    "description": [
+      "Tired of running after every dropped item? A **magnet** pulls them to you. It comes from the **Attraction ritual**: small ring of ritual chalk, golden chalk in the centre.",
+      "- **magnet** (1000 power): pickup upgrade, Ender Dew, 2 lapis, 2 iron ingots;",
+      "- **advanced magnet** (2000): advanced pickup, 2 Ender Dew, 2 lapis, attuned stone.",
+      "",
+      "Drop the items in the circle and right-click the golden chalk. JEI shows the ritual.",
+      "",
+      "Remember: the small ring is drawn 3 blocks from the centre.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_ritual",
+    "soph_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Get a magnet by ritual",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:magnet_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:magnet_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_magnet_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

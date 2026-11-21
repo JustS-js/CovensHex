@@ -1,0 +1,89 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:scrap_tier1",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Scraps and Notes\"}",
+    "subtitle": "{\"text\": \"Words one at a time\"}",
+    "description": [
+      "Tomes give you whole spells, but they do not explain them. The explanations have to be gathered piece by piece.",
+      "",
+      "A **Spell Scrap** (Ragged, Run-Down, Intact: tiers 1 to 3) holds one word together with its meaning. Right-click to restore the page. If a Scriptionary without that word is in your inventory, the word goes straight into it.",
+      "",
+      "**Notes** (Ragged Notes, Pile of Papers) unlock new entries in the mod's guide book.",
+      "",
+      "Look for them where tomes are found. The words for this pack's new reagents only appear on tier 2 and 3 scraps: one more reason to open every chest.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_dictionary"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Find a scrap or notes",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "scriptor:scrap_tier1",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "scriptor:scrap_tier1",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "scriptor:scrap_tier2",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "scriptor:scrap_tier3",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "scriptor:note_tier1",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "scriptor:note_tier2",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

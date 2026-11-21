@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:amethyst_knot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Mana Knot\"}",
+    "subtitle": "{\"text\": \"A battery for tricks\"}",
+    "description": [
+      "Your own mana does not last long. A real trickster carries mana in a **knot**: a stone in glass that stores it. A knot is created by a trick; there is no crafting table recipe.",
+      "- amethyst: 128 G, does not recharge;",
+      "- emerald: 1024 G;",
+      "- diamond: 16384 G.",
+      "",
+      "Special knots exist too; see their own quest. Knots can crack: the textbook explains what that means. Read it before you put a diamond into a knot.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:create_knot"
+      ]
+    }
+  },
+  "rewards": {}
+}

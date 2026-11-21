@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:spell_construct",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Spell Construct\"}",
+    "subtitle": "{\"text\": \"Let a block do the casting\"}",
+    "description": [
+      "The Casting Lectern was once your first automation. Trickster has its big sibling: the **spell construct**, a block that runs a spell by itself.",
+      "",
+      "**Spell Core** (pack recipe): leather, a gold ingot, tuff, amethyst and Enchanted **Ender Dew** or an Eternal Nether warped ender pearl.",
+      "",
+      "A **spell construct** (blaze powder, 2 tuff, a gold ingot) runs the spell from the core placed in it. The modular construct (blaze powder, 2 amethyst, 4 tuff) holds several cores. The spell resonator fires on redstone.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          486,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_inscribe"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:spell_construct"
+      ]
+    }
+  },
+  "rewards": {}
+}

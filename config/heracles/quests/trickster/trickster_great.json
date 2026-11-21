@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:top_hat",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Great Magician\"}",
+    "subtitle": "{\"text\": \"One trick worth 128 kG\"}",
+    "description": [
+      "The final challenge, for those who walked the whole road from exile to master. Spend **128,000 gandalfs** in a single trick.",
+      "",
+      "You will need big knots, solid recharging and a carefully debugged spell. Pull it off, and you can call yourself a great magician. The coven is proud of you.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          594,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knots_special"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:expensive_trick"
+      ]
+    }
+  },
+  "rewards": {}
+}
