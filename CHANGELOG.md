@@ -9,6 +9,7 @@ Versions: MAJOR — a new world is needed; MINOR — new content or rules, exist
 
 ### Changed
 - Coven's Hex Patcher was updated to 1.1.3.
+- **Ritual chalk** (Enchanted) now takes Scriptor chalk in the middle of the recipe instead of the upper gypsum; the bottom gypsum stays.
 
 ### Fixed
 - **Coven's Hex Patcher:** in a world created with only `vanilla` in `initial-enabled-packs` (for example, a server whose `server.properties` was made before the mods were added), the Patcher data pack loaded before the other mods, so none of its fixes to their files worked: the Trickster guidebook was still given on join, and the Nether Depths Upgrade cutting-board recipes, the Stellarity loot changes and the translated Trickster, Party Trick and Scriptor advancements were missing. The Patcher pack now always loads after the mods, and existing worlds are fixed on the next start. World data packs still load after it.
