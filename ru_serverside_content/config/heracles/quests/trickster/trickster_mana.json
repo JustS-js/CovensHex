@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:esoteric_mana",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Эзотерическая мана и зеркало\"}",
+    "subtitle": "{\"text\": \"Проверка заклинаний\"}",
+    "description": [
+      "В Trickster ошибки дорого стоят: неудачный трюк может натворить дел. Поэтому сначала заклинание проверяют.",
+      "- **Эзотерическая мана** (рецепт сборки): стеклянная бутылка, светящийся чернильный мешок, аметист и **Дуновение магии** Enchanted.",
+      "- **Зеркало вычисления**: эзотерическая мана, 3 золотых слитка, стеклянная панель.",
+      "",
+      "Зеркало показывает, что вычисляет заклинание, не применяя его к миру. Это главный инструмент отладки. Привычка проверять трюки в зеркале, прежде чем колдовать, сбережёт тебе немало нервов.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_scroll"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:esoteric_mana",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "trickster:mirror_of_evaluation",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:spell_construct",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Конструкт заклинаний\"}",
+    "subtitle": "{\"text\": \"Пусть колдует блок\"}",
+    "description": [
+      "Чародейская кафедра когда-то была твоей первой автоматизацией. В Trickster есть её старший брат — **конструкт заклинаний**: блок, который сам исполняет заклинание.",
+      "",
+      "**Ядро заклинания** (рецепт сборки): кожа, золотой слиток, туф, аметист и **Эндер-роса** Enchanted или искажённый эндер-жемчуг Eternal Nether.",
+      "",
+      "**Конструкт заклинаний** (огненный порошок, 2 туфа, золотой слиток) исполняет заклинание из вставленного ядра. Модульный конструкт (огненный порошок, 2 аметиста, 4 туфа) держит несколько ядер. Резонатор заклинаний срабатывает от редстоуна.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          486,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_inscribe"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:spell_construct"
+      ]
+    }
+  },
+  "rewards": {}
+}

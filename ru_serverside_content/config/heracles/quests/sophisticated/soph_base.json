@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:upgrade_base",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Основа улучшения\"}",
+    "subtitle": "{\"text\": \"Заготовка для всех улучшений\"}",
+    "description": [
+      "Любое улучшение начинается с заготовки — **основы**.",
+      "",
+      "Основа улучшения рюкзака: 4 нитки, 4 железных слитка, кожа. У хранилищ своя основа: 5 досок и 4 железных слитка.",
+      "",
+      "Основы можно делать уже сейчас и копить, а превращать их в улучшения — после открытия ведьмовства (первый вход в Незер). Улучшения рюкзака и хранилища потом можно обменивать друг на друга на верстаке.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_backpack"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

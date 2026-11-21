@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:ent_twig",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Ведьмовство в сборке\"}",
+    "subtitle": "{\"text\": \"Как Enchanted связан с другими модами\"}",
+    "description": [
+      "Ведьма в этой сборке не сидит в своём саду одна: её вещества нужны всем остальным ремёслам. Вот где они пригодятся:",
+      "- **Ars Elixirum:** эликсир вместо зелья в котелке и на прялке.",
+      "- **Sophisticated:** улучшения рюкзаков и хранилищ — на прялке, в котелке и ритуалами (ветка Sophisticated).",
+      "- **Scriptor:** Дуновение магии и Демоническая кровь — реагенты заклинаний.",
+      "- **Trickster:** Ветка энта (палка, Дыхание Богини, паста для помазания) нужна для жезла, Дуновение магии для эзотерической маны, Эндер-роса для ядра заклинания, испанский мох для шляпы. Травы Enchanted дают много маны при осушении.",
+      "- **Stellarity:** Алмазный пар и Душа мира нужны на Алтаре проклятых.",
+      "",
+      "Хороший огород и запас банок окупятся во всех ветках сразу.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          702,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

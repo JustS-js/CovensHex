@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:charging_array",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Подзарядка\"}",
+    "subtitle": "{\"text\": \"Откуда брать ману\"}",
+    "description": [
+      "Узел опустел — не беда, его можно зарядить снова. Способов несколько:",
+      "- **Небо**: узлы заряжаются ночью под открытым небом, в полнолуние быстрее.",
+      "- **Зарядная установка** (рецепт сборки): туф, медный слиток и **осколок люмьера** Galosphere.",
+      "- **Заряжающий пояс** заряжает узлы, пока ты ходишь.",
+      "- **Цветок фей** заряжает быстро, но истощается.",
+      "",
+      "Ночная прогулка под полной луной для трюкача — не романтика, а работа.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

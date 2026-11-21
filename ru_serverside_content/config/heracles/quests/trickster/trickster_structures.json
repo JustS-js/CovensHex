@@ -1,0 +1,79 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:spyglass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Следы трюкачей\"}",
+    "subtitle": "{\"text\": \"Структуры Trickster в Верхнем мире\"}",
+    "description": [
+      "Эту магию осваивали и до тебя. В Верхнем мире стоят постройки прошлых трюкачей:",
+      "- **обсерватория**: на горных вершинах;",
+      "- **башня**: в старовозрастной тайге;",
+      "- **плавильня**: в бесплодных землях;",
+      "- **сеть маны**: на равнинах, в пустынях и саваннах.",
+      "",
+      "Возможно, они уже попадались тебе на пути, но тогда было непонятно, что это. Теперь самое время вернуться и посмотреть внимательнее.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          324,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_book"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Найди структуру Trickster",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:spyglass",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "title": "Обсерватория",
+          "type": "heracles:structure",
+          "structures": "trickster:observatory"
+        },
+        "a2": {
+          "title": "Башня",
+          "type": "heracles:structure",
+          "structures": "trickster:tower"
+        },
+        "a3": {
+          "title": "Плавильня",
+          "type": "heracles:structure",
+          "structures": "trickster:smeltery"
+        },
+        "a4": {
+          "title": "Сеть маны",
+          "type": "heracles:structure",
+          "structures": "trickster:managrid"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

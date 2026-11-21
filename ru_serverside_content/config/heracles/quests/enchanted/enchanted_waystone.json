@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:bound_waystone",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Путевой камень\"}",
+    "subtitle": "{\"text\": \"Ритуалы на расстоянии\"}",
+    "description": [
+      "Обычно ритуал действует там, где нарисован круг. Но иногда нужно, чтобы он сработал в другом месте. Для этого есть **путевой камень**.",
+      "",
+      "Путевой камень: кремень и костяная игла.",
+      "",
+      "Ритуал **привязки** (малый круг ритуального мела, путевой камень, Эндер-роса, светопыль, 500 силы) запоминает в камне место, где прошёл ритуал.",
+      "",
+      "Привязанный камень используют в ритуалах перемещения и защиты: так ритуал действует на запомненное место, а не на круг.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          756,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_ritual"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:bound_waystone",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:controller",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сеть хранилищ\"}",
+    "subtitle": "{\"text\": \"Всё в одном окне\"}",
+    "description": [
+      "Когда сундуков становится больше десятка, искать в них нужное — отдельное приключение. **Контроллер** соединяет их в одну сеть.",
+      "",
+      "Контроллер: 4 камня, 2 компаратора, 2 доски и деревянное хранилище.",
+      "",
+      "Хранилища, касающиеся контроллера или друг друга, объединяются в сеть. Окно контроллера показывает и ищет предметы во всей сети.",
+      "- **связь хранилищ** (эндер-жемчуг, доски, повторитель, камень) подключает хранилища на расстоянии; три связи можно получить из контроллера и эндер-жемчуга;",
+      "- **ввод и вывод** хранилища подключают воронки и трубы к сети.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          54,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_storage"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "sophisticatedstorage:controller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

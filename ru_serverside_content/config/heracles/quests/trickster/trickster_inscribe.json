@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:written_scroll",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Надпись\"}",
+    "subtitle": "{\"text\": \"Заклинание на предмете\"}",
+    "description": [
+      "Удачное заклинание жалко рисовать заново. Его можно надписать на предмет — так оно всегда под рукой.",
+      "",
+      "Дальше будет удобнее: шляпы, которые держат несколько свитков, и кольцо макросов для своих сочетаний.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:inscribe_spell"
+      ]
+    }
+  },
+  "rewards": {}
+}

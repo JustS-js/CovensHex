@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:kettle",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Котелок\"}",
+    "subtitle": "{\"text\": \"Варка ведьминых отваров\"}",
+    "description": [
+      "Какая ведьма без котелка? В нём варятся мутандис, мелы, Редстоуновый суп, мази и отвары.",
+      "",
+      "Крафт: котёл, 3 нитки, 2 палки.",
+      "",
+      "Как варить:",
+      "- поставь котелок над огнём, костром, лавой или магмовым блоком;",
+      "- залей ведро воды;",
+      "- бросай ингредиенты по рецепту, по одному.",
+      "",
+      "Котелку нужна сила алтаря поблизости.",
+      "",
+      "Одна особенность сборки: рецепты, где нужно «зелье», принимают **эликсир Ars Elixirum**. Обычные зелья в сборке не варятся, так что дружи с алхимиком.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:kettle",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

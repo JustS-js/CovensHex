@@ -1,0 +1,85 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Расширение\"}",
+    "subtitle": "{\"text\": \"Больше предметов в одном слоте\"}",
+    "description": [
+      "Слотов мало, а вещей много? Стак-улучшения позволяют класть в один слот больше предметов. Чем выше тир, тем сложнее ритуал:",
+      "- начальное и первый тир — на прялке;",
+      "- **второй тир**: ритуал Расширения, малый круг; первый тир, 8 золотых блоков, настроенный камень; 2000 силы;",
+      "- **третий**: средний круг; второй тир, 8 алмазных блоков, заряженный настроенный камень, Алмазный пар; 3000;",
+      "- **четвёртый**: средний круг мела иномирья; третий тир, 8 незеритовых блоков, Дух иномирья; 5000;",
+      "- **омега**: средний круг мела иномирья; четвёртый тир, звезда Незера, 2 незеритовых блока, Душа мира, Дух иномирья; 8000.",
+      "",
+      "У хранилищ лестница стак-улучшений своя (на тир длиннее), она есть в JEI. Омега — цель поздней игры, не торопись.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_advanced",
+    "soph_magnet"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи стак-улучшение ритуалом",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_tier_2",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_tier_3",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_tier_4",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:stack_upgrade_omega_tier",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

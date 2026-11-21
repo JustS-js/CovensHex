@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier1",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Собиратель фокусов\"}",
+    "subtitle": "{\"text\": \"Все тома первого тира\"}",
+    "description": [
+      "Первый тир — магия на каждый день. 12 простых, но очень полезных заклинаний: Разрушить блок, Магический огонёк, Перемещение, Бездонное ведро, Приманить животное, Путь к отступлению, Ремонт инструмента, Принести предмет, Подготовка к стройке под водой, Ускоренное путешествие, Ускоренная добыча, Ночной взор.",
+      "",
+      "Собери их все: каждый новый том — это не только заклинание, но и новые слова для словаря.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          0,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tome"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_1"
+      ]
+    }
+  },
+  "rewards": {}
+}

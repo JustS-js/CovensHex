@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:chalk",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Мел\"}",
+    "subtitle": "{\"text\": \"Заклинание, написанное на земле\"}",
+    "description": [
+      "Книга удобна, но у неё есть предел. Когда заклинание перерастает книгу, его пишут **мелом** прямо на земле, слово за словом.",
+      "",
+      "Мел: 2 кальцита. Кальцит можно скрафтить: булыжник, 2 костной муки и песок. Подходят и осколки кальцита из Nature's Spirit.",
+      "",
+      "Цепочки слов мелом можно ветвить, а лимит стоимости у мела выше, чем у кафедры. Подробности — в справочнике мода.",
+      "",
+      "Есть и приятный побочный эффект: ПКМ скрипционарием по слову на земле добавляет это слово в словарь. Так удобно перенимать слова у соседей по ковену.",
+      "",
+      "Мел пригодится и ведьмам: в сборке он входит в рецепт ритуального мела из Enchanted.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_dictionary"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:chalk",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

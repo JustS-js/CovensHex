@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:pickup_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Обмены на верстаке\"}",
+    "subtitle": "{\"text\": \"Одно улучшение на два мода\"}",
+    "description": [
+      "Хорошая новость под конец: не нужно проводить каждый ритуал дважды. На верстаке остались обмены без затрат силы:",
+      "- улучшение рюкзака можно превратить в такое же улучшение хранилища и обратно;",
+      "- переплавку можно превратить в копчение или плавку (и авто-версии так же).",
+      "",
+      "Значит, магнит или стак, полученные ритуалом, годятся и для рюкзака, и для хранилища.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          108,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_network",
+    "soph_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Понятно",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

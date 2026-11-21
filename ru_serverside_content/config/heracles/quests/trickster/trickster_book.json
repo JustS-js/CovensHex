@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:guidebook",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Язык Учителя\"}",
+    "subtitle": "{\"text\": \"Учебник трюков\"}",
+    "description": [
+      "Trickster не терпит наскока, его учат по книге. **Язык Учителя** — учебник этой магии.",
+      "",
+      "Крафт: книга и светящийся чернильный мешок.",
+      "",
+      "В книге объясняются глифы, мана, узлы и все трюки. Новые страницы открываются по мере твоих успехов, так что заглядывай в неё почаще.",
+      "",
+      "Читай по порядку: Trickster учит постепенно, и каждый шаг строится на прошлом. Пропустишь главу — потом будешь долго гадать, почему не работает.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_gate"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:guidebook",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Номиномист\"}",
+    "subtitle": "{\"text\": \"Житель, который торгует словами\"}",
+    "description": [
+      "Не все тома приходится выкапывать из сундуков. Среди жителей есть **номиномист** — торговец словами. В некоторых деревнях стоит его дом.",
+      "",
+      "Он продаёт тома и меняет тома высоких тиров на тома низких. Если в коллекции не хватает пары заклинаний, загляни к нему, прежде чем снова лезть в подземелье.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          54,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tome"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

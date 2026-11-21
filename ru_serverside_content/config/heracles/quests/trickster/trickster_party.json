@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:red_dye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Party Trick\"}",
+    "subtitle": "{\"text\": \"Трюки для красоты\"}",
+    "description": [
+      "Не всё в магии должно быть серьёзным. Аддон **Party Trick** добавляет весёлые трюки: окраску блоков и предметов, звуки, свечение, езду верхом, стойки для брони.",
+      "",
+      "Для начала попробуй перекрасить трюком какой-нибудь блок или безобидную овечку.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          378,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:color_block"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:attuned_stone",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Настроенный камень\"}",
+    "subtitle": "{\"text\": \"Ключ почти ко всему\"}",
+    "description": [
+      "Если в ведьмовстве и есть универсальный ключ, то это **настроенный камень**. Он нужен почти для всего дальше: перегонный куб, прялка, куклы, канделябр, кубок, талисман круга, продвинутые улучшения Sophisticated.",
+      "",
+      "Крафт: Дуновение магии, алмаз и ведро лавы.",
+      "",
+      "Дуновение магии даёт саженец рябины в печи с банкой. В сборке подходит и глициния Nature's Spirit — пригодится, если рябина ещё не выросла.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          540,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_trees"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:attuned_stone",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

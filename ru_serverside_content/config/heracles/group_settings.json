@@ -1,0 +1,26 @@
+{
+  "Scriptor Magicae": {
+    "icon": "scriptor:tome_tier1",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Enchanted": {
+    "icon": "enchanted:mandrake_root",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Sophisticated": {
+    "icon": "sophisticatedbackpacks:backpack",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Trickster": {
+    "icon": "trickster:wand",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:scrap_tier1",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Клочки и заметки\"}",
+    "subtitle": "{\"text\": \"Слова по одному\"}",
+    "description": [
+      "Тома дают целые заклинания, но не объясняют их. Объяснения приходится собирать по кусочкам.",
+      "",
+      "**Клочок заклинания** (Рваный, Ветхий, Целый: тиры 1–3) хранит одно слово вместе с его значением. ПКМ по клочку восстанавливает страницу. Если в инвентаре есть скрипционарий без этого слова, слово сразу попадёт в него.",
+      "",
+      "**Заметки** (Рваные заметки, Стопка бумаг) открывают новые записи в справочнике мода.",
+      "",
+      "Ищи их там же, где тома. Слова новых реагентов сборки есть только в клочках тиров 2 и 3 — ещё один повод заглядывать в каждый сундук.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_dictionary"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Найди клочок или заметки",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "scriptor:scrap_tier1",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "scriptor:scrap_tier1",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "scriptor:scrap_tier2",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "scriptor:scrap_tier3",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "scriptor:note_tier1",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "scriptor:note_tier2",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Вторая печать\"}",
+    "subtitle": "{\"text\": \"Победа над драконом и шлюз Края\"}",
+    "description": [
+      "Последняя дверь заперта крепче всех. Trickster запечатан второй печатью, и снять её может только победа над драконом Края.",
+      "- **Край**: найди крепость и активируй портал 12 очами Края.",
+      "- **Дракон**: в сборке его заменяет дракон Stellarity. После каждой его смерти появляется **один** шлюз Края.",
+      "- **Шлюз**: войди в него. Получишь достижение «Побег с острова» и этап «Трюки Внешних островов».",
+      "",
+      "Иди туда подготовленным: возьми лучшие заклинания, кукол и запас еды. А за шлюзом тебя ждут дальние острова Края — там Stellarity прячет свои лучшие находки.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:end/enter_end_gateway"
+      ]
+    }
+  },
+  "rewards": {}
+}

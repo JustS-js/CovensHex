@@ -5,6 +5,306 @@ file = "config/headpats.json"
 hash = "08fe010329bbb4ac7b02fe39a0c0c0193b3f08be439f6b7146ba5267f042b37a"
 
 [[files]]
+file = "config/heracles/group_settings.json"
+hash = "44ad71781b4e06aaf52c181599df1658ed972be7453ec30de330ef064e33f459"
+
+[[files]]
+file = "config/heracles/groups.txt"
+hash = "98e876ee7c49ee82d9b27c4bcd36b59673ff13e3f74e3a9f8b02cc4b3cd364d2"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_altar.json"
+hash = "5d4162293c4d1d95f0d4d57c22e33e790d397f10c887b78dab3afd9d6d0c4934"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_attuned.json"
+hash = "ea534bae50e49c388cd3db41d3cbacc5d455199609b7e495ce1fd764889dbcee"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_book.json"
+hash = "c002089c589fb04dff8f6ae48f0a34fb49e96a0e96b76f51aed1752fbc695f76"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_broom.json"
+hash = "25464ac7dd8ab04dc1a73d2c56901119a12e91751f94dba265e7f953a34474c2"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_chalk.json"
+hash = "1fe7392e3bd4d3bbbc1ae6907b2232238e531632d8911a8ee08d3f953fa835b0"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_curses.json"
+hash = "9b6df6b803729e6c7fe6b5eb6e212a1945e166d187ebc5487550b058d8b56b71"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_distillery.json"
+hash = "2b67b41d8abb1e6d34a1c0f548eacdb2720dbaa0c05f525dbf534343226fdc15"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_familiar.json"
+hash = "ab0d0e375a612f7ec63d1d058c446b51bbbe83bf2e6e20a98efceea8278b5c5c"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_fumes.json"
+hash = "85296e2754647c6f6fe88f11ea9784c200f1a8e8255b90cb99ef675c9a0658ef"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_herbs.json"
+hash = "271c2dfee12a54a100a22627962a8690d3d8beabcb25107d464d09e5ea12f285"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_intro.json"
+hash = "0f46061e5d14916ae5df8b84c9f87d432560fbb2da7de33fa02496a910d1df01"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_kettle.json"
+hash = "457ab294fc82d02c12225cbeaa15a49add0965bb2ed22e6179de1ec5ed98aa20"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_links.json"
+hash = "91d4e4228c18ad4270c064db88e4a0e5c8b958347e1b4cbf6bc2323252320cf0"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_mutandis.json"
+hash = "f33a8b84ef150aefcc5448f9a20d650b037042e0f6185b129205c3e7b2f9a1b6"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_nether.json"
+hash = "78123a97f7c4add1b782f4d46032d355f17e02b3c9b0a089c54d378f9826c10e"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_oven.json"
+hash = "b1d2376c559589d4c0a90c2cb0a541304478f339df74075c050f70b34cd04da2"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_poppet.json"
+hash = "892fb5866dfea5ac82e20832c25e805a0206f0e0f214395b01bb3cce16b98124"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_power.json"
+hash = "cdaa0516616d8eecb0f9b571abbc3f04df1b2ec716a64de7fa0be484b8490c20"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_ritual.json"
+hash = "303c3980139362f3a0029b5f7871ddd5759c57d84b939060100806df4326b1e3"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_trees.json"
+hash = "8c5c5d2e8bdd47614cc9ce069ecd687a74654cebcbe1763d20c01defdd3e74cb"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_waystone.json"
+hash = "98272310c4a7823b85b07f7691c206206ba094a9388df4a355dce621d51c229b"
+
+[[files]]
+file = "config/heracles/quests/enchanted/enchanted_wheel.json"
+hash = "e667a2e874c02c9044085728e0a305853e65d96774c0f14c340af58fb7a37eda"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_artifact.json"
+hash = "ec0da882e21fd550d2e39182ad226bdb1de670ebb1768f2d2a771db2ae19e582"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_bob.json"
+hash = "150e9a7288c0c4aacd9491ffd3579ee756354fef919006f264ef44cc015914b5"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_cast.json"
+hash = "981d189911c392edd592d05fd0bb4ea5077632a4557ce2a4447acc307c9fda42"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_chalk.json"
+hash = "213b3e2d29ed2654bd08eacc0220d9967cd7953bf3b7108f496cbba275444144"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_coven.json"
+hash = "dd830979d22eae996142df7bb4330a756e9736c8608536dcb029c79b59ec1cdf"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_desk.json"
+hash = "08c7018e30e8e144e5e1d70b799b393e0f813c010a5b75568a33693b1ea6c42c"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_dictionary.json"
+hash = "f0b2e0712860ac8649b0297569a7e04d4abf48d5f4c82dbbd3c4b2b0833c208f"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_intro.json"
+hash = "ae2738f75457f04e5ab13a0760711572154f7df9dfc6ed2b49dd1af7e85694a1"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_lectern.json"
+hash = "d4820891cd4434f468ce461269ee42612cec9a7099424f5e4c7f19d8f50da812"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_nominomist.json"
+hash = "9ceb2f5d62223bfc591df438da385ebb46807c98f9146eb975b1c771d46adf61"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_quill.json"
+hash = "a9aecf0d0a1d46d2518617dc3f6ded03637d86ebea2bed4aaa4f6ff7532ae4f3"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_reagents.json"
+hash = "bf69cc6ec2fbc1588d86ae5d4cc8c8f046d272be41d98c2d7cfcdd96ce863150"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_scraps.json"
+hash = "607e1b6eea1d36a380e951f8bd8961f73db14d757d954763d1bd074ab2797121"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_silver.json"
+hash = "f47a0c461d71f1b4dbb9efd32c9c4fd626659ac634aeaa83b98e13b36472afa8"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_tier1.json"
+hash = "d9241a4ca7e1ae9f23b899e8bc05cfd4262aaec87e35bce9d3266c772ae126af"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_tier2.json"
+hash = "de3e1a5f8be053b749a472e360c42ccbe65d8803af26b37e48fc2cf819fbff75"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_tier3.json"
+hash = "5dc3b448b556fcdfcb5b186b01d7bcdc09ecd6da3a7d5547f0287a3358ee1e0a"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_tier4.json"
+hash = "76ec1a882e3d460c8a3411bec0def4c017258f6b72e1950010db8367625ead94"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_tome.json"
+hash = "127e38fb6c299575d9c55dc607ffee906e133e5286e65b8f52e36a1894795cad"
+
+[[files]]
+file = "config/heracles/quests/scriptormagicae/scriptor_voice.json"
+hash = "dbfe8bc113720d1153788abafc64ac02edf121b3cd5d7b6210e8ff81a96a2130"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_advanced.json"
+hash = "81c78d1911ca211c58db2afa553cd2971a7a099656b414d72aa2b4bae15d9422"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_backpack.json"
+hash = "9d3d5f4cc607bf58b7c7665aaffffad684a79fbe36213b74dbae04c7f4593377"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_base.json"
+hash = "b51b09b8d47567b45c99b7c11432cb8450d5c728e072e28a03f71c9477b75655"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_everlasting.json"
+hash = "663aeae3bb0d30b6f2cfcc1094a2c2329825b0be4ccb586f57e27aec83e0a513"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_feeding.json"
+hash = "fed742e3333f2e9d5cf0d23db8754a117e63f666188976133aa98b406ff8172d"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_magnet.json"
+hash = "b525a0025a6961258727afe2b0530727d83294b327c67e39812ab1b83236f8ac"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_network.json"
+hash = "3e3bc4a57903ecbb5ae8d6526bef6a37fa7791066120978a3dcbefa038b3038f"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_stack.json"
+hash = "03d083dc6f97c55b0dfaa2427dd18000f9e76d4e363ecd84c1b1506dad2e2182"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_storage.json"
+hash = "4dd7206e933e842ed56d49a2a0a4d078de7cc10b46c561a4413a01ba741d6720"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_swap.json"
+hash = "a0aae14c9d76fd6a4cd24dfa78592cb524949400bd50a5480c2a9c2eda4e8c75"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_tiers.json"
+hash = "0320f55fd5ce7a91d1ff20e78507ecd652d008693c3ebf6198a97e8d5ccd09b4"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_void.json"
+hash = "de171592516262c63344333fadbce40e30aa5611ed5ee484b342265cb9b6cd95"
+
+[[files]]
+file = "config/heracles/quests/sophisticated/soph_wheel.json"
+hash = "5d35f226cd3ea771d81b9e87ff59fbce3de51fb30f9aee8370c8d0c2580af697"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_book.json"
+hash = "41094a6832bc5ab23186ead1446aa16be6672d71f8bee8de7828e6ea860c5389"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_cast.json"
+hash = "8e962d452de3eb4b5358bf973f4f369770e4f1e41610857fddd81d7832f7e649"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_charge.json"
+hash = "c11563199d7fbb498f449189b7951b92c0ce4234ff6ab4f6fd545b1841425dc0"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_construct.json"
+hash = "b9e8070ac5a4d8b72811e5a570cec0ec9a74527d2036dc21a58bf7af08addabf"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_cores.json"
+hash = "adee3f3ca716e6d3af2f4ffb8a59f811052b8b01ed0072f83906f27d028d4d49"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_garden.json"
+hash = "cf4069fe5cf4caed8c100070b3c755094b59969143fe8f6098dabc92e8d83b91"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_gate.json"
+hash = "340ded834d3ffa3b146e99b9f702a456ee0d38fd4fdeca34673460c1d2f379c5"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_great.json"
+hash = "0f39c60469ebc63553d93b71e4409eadbf8a8c53f706955f815223ff89ba07f4"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_hat.json"
+hash = "1bb68996b805b3cac29b3a79b2dcddcd895017124a7e171d05c88a2d947647f4"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_inscribe.json"
+hash = "d03b1ffd56c9bcd0b2460b484ff873458ddb79d0487c8d978e22b25bad441b5a"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_intro.json"
+hash = "cba51bd478b9dfea4d43fe51607a87a561f81895d5803c1f57b2302f8217e300"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_knot.json"
+hash = "f4aa7984997654b98595d1b930abce182aa6e62c061627fba2a8dc474e57a333"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_knots_special.json"
+hash = "e5278b524e01be27a4205a841bf8f8de4e97dacde6bec0cbd7f0a005f609a3f5"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_mana.json"
+hash = "52d205d1febb59602b2c0a043ee3644013d588d9eab104023d5901f693157a3b"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_party.json"
+hash = "dda637118d6212d998b57330f263758569ae6f119cf9d4764ea16475069ee988"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_scroll.json"
+hash = "514a002bb4bfb82e68f8beb6f9de52d118112bf71655fda8c37595e37c66483a"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_structures.json"
+hash = "d63a60594468c7ac240dff124460798836551dcde4cb68301478b8b2e82a117f"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_wand.json"
+hash = "7787bd4d71b33df967ce476f43f81c3ed43acb2a36759b96ac1b69899534d12b"
+
+[[files]]
 file = "config/historystages/individual/trickster.json"
 hash = "4258b16a0239ca100d60ef5e52a9b7e3a27f016dc91eaf52a3308fd922a25647"
 
@@ -70,7 +370,7 @@ hash = "34e6af921070c0084418a7a2f143b3380230df65dbd8ed0b27196a73568f8f99"
 
 [[files]]
 file = "config/reliable_recipes/enchanted.json"
-hash = "0e27ff3533edf78ac9eeae97038ca0883134e038e77cc424eb2862f0d418166b"
+hash = "6eab3f985293b06c931d3c7acc892e60741f1f63b903a001e8c6e27693ddc197"
 
 [[files]]
 file = "config/reliable_recipes/sophisticatedbackpacks.json"
@@ -200,7 +500,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "2706b5fe234efe87a04c13cca5128b0e55f9b2c0e5ce4e00ab4f3f8c7459ffe5"
+hash = "7ee86dc49ad46f6914a33552e02bf9612e60269eca9ded41f836c90e80bfd498"
 metafile = true
 
 [[files]]
@@ -466,6 +766,11 @@ metafile = true
 [[files]]
 file = "mods/obe.pw.toml"
 hash = "617d023de4cb2cb33cfa188d27de194161c23193e40eb4d18a758880c40f419d"
+metafile = true
+
+[[files]]
+file = "mods/odyssey-quests.pw.toml"
+hash = "a63b98d685546686a4700f02aff2af29babc69addae59dc3cb72bca243afb7ee"
 metafile = true
 
 [[files]]

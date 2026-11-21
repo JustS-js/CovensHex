@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:witch_oven",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Ведьмина печь\"}",
+    "subtitle": "{\"text\": \"Печь, которая ловит дым\"}",
+    "description": [
+      "Обычная печь просто жжёт. **Ведьмина печь** жжёт с пользой: она ловит дым и сохраняет его.",
+      "",
+      "Рецепт сборки: 5 железных слитков, железная решётка и **огненный порошок**.",
+      "",
+      "Печь работает как обычная, но при обжиге саженцев и некоторых предметов собирает в **глиняную банку** «дым» — побочный продукт, из которого потом делают почти всё. Без банки дым улетает впустую.",
+      "- Мягкая глиняная банка: 4 комка глины. Обожги её, получишь глиняную банку.",
+      "- Обычный обжиг саженца даёт древесную золу.",
+      "- Дымоходная воронка (и воронка с фильтром) рядом с печью ускоряет её.",
+      "",
+      "Наделай банок про запас: они расходуются быстро.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_book"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:witch_oven",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:clay_jar",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

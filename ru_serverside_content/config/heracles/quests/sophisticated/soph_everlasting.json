@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:everlasting_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Нетленность и вложенность\"}",
+    "subtitle": "{\"text\": \"Ритуалы для звезды Незера\"}",
+    "description": [
+      "Самые ценные улучшения требуют самых ценных находок.",
+      "- **Нетленность**: рюкзак не сгорает и не пропадает. Ритуал Нетленности на среднем круге ритуального мела: основа, звезда Незера, кристалл Края, Душа мира; 5000 силы.",
+      "- **Вложенность**: улучшения рюкзаков, лежащих внутри рюкзака, тоже работают. Ритуал Вложенности на среднем круге мела иномирья: основа, звезда Незера, око Края, алмаз, Дух иномирья; 5000 силы.",
+      "",
+      "Звезда Незера — с Иссушителя, кристалл Края — из Края. Это цели поздней игры, но рюкзак, который не боится лавы, стоит любых усилий.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_stack"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Нетленность или вложенность",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:everlasting_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:everlasting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:inception_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:breath_of_the_goddess",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Первые дымы\"}",
+    "subtitle": "{\"text\": \"Что даёт каждый саженец\"}",
+    "description": [
+      "У каждого дерева свой дым. Вот что получается в печи с глиняной банкой:",
+      "- берёза: **Дыхание Богини**;",
+      "- дуб: **Выдох Рогатого**;",
+      "- рябина: Дуновение магии;",
+      "- ель: Намёк на возрождение;",
+      "- ольха: Зловоние неудачи;",
+      "- боярышник: Запах чистоты;",
+      "- джунгли, брёвна, сырое мясо и рыба: Зловонный дым.",
+      "",
+      "В сборке подходят и саженцы Nature's Spirit: осина и клёны дают то же, что берёза, а **глициния — Дуновение магии**, как рябина. Полный список — в JEI.",
+      "",
+      "Начни с берёзы и дуба: Дыхание Богини и Выдох Рогатого нужны для алтаря.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_oven"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:breath_of_the_goddess",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:exhale_of_the_horned_one",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

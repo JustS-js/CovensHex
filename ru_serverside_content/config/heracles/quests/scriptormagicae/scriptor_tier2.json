@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier2",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Тайный архивариус\"}",
+    "subtitle": "{\"text\": \"Все тома второго тира\"}",
+    "description": [
+      "Второй тир — уже не фокусы, а настоящее ремесло. 16 заклинаний, среди них **призванные инструменты** (клинок, топор, кирка, лопата), лечение, краски, яды, прыжок, ослепление и добыча целой рудной жилы.",
+      "",
+      "С призванной киркой и добычей жилы шахты станут заметно короче.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          54,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tier1"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_2"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,72 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:magnet_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Магнит\"}",
+    "subtitle": "{\"text\": \"Ритуал Притяжения\"}",
+    "description": [
+      "Надоело бегать за каждым выпавшим предметом? **Магнит** притягивает их к тебе сам. Его делают **ритуалом Притяжения**: малый круг ритуального мела, золотой мел в центре.",
+      "- **магнит** (1000 силы): улучшение подбора, Эндер-роса, 2 лазурита, 2 железных слитка;",
+      "- **продвинутый магнит** (2000): продвинутый подбор, 2 Эндер-росы, 2 лазурита, настроенный камень.",
+      "",
+      "Брось предметы в круг и нажми ПКМ по золотому мелу. Ритуал виден в JEI.",
+      "",
+      "Помни: малое кольцо мела рисуется на расстоянии 3 блоков от центра.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_ritual",
+    "soph_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи магнит ритуалом",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:magnet_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:magnet_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_magnet_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:mirror_of_evaluation",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Первый трюк\"}",
+    "subtitle": "{\"text\": \"Заклинание, которое меняет мир\"}",
+    "description": [
+      "Пора от проверок перейти к делу. Скастуй трюк, который тратит ману и действует на мир.",
+      "",
+      "Мана измеряется в **гэндальфах** (G), а расход за тик — в **мерлинах** (M). Пока у тебя нет узлов, трюки тратят твою собственную ману, а её немного. Следи за запасом: узел из следующего квеста решает эту проблему.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_wand"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:cast_spell"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:goat_horn",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сказать вслух\"}",
+    "subtitle": "{\"text\": \"Опасный способ экспериментировать\"}",
+    "description": [
+      "Иногда хочется проверить догадку прямо сейчас, без книги и пера. Заклинание можно просто **произнести**: напиши его слова в чат.",
+      "",
+      "Но голос — инструмент рискованный:",
+      "- дорогое заклинание, сказанное вслух, тратит голод, а очень дорогое — здоровье, вплоть до смерти;",
+      "- после каста горло хрипнет (эффект «Охриплость»): пока он не пройдёт, голос не повинуется.",
+      "",
+      "С Simple Voice Chat заклинание можно сказать и в микрофон, если включено распознавание речи.",
+      "",
+      "Совет от тех, кто уже обжёгся: учись по книгам, а голосом проверяй догадки на дешёвых заклинаниях.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Понятно",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,80 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:belladonna_seeds",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Ведьмин огород\"}",
+    "subtitle": "{\"text\": \"Травы можно растить с первого дня\"}",
+    "description": [
+      "Каждая ведьма начинает с огорода. Семена ведьминых трав иногда выпадают, когда ломаешь траву, а ещё их кладут в сундуки ведьминых хижин.",
+      "- **Красавка** — для супов и мазей.",
+      "- **Мандрагора** — спелая **кричит**, когда её срываешь, и может ожить. Позже от крика защитят наушники, а пока срывай её с опаской.",
+      "- **Аконит**, **Подснежник** (даёт ледяную иглу), **Водяной артишок**, **Чеснок**.",
+      "",
+      "Посади их сейчас, не дожидаясь Незера. Грядки отплатят трижды: запасом трав, силой для будущего алтаря и «мутагенами», без которых не вывести ведьмины деревья.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:belladonna_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:mandrake_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t3": {
+      "type": "heracles:item",
+      "item": "enchanted:wolfsbane_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t4": {
+      "type": "heracles:item",
+      "item": "enchanted:snowbell_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t5": {
+      "type": "heracles:item",
+      "item": "enchanted:water_artichoke_seeds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t6": {
+      "type": "heracles:item",
+      "item": "enchanted:garlic",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

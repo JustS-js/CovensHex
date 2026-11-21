@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Реагенты\"}",
+    "subtitle": "{\"text\": \"Предметы, которые меняют цену заклинания\"}",
+    "description": [
+      "Заклинание оказалось слишком дорогим? Или, наоборот, хочется вложить в него больше силы? Для этого есть **реагенты** — описатели-предметы. Реагент тратится при каждом касте и либо удешевляет заклинание, либо усиливает его.",
+      "- Редстоун: скидка 35",
+      "- Аметист: скидка 30",
+      "- Золото: сила 10",
+      "",
+      "**Добавлено в сборке:**",
+      "- Осколок аллурита (Galosphere, пещеры): скидка 25",
+      "- Осколок люмьера (Galosphere, пещеры): сила 6",
+      "- Сера (Cinderscapes, Незер): сила 4",
+      "- Дуновение магии (Enchanted): скидка 40",
+      "- Демоническая кровь (Enchanted): сила 20",
+      "",
+      "Слова новых реагентов есть только в клочках тиров 2 и 3, так что их ещё предстоит найти. И помни: стоимость не опускается ниже 1, бесплатных заклинаний не бывает.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_quill"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

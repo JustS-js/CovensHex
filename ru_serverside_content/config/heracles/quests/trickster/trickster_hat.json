@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:witch_hat",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Шляпа\"}",
+    "subtitle": "{\"text\": \"Несколько свитков на голове\"}",
+    "description": [
+      "Какой же маг без шляпы? Здесь она ещё и полезна: **ведьмина шляпа** хранит несколько свитков, и между ними можно переключаться.",
+      "",
+      "Крафт (рецепт сборки): 3 фиолетовой шерсти, **испанский мох** Enchanted и свиток.",
+      "",
+      "С Trickster Radial Menu свитки выбираются через радиальное меню.",
+      "",
+      "Есть ещё цилиндр и феска — выбирай по вкусу. А очки и монокль показывают ману.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          486,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_inscribe"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:witch_hat",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

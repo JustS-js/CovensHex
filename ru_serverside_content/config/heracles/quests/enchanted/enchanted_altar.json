@@ -1,0 +1,63 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:altar",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Алтарь\"}",
+    "subtitle": "{\"text\": \"Сердце ведьмовства\"}",
+    "description": [
+      "Без алтаря ведьма — просто садовник. Котелок, перегонный куб, прялка и ритуалы берут силу у алтаря поблизости и без него ничего не делают.",
+      "",
+      "Один блок алтаря: Дыхание Богини, Выдох Рогатого, бутылочка (подойдёт бутылка воды), 4 каменных кирпича и 2 **выжженные гифы** (в сборке вместо брёвен рябины).",
+      "",
+      "Алтарь — это **6 блоков, уложенных прямоугольником 3 на 2**. Когда прямоугольник собран, блоки срастаются в один алтарь. ПКМ по нему покажет, сколько силы он накопил.",
+      "",
+      "Выбирай место с умом: вокруг алтаря будет расти твой сад, а рядом встанут все станции.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_fumes"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:altar",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "title": "Открой собранный алтарь (ПКМ)",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "enchanted:altar",
+          "count": 1
+        }
+      },
+      "type": "heracles:block_interaction",
+      "block": "enchanted:altar"
+    }
+  },
+  "rewards": {}
+}

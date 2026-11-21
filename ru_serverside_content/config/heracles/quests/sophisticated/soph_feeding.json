@@ -1,0 +1,75 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:feeding_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Кормление из котелка\"}",
+    "subtitle": "{\"text\": \"Рюкзак, который кормит тебя\"}",
+    "description": [
+      "Знакомо, когда в разгар боя или стройки урчит в животе? Улучшение **кормления** само кормит тебя едой из рюкзака, когда ты голоден. Его и пару родственных улучшений варят в **котелке Enchanted**, бросая предметы по порядку:",
+      "- **кормление** (1000 силы): основа, золотая морковь, золотое яблоко, сверкающий ломтик арбуза, Намёк на возрождение;",
+      "- **продвинутое кормление** (2000): кормление, алмаз, золотое яблоко, ягоды рябины, Намёк на возрождение;",
+      "- **XP-насос** (2000): продвинутый насос, пузырёк опыта, око Края, Дуновение магии.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_kettle",
+    "soph_base"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Свари улучшение в котелке",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:feeding_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:feeding_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_feeding_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:xp_pump_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:amethyst_knot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Узел маны\"}",
+    "subtitle": "{\"text\": \"Батарейка для трюков\"}",
+    "description": [
+      "Собственной маны хватает ненадолго. Настоящий трюкач носит её с собой в **узле** — камне в стекле, хранилище маны. Узел создают трюком, рецепта на верстаке у него нет.",
+      "- аметистовый: 128 G, не перезаряжается;",
+      "- изумрудный: 1024 G;",
+      "- алмазный: 16384 G.",
+      "",
+      "Есть и особые узлы, о них отдельный квест. Узлы могут трескаться: что это значит, объясняет учебник. Прочитай это до того, как вложишь в узел алмаз.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:create_knot"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:enchanted_broomstick",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Метла\"}",
+    "subtitle": "{\"text\": \"Полёт ведьмы\"}",
+    "description": [
+      "Ну а теперь то, о чём мечтает каждая ведьма, — полёт. Чтобы получить летающую метлу, нужно три шага:",
+      "- **Метла**: 2 палки и 3 саженца боярышника.",
+      "- **Лётная мазь** в котелке: Редстоуновый суп, **эликсир**, алмаз, перо, шерсть летучей мыши, цветок красавки.",
+      "- **Ритуал наполнения метлы**: малый или средний круг ритуального мела, метла и лётная мазь, 3000 силы.",
+      "",
+      "Готовая зачарованная метла летает. Небо твоё.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          756,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_ritual"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:broom",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "enchanted:flying_ointment",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t3": {
+      "type": "heracles:item",
+      "item": "enchanted:enchanted_broomstick",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier4",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Мастер магии\"}",
+    "subtitle": "{\"text\": \"Все тома четвёртого тира\"}",
+    "description": [
+      "Четвёртый тир — то, ради чего маги когда-то рисковали жизнью. 5 редчайших заклинаний: ускорить время, аметистовая пуля, дешёвый трюк, вызвать дождь, навредить другому.",
+      "",
+      "Самые сильные тома охраняют опасные места и боссы. Часть источников откроется только позже: бастионы и крепости Незера, Иссушитель, города Края и дракон. Не торопись: это цель на всю игру.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          162,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tier3"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_4"
+      ]
+    }
+  },
+  "rewards": {}
+}

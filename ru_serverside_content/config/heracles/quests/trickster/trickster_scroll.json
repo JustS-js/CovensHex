@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Свиток и перо\"}",
+    "subtitle": "{\"text\": \"Холст для заклинаний\"}",
+    "description": [
+      "Трюкачу нужен холст. Это **свиток и перо**.",
+      "",
+      "Крафт: бумага, перо, светящийся чернильный мешок.",
+      "",
+      "ПКМ свитком открывает круг, в котором рисуют заклинание: соединяй точки мышью, чтобы получить глиф. Глифы складываются в дерево.",
+      "",
+      "Поначалу это похоже на головоломку, и это нормально. Начни с простого: первые страницы учебника показывают, как нарисовать первый трюк.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_book"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:scroll_and_quill",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

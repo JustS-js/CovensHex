@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:book_of_books",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Книга книг\"}",
+    "subtitle": "{\"text\": \"Вся библиотека в одном слоте\"}",
+    "description": [
+      "Заклинаний становится всё больше, а слотов в инвентаре — нет. Знакомо? **Книга книг** хранит много книг заклинаний сразу.",
+      "",
+      "Крафт: 6 кож, 2 нитки и переплёт книги заклинаний.",
+      "",
+      "Вся библиотека в одном слоте, и руки свободны для меча и факелов.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_quill"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:book_of_books",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

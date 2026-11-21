@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:tome_tier3",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Оккультный библиотекарь\"}",
+    "subtitle": "{\"text\": \"Все тома третьего тира\"}",
+    "description": [
+      "Третий тир — сила, с которой считаются. 14 заклинаний: молния, проход сквозь камень, карманная плавильня и губка, стены и ловушки, экстренное исцеление, заряд оружия.",
+      "",
+      "Часть этих томов лежит в местах, куда стоит идти подготовленным. Возьми с собой лечение и запасной путь к отступлению.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          108,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tier2"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "scriptor:tier_3"
+      ]
+    }
+  },
+  "rewards": {}
+}

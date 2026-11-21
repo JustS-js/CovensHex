@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:writing_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Письменный стол\"}",
+    "subtitle": "{\"text\": \"Свитки и работа со словарём\"}",
+    "description": [
+      "Когда записей становится много, им нужно своё место. **Письменный стол** — рабочее место мага слов.",
+      "",
+      "Крафт: стеклянная бутылка, бумага, 5 деревянных плит, фиолетовая шерсть.",
+      "",
+      "За столом можно:",
+      "- править записи скрипционария и подписывать, что значит каждое слово;",
+      "- писать **свитки заклинаний**. Свиток: медный слиток, бумага, нитка.",
+      "",
+      "Свиток одноразовый, зато держит чуть более сильное заклинание, чем книга, и кулдаун у него короче. Удобно взять пару свитков на случай, когда нужно что-то посерьёзнее.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_quill"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:writing_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:writable_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Словарь ковена\"}",
+    "subtitle": "{\"text\": \"Знания растут быстрее вместе\"}",
+    "description": [
+      "Ты не один в изгнании. Слова одинаковы для всех игроков мира, а значит, словарь можно собирать всем ковеном:",
+      "- заведите общую книгу или сундук с клочками на базе;",
+      "- подписывайте найденные значения в скрипционарии;",
+      "- пишите важные слова мелом на стене: их можно скопировать скрипционарием.",
+      "",
+      "Тот, кто первым разгадал слово, экономит остальным часы опытов. А в следующий раз выручат уже тебя.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          216,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_scraps"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Делюсь словами с ковеном",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

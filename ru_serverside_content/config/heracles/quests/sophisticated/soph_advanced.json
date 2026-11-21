@@ -1,0 +1,134 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Продвинутые улучшения\"}",
+    "subtitle": "{\"text\": \"Настроенный камень и алмаз\"}",
+    "description": [
+      "Обычные улучшения хороши, но у продвинутых больше настроек и возможностей. Их тоже делают на прялке, сила алтаря 1000:",
+      "- улучшение, алмаз и **настроенный камень** (у фильтра 2 золотых слитка вместо алмаза);",
+      "- продвинутый насос: насос, раздатчик, настроенный камень.",
+      "",
+      "**Авто-печи** (авто-переплавка, авто-копчение, авто-плавка): обычное улучшение печи, ведьмина печь и настроенный камень.",
+      "",
+      "Батарея: основа, блок редстоуна и заряженный настроенный камень.",
+      "",
+      "Одна ловушка: при переходе на продвинутое улучшение настройки фильтра не переносятся, их придётся задать заново.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_attuned",
+    "soph_wheel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Сделай продвинутое улучшение",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_pickup_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_filter_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_compacting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_deposit_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_restock_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a6": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_tool_swapper_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a7": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_jukebox_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a8": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_pump_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a9": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:auto_smelting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a10": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:auto_smoking_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a11": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:auto_blasting_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a12": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:battery_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

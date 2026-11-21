@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:wand",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Жезл\"}",
+    "subtitle": "{\"text\": \"Инструмент трюкача\"}",
+    "description": [
+      "Рисовать заклинание заново каждый раз — долго. **Жезл** хранит заклинание и колдует его по первому требованию.",
+      "",
+      "Крафт (рецепт сборки): **Ветка энта** Enchanted, 2 железных самородка и светящийся чернильный мешок.",
+      "",
+      "Ветка энта делается в Enchanted: палка, Дыхание Богини и паста для помазания. Видишь, ведьмовство снова пригодилось.",
+      "",
+      "Как записать заклинание в жезл и вызвать его — в учебнике.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_mana"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:wand",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

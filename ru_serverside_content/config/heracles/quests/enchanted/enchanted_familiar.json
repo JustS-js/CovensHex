@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lead",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Фамильяр\"}",
+    "subtitle": "{\"text\": \"Спутник ведьмы\"}",
+    "description": [
+      "У настоящей ведьмы рано или поздно появляется спутник — **фамильяр**. Его получают в два ритуала, оба на **среднем** круге ритуального мела:",
+      "- **призыв фамильяра**: Дыхание Богини, Намёк на возрождение, Дуновение магии; 1000 силы;",
+      "- **связывание фамильяра**: Слеза Богини, Запах чистоты, Дуновение магии, Демоническая кровь, алмаз; 8000 силы.",
+      "",
+      "Второй ритуал — один из самых дорогих в ведьмовстве. До него сад придётся разрастить, а на алтарь поставить улучшения. Зато дальше рядом всегда будет спутник.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          810,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_broom"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:ominous_spell_core",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Особые ядра\"}",
+    "subtitle": "{\"text\": \"Зловещее ядро и ядро мучений\"}",
+    "description": [
+      "Есть ядра, которые не сделаешь на верстаке.",
+      "- **Зловещее ядро** обычно лежит только в хранилищах испытаний.",
+      "- **Ядро мучений** собирают с оболочкой из спавнера.",
+      "",
+      "**В сборке** есть путь попроще: оба ядра можно получить на **Алтаре проклятых** Stellarity. Зловещему ядру нужен Алмазный пар, ядру мучений — Душа мира Enchanted. Рецепты — в JEI.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          540,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_construct"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи зловещее ядро или ядро мучений",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "trickster:ominous_spell_core",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:ominous_spell_core"
+          ]
+        },
+        "a2": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:spawner_spell_core"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

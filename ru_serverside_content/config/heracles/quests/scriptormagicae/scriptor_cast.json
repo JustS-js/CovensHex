@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:spellbook",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Каст книгой\"}",
+    "subtitle": "{\"text\": \"Самый безопасный способ колдовать\"}",
+    "description": [
+      "Книга из тома уже готова к работе. Возьми её в руку и нажми **ПКМ** — поздравляю, это твоё первое заклинание после изгнания.",
+      "",
+      "Книга — самый спокойный способ колдовать:",
+      "- её кулдаун примерно в шесть раз короче, чем у заклинания, сказанного вслух;",
+      "- она не тратит ни голод, ни здоровье.",
+      "",
+      "А теперь присмотрись к словам внутри. Название тома подсказывает, что делает заклинание, а сами слова — первые записи твоего будущего словаря. Сравнивай тома между собой: одно и то же слово в разных заклинаниях значит одно и то же.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_tome"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Заклинание из книги сработало",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

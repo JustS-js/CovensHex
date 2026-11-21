@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crying_obsidian",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Первая печать\"}",
+    "subtitle": "{\"text\": \"Вход в Незер открывает ведьмовство\"}",
+    "description": [
+      "Ведьмовство запечатано, и ключ к нему лежит по ту сторону портала: нужно войти в Незер. Только вот обычный портал в чистом поле не загорится. Огонь примет лишь **разрушенный портал**: найди такой, дострой его и зажги.",
+      "",
+      "При первом входе откроется этап «Ведьмовство Незера», об этом напишут в чате.",
+      "",
+      "Раз уж ты здесь, не уходи с пустыми руками. Сразу добудь:",
+      "- **незерский нарост** (крепости Незера);",
+      "- **огненный порошок** (ифриты);",
+      "- **выжженные гифы**: стволы выжженных деревьев в биоме Пепельные косяки (Cinderscapes).",
+      "",
+      "Всё это понадобится в первых же рецептах.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_herbs"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Войди в Незер",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:netherrack",
+          "count": 1
+        }
+      },
+      "type": "heracles:changed_dimension",
+      "to": "minecraft:the_nether"
+    }
+  },
+  "rewards": {}
+}

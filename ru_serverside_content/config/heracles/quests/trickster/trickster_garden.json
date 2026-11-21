@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:mandrake_root",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сад даёт ману\"}",
+    "subtitle": "{\"text\": \"Ведьмины травы в топку трюков\"}",
+    "description": [
+      "Помнишь ведьмин огород? Он снова в деле. Трюк **осушения материи** превращает блок в ману, и в сборке растения других модов дают её щедро:",
+      "- травы Enchanted: 40 маны (мандрагора и кровавый мак: 48), пшеница: 32;",
+      "- культуры Farmer's Delight: 32;",
+      "- растения Cinderscapes, Galosphere, Ribbits, YUNG's Cave Biomes, Nature's Spirit и высокие цветы тоже дают ману.",
+      "",
+      "Сад, который когда-то кормил алтарь, теперь кормит ещё и трюки.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

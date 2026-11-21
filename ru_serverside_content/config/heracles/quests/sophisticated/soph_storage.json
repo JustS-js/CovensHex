@@ -1,0 +1,78 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedstorage:chest",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Хранилища\"}",
+    "subtitle": "{\"text\": \"Сундуки и бочки с улучшениями\"}",
+    "description": [
+      "Рано или поздно у ковена появится дом, а в доме — склад. Хранилища Sophisticated доступны с первого дня:",
+      "- сундук: 8 досок и редстоуновый факел (или обычный сундук и факел);",
+      "- бочка: 6 досок, 2 плиты, редстоуновый факел;",
+      "- ограниченная бочка: 7 досок, плита, редстоуновый факел.",
+      "",
+      "Как и у рюкзаков, у них есть слоты улучшений и ступени (медь, железо, золото, алмаз, незерит). **Улучшения уровня** хранилищ делаются на прялке Enchanted.",
+      "",
+      "Полезное:",
+      "- **упаковочная лента** (слизь и бумага) позволяет унести хранилище вместе с содержимым — удобно при переезде;",
+      "- кисть и стол декорирования меняют внешний вид.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          0,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Поставь хранилище Sophisticated",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedstorage:chest",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedstorage:chest",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedstorage:barrel",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedstorage:limited_barrel_1",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

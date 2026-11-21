@@ -1,0 +1,83 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sophisticatedbackpacks:void_upgrade",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Пустота и пополнение\"}",
+    "subtitle": "{\"text\": \"Ещё два ритуала\"}",
+    "description": [
+      "Два улучшения, которые избавляют от рутины: одно выбрасывает лишнее, другое следит, чтобы нужное не кончалось.",
+      "- **Пустота** (уничтожает ненужные вещи): ритуал Пустоты на малом круге **мела иномирья**; основа, Эндер-роса, обсидиан, Зловоние неудачи; 1000 силы.",
+      "- **Пополнение** (держит запас в выбранных слотах): ритуал Пополнения на малом круге ритуального мела; основа, сундук, Эндер-роса, Дуновение магии; 1000 силы.",
+      "",
+      "Продвинутые версии (2000 силы) делаются из обычных с алмазом и **заряженным** настроенным камнем.",
+      "",
+      "Настрой пустоту на булыжник и землю — и забудь о забитом рюкзаке после шахты.",
+      ""
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "soph_magnet"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Пустота или пополнение",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "sophisticatedbackpacks:void_upgrade",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:void_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:refill_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_void_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "sophisticatedbackpacks:advanced_refill_upgrade",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

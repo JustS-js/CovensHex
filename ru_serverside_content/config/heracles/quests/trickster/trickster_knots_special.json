@@ -1,0 +1,83 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:astral_knot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Особые узлы\"}",
+    "subtitle": "{\"text\": \"Кварц, эхо, призмарин, звезда\"}",
+    "description": [
+      "Обычных узлов со временем станет мало. **Особые узлы** обладают своими свойствами, а материалы для них разбросаны по всему миру — заодно повод попутешествовать:",
+      "- **кварцевый**: кварц Незера;",
+      "- **эхо-узел**: эхо-осколок из древнего города;",
+      "- **призматический**: призмарин из океанского монумента;",
+      "- **астральный**: звезда Незера, то есть победа над Иссушителем.",
+      "",
+      "Подробности о каждом — в учебнике.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          540,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knot"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Создай особый узел",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "trickster:astral_knot",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:quartz_knot"
+          ]
+        },
+        "a2": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:echo_knot"
+          ]
+        },
+        "a3": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:prismatic_knot"
+          ]
+        },
+        "a4": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "trickster:astral_knot"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

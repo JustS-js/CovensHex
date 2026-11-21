@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:artifact_1",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Комната артефакта\"}",
+    "subtitle": "{\"text\": \"Магия без предела\"}",
+    "description": [
+      "У каждого способа колдовать есть потолок стоимости. У каждого, кроме **артефактов**. Это особые предметы с заклинанием и без лимита стоимости. Скрафтить их нельзя, только найти.",
+      "",
+      "Где искать:",
+      "- **комната артефакта** — подземная структура почти во всех биомах Верхнего мира;",
+      "- древние города;",
+      "- позже — бастионы и города Края.",
+      "",
+      "Будь осторожен с находками: говорят, один из артефактов утаскивает своего владельца в глубокие пучины ада.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          54,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_nominomist"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Найди комнату артефакта",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "scriptor:artifact_1",
+          "count": 1
+        }
+      },
+      "type": "heracles:structure",
+      "structures": "scriptor:artifact_chamber"
+    }
+  },
+  "rewards": {}
+}

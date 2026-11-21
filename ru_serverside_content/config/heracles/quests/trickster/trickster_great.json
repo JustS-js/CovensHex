@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:top_hat",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Великий маг\"}",
+    "subtitle": "{\"text\": \"Один трюк на 128 kG\"}",
+    "description": [
+      "Последнее испытание — для тех, кто прошёл весь путь от изгнанника до мастера. Потрать **128 000 гэндальфов** в одном трюке.",
+      "",
+      "Понадобятся большие узлы, хорошая подзарядка и аккуратно отлаженное заклинание. Если справишься, можешь смело называть себя великим магом. Ковен тобой гордится.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          594,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_knots_special"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "trickster:expensive_trick"
+      ]
+    }
+  },
+  "rewards": {}
+}

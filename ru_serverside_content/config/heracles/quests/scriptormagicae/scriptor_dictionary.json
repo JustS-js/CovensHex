@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "scriptor:dictionary",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Скрипционарий\"}",
+    "subtitle": "{\"text\": \"Твой словарь\"}",
+    "description": [
+      "Держать все слова в голове не получится. Заведи **скрипционарий** — свой словарь.",
+      "",
+      "Крафт: 3 кожи, 3 бумаги, чернильный мешок, золотой слиток, перо.",
+      "",
+      "Он работает сам, пока лежит в инвентаре:",
+      "- слово из восстановленного клочка сразу записывается в него;",
+      "- ПКМ скрипционарием по слову, написанному мелом, копирует это слово.",
+      "",
+      "Чтобы подписать значения и навести порядок в записях, положи скрипционарий в письменный стол.",
+      ""
+    ],
+    "groups": {
+      "Scriptor Magicae": {
+        "position": [
+          108,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "scriptor_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "scriptor:dictionary",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

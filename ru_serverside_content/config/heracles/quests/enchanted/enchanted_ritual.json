@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:attuned_stone_charged",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Первый ритуал\"}",
+    "subtitle": "{\"text\": \"Заряд настроенного камня\"}",
+    "description": [
+      "Пора проверить круг в деле. Хороший первый ритуал — **заряд камня**: он простой, а его результат, заряженный настроенный камень, пригодится для улучшений Sophisticated и кукол.",
+      "- круг: малый или средний из ритуального мела, золотой мел в центре;",
+      "- предметы: настроенный камень, древесная зола, негашёная известь, светопыль, редстоун;",
+      "- сила алтаря: 2000.",
+      "",
+      "Как провести:",
+      "- брось предметы внутрь круга;",
+      "- нажми ПКМ по золотому мелу;",
+      "- алтарь должен быть рядом и накопить нужную силу.",
+      "",
+      "Если ничего не происходит, не паникуй: проверь размер кольца, мел и список предметов в JEI. Почти всегда дело в одном из них.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          702,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_chalk"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:attuned_stone_charged",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

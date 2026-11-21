@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:spinning_wheel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Прялка\"}",
+    "subtitle": "{\"text\": \"Куклы и улучшения\"}",
+    "description": [
+      "Ведьма не только варит, но и прядёт. **Прялка** превращает нитки и силу алтаря в вещи, которые иначе не получить.",
+      "",
+      "Крафт: шерсть, 4 рябиновые ступеньки, палка, 2 ольховые доски, настроенный камень.",
+      "",
+      "На прялке делают:",
+      "- **куклы** всех ступеней;",
+      "- **почти все улучшения рюкзаков и хранилищ Sophisticated** (в сборке обычный рецепт на верстаке для них не работает).",
+      "",
+      "Так что если хочешь рюкзак получше, путь лежит через прялку. Полный список рецептов — в JEI.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          594,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_attuned"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "enchanted:spinning_wheel",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

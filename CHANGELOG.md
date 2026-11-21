@@ -2,6 +2,18 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.1.4] — 2026-11-21
+
+### Added
+- Guide quests (Odyssey Quests).
+
+### Changed
+- Coven's Hex Patcher was updated to 1.1.3.
+
+### Fixed
+- **Coven's Hex Patcher:** in a world created with only `vanilla` in `initial-enabled-packs` (for example, a server whose `server.properties` was made before the mods were added), the Patcher data pack loaded before the other mods, so none of its fixes to their files worked: the Trickster guidebook was still given on join, and the Nether Depths Upgrade cutting-board recipes, the Stellarity loot changes and the translated Trickster, Party Trick and Scriptor advancements were missing. The Patcher pack now always loads after the mods, and existing worlds are fixed on the next start. World data packs still load after it.
+
+
 ## [3.1.3] — 2026-11-17
 
 Existing worlds keep working. The Nether Depths Upgrade fixes and the new altar recipes work right away.

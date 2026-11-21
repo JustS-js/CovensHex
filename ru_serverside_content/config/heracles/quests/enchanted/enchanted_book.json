@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Art of Witchcraft\"}",
+    "subtitle": "{\"text\": \"Справочник ведьмы\"}",
+    "description": [
+      "Ведьмовство — ремесло с сотней мелочей, и держать их в голове не нужно. Сделай себе справочник.",
+      "",
+      "Крафт: книга, чернильный мешок, перо и **незерский нарост** (в сборке вместо семян красавки).",
+      "",
+      "В книге описаны станции, растения, ритуалы, куклы и мутации. Рецепты есть и в JEI, включая ритуалы, добавленные сборкой. Если что-то не получается, сначала загляни туда.",
+      ""
+    ],
+    "groups": {
+      "Enchanted": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanted_nether"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Скрафти Art of Witchcraft",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:book",
+          "count": 1
+        }
+      },
+      "type": "heracles:recipe",
+      "recipes": [
+        "enchanted:art_of_witchcraft"
+      ]
+    }
+  },
+  "rewards": {}
+}
