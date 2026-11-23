@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:elixir",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The First Bottle\"}",
+    "subtitle": "{\"text\": \"Add ingredients one at a time\"}",
+    "description": [
+      "Add your ingredients to boiling water one at a time, then draw the elixir into an empty glass bottle. A successful batch fills up to three bottles. Use an empty bucket to clear a batch you do not want.",
+      "",
+      "The cauldron takes up to **nine different ingredients**. Adding a second copy of the same item does nothing. Read the tooltip before taking a sip. An elixir that looks promising can still have an unpleasant effect.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_cauldron"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain an elixir",
+      "type": "heracles:item",
+      "item": "elixirum:elixir",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

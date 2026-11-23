@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:potion_shelf",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Повторить удачную варку\"}",
+    "subtitle": "{\"text\": \"Оставь рецепт, пока помнишь порядок\"}",
+    "description": [
+      "Хорошая смесь легко забывается между походами. В настройках управления найди действие **«Открыть меню»** в разделе Ars Elixirum. В меню можно вернуться к недавним варкам, сохранить удачный рецепт и выбрать оформление пузырька.",
+      "",
+      "Если хочется держать запасы на виду, собери полку для зелий из трёх деревянных плит и палки.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_first_brew"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Посмотреть недавние варки",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

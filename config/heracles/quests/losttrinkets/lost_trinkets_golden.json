@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:golden_ring",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Gold That Mends\"}",
+    "subtitle": "{\"text\": \"Finds from bastion treasure rooms\"}",
+    "description": [
+      "Gear wears out on long expeditions. **In this pack**, bastion treasure rooms can hold a **Golden Ring** or a **Golden Belt**.",
+      "",
+      "The ring slowly repairs the item in your hand. The belt slowly repairs worn armour. If you find either one, pick a piece of gear to try it on first.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_scorched"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain a Golden Ring or Golden Belt",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "losttrinkets:golden_ring",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "losttrinkets:golden_ring",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "losttrinkets:golden_belt",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

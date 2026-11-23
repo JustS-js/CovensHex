@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanting_overhauled:deactivated_enchanting_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Собрать алтарь\"}",
+    "subtitle": "{\"text\": \"Обсидиан, аметист и красный ковёр\"}",
+    "description": [
+      "Пока ищешь фолиант, можно подготовить сам алтарь. Для него нужны **четыре обсидиана, два осколка аметиста и красный ковёр**.",
+      "",
+      "Поставь алтарь там, где удобно работать с лазуритом и снаряжением. Место по краям пригодится для блоков, которые усиливают чары.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          54,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Собери или активируй алтарь",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "enchanting_overhauled:deactivated_enchanting_table",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "enchanting_overhauled:deactivated_enchanting_table",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "enchanting_overhauled:story/activate_altar"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

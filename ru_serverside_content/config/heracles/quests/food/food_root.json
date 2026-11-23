@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:iron_knife",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Вход в мир готовки\"}",
+    "subtitle": "{\"text\": \"Нож и разделочная доска\"}",
+    "description": [
+      "Для первого ножа хватит палки и кремня. Подойдёт и другой нож, например деревянный, каменный или железный. Разделочная доска делается из четырёх досок и двух палок.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Получи любой нож",
+      "type": "heracles:item",
+      "item": "#c:tools/knife",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "farmersdelight:cutting_board",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

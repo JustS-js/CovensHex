@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:golden_ring",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Золото, которое чинит\"}",
+    "subtitle": "{\"text\": \"Находки из сокровищниц бастионов\"}",
+    "description": [
+      "Снаряжение в долгой вылазке изнашивается. **В сборке** в сокровищницах бастионов можно найти **Золотое кольцо** или **Золотой пояс**.",
+      "",
+      "Кольцо постепенно чинит предмет в руке. Пояс постепенно чинит надетую броню. Если найдётся один из них, выбери, какое снаряжение лучше проверить первым.",
+      ""
+    ],
+    "groups": {
+      "Побрякушки": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_scorched"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи Золотое кольцо или Золотой пояс",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "losttrinkets:golden_ring",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "losttrinkets:golden_ring",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "losttrinkets:golden_belt",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

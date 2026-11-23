@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:pink_salt_bricks",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Shrine Underground\"}",
+    "subtitle": "{\"text\": \"Salt bricks among natural cave walls\"}",
+    "description": [
+      "If neat bricks appear among the pink rock, see whether they lead to a **Pink Salt Shrine**. Look for one in the caves that share its name.",
+      "",
+      "Bring food, a shield and torches. The quest records the visit. What lies inside is best seen for yourself.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Visit a Pink Salt Shrine",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/find_pink_salt_shrine"
+      ]
+    }
+  },
+  "rewards": {}
+}

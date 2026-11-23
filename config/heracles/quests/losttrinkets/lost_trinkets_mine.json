@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:miners_pick",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"What the Miners Left\"}",
+    "subtitle": "{\"text\": \"Two useful finds for your next trip underground\"}",
+    "description": [
+      "If you pass a chest minecart in an abandoned mineshaft, check it. **In this pack**, it may hold a Miner's Pick that speeds up mining, or **Magneto**, which gathers nearby dropped items and experience orbs when activated.",
+      "",
+      "Magneto has its own collection action in Controls. Once the trinket is equipped, try binding it to a convenient key.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Find Miner's Pick or Magneto",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "losttrinkets:miners_pick",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "losttrinkets:miners_pick",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "losttrinkets:magneto",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

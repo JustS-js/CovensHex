@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:stove",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Плита точно выключена?\"}",
+    "subtitle": "{\"text\": \"Готовка прямо на плите\"}",
+    "description": [
+      "Для плиты нужны три железных слитка, четыре блока кирпичей и костёр. Поставь плиту и положи на неё яйцо или сырое мясо нажатием ПКМ.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "home_kitchen"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "farmersdelight:stove",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "title": "Нажми ПКМ по установленной плите",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:stove",
+          "count": 1
+        }
+      },
+      "type": "heracles:block_interaction",
+      "block": "farmersdelight:stove"
+    }
+  },
+  "rewards": {}
+}

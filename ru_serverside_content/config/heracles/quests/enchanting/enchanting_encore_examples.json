@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Снаряжение с характером\"}",
+    "subtitle": "{\"text\": \"Чары для поисков, света и красивых выстрелов\"}",
+    "description": [
+      "Удачные чары могут пригодиться уже в следующем походе.",
+      "",
+      "- **Искатель** на шлеме подсвечивает рассыпанные предметы. Дальность зависит от уровня чар.",
+      "- **Освещение** на шлеме помогает видеть вокруг себя, когда над головой ничего нет.",
+      "- **Вишнёвый след стрелы** для лука или арбалета оставляет за летящей стрелой частицы вишнёвых листьев.",
+      "",
+      "Чары Encore встречаются среди вариантов алтаря и на найденных книгах. Выбери эффект под снаряжение, которым уже пользуешься.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          270,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_apply"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Выбрать чары Encore для пробы",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

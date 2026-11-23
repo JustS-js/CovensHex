@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:extract",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Разобрать на эссенции\"}",
+    "subtitle": "{\"text\": \"Варочная стойка пригодится для опытов\"}",
+    "description": [
+      "Когда найдётся **огненный порошок**, попробуй разобрать один ингредиент на составляющие. Порошок положи в варочную стойку как топливо, снизу поставь пустые пузырьки, а сверху помести ингредиент.",
+      "",
+      "Забери экстракты из стойки. При изучении открывается до трёх эссенций за раз, а подсказка предмета показывает их вес. Если ещё видно «???», повтори опыт.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          162,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_first_brew"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи экстракт",
+      "type": "heracles:item",
+      "item": "elixirum:extract",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

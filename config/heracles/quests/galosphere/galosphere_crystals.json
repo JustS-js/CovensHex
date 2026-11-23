@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:allurite_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Shards from the Canyon\"}",
+    "subtitle": "{\"text\": \"Different clusters yield different materials\"}",
+    "description": [
+      "If the cave walls shimmer in torchlight, look for **allurite and lumiere** clusters. To collect shards, break a mature cluster with a pickaxe without Silk Touch. Silk Touch lets you take the cluster itself.",
+      "",
+      "Shards are useful for building and lighting. Allurite is also worth bringing to a lichen cave.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          54,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain an allurite or lumiere shard",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "galosphere:allurite_shard",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "galosphere:allurite_shard",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "galosphere:lumiere_shard",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

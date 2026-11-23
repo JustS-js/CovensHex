@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:cutting_board",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Смешная нарезка\"}",
+    "subtitle": "{\"text\": \"Первая нарезка\"}",
+    "description": [
+      "Положи на разделочную доску кусок сырой курицы и нажми ПКМ, держа нож. Успешная нарезка даст достижение.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "food_root"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Нарежь что-нибудь на доске",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/use_cutting_board"
+      ]
+    }
+  },
+  "rewards": {}
+}

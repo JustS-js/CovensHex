@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:blaze_heart",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Keepsake from the Heat\"}",
+    "subtitle": "{\"text\": \"Protection comes in handy in fiery fortresses\"}",
+    "description": [
+      "If your travels take you into fiery fortresses, look through the chests. **In this pack**, they can contain a **Blaze Heart** or **Ember**.",
+      "",
+      "The heart protects you from fire damage while equipped. Ember sets attackers alight when they hit you. Either item counts towards the quest.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain Blaze Heart or Ember",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "losttrinkets:blaze_heart",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "losttrinkets:blaze_heart",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "losttrinkets:ember",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

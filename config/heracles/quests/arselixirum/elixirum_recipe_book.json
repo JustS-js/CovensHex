@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:potion_shelf",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Brew It Again\"}",
+    "subtitle": "{\"text\": \"Save a recipe before you forget the order\"}",
+    "description": [
+      "A good mixture is easy to forget between trips. Find **Open Menu** under Ars Elixirum in Controls. The menu lets you revisit recent brews, keep a recipe that worked and choose how its bottle looks.",
+      "",
+      "If you want to keep your supplies on display, make a potion shelf from three wooden slabs and a stick.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_first_brew"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Look through recent brews",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

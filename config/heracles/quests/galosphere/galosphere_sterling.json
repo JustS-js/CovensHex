@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:sterling_helmet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Your Banner on Your Helm\"}",
+    "subtitle": "{\"text\": \"Make your armour recognisable\"}",
+    "description": [
+      "To make a helmet easy to recognise, craft a **Sterling Helmet** from three palladium ingots and two pieces of leather. Then attach a banner of your choice.",
+      "",
+      "Pick up the banner with your cursor in the inventory and right-click the helmet with it. The design will appear on the armour.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          162,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_palladium"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Attach a banner to a sterling helmet",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/attached_sterling"
+      ]
+    }
+  },
+  "rewards": {}
+}

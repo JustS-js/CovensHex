@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "lost-trinkets-accessory-compat:trinket_pouch",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Trinkets That Earn Their Keep\"}",
+    "subtitle": "{\"text\": \"Look for small things in chests\"}",
+    "description": [
+      "Sometimes a little object is more useful than another sword. **Lost Trinkets** adds accessories that help you breathe underwater, mine faster and handle other challenges.",
+      "",
+      "**In this pack**, trinkets come from loot. Mining ore and trading do not randomly unlock them. Start with chests in places you already explore for supplies.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

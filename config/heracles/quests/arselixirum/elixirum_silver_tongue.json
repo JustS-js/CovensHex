@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_nugget",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Silver Tongue\"}",
+    "subtitle": "{\"text\": \"For spells that need less time between words\"}",
+    "description": [
+      "If the wait between Scriptor spells is getting in your way, look for palladium. **In this pack**, a palladium nugget carries the **Silver Tongue** essence. While the effect lasts, it halves spell cooldowns. Brew with at least three different ingredients to bring out the full effect.",
+      "",
+      "You can break an ingot down into nuggets. Check the duration of your first dose before brewing a supply for the coven.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_extracts"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Learn what palladium can do",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

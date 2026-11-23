@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:allurite_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Осколки из каньона\"}",
+    "subtitle": "{\"text\": \"Из друз получаются разные материалы\"}",
+    "description": [
+      "Если стены пещеры переливаются под факелом, присмотрись к друзам **аллюрита и люмьера**. Для осколков ломай выросшую друзу киркой без «Шёлкового касания». С ним можно забрать саму друзу.",
+      "",
+      "Осколки пригодятся для строительства и освещения. Аллюрит стоит взять с собой и в лишайниковую пещеру.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          54,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи осколок аллюрита или люмьера",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "galosphere:allurite_shard",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "galosphere:allurite_shard",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "galosphere:lumiere_shard",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:keg",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Рай Диониса\"}",
+    "subtitle": "{\"text\": \"Первый бочонок\"}",
+    "description": [
+      "Для бочонка понадобятся четыре железных слитка, четыре доски и пчелиные соты. Поставь его там, где осталось место под источники тепла и холода.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -378,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Поставь бочонок",
+      "type": "heracles:advancement",
+      "advancements": [
+        "brewinandchewin:main/place_keg"
+      ]
+    }
+  },
+  "rewards": {}
+}

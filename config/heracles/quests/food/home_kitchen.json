@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:birch_cabinet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Home Kitchen\"}",
+    "subtitle": "{\"text\": \"A place to cook\"}",
+    "description": [
+      "Set aside space for a stove, a cooking pot and a cutting board. A cabinet comes in handy if your ingredients are still scattered across chests.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Pick a spot for your kitchen",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:birch_cabinet",
+          "count": 1
+        }
+      },
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {}
+}

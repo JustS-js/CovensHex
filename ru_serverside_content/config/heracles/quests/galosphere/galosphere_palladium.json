@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Палладий в печи\"}",
+    "subtitle": "{\"text\": \"Металл для вещей, которые хочется взять с собой\"}",
+    "description": [
+      "В подземных походах обращай внимание на **палладиевую руду**. Переплавь рудный палладий в печи или плавильной печи, чтобы получить слиток.",
+      "",
+      "Слитки пригодятся для стерлингового снаряжения. Если интересует алхимия, из слитка можно сделать кусочки палладия и взять их к стеклянному котлу.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          108,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:palladium_ingot",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

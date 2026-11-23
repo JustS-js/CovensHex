@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:horseshoe",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Освободи подходящий слот\"}",
+    "subtitle": "{\"text\": \"В сумке побрякушка эффекта не даёт\"}",
+    "description": [
+      "Когда в руках окажется первая побрякушка, открой вкладку **Accessories** из инвентаря и перемести её в подходящий слот. Назначение зависит от предмета. Например, кольцо обычно занимает слот кольца.",
+      "",
+      "**В сборке** аддон включает эффект, пока побрякушка надета через Accessories. Старое окно Lost Trinkets и покупка отдельных слотов за опыт здесь не нужны. Если место занято, сравни эффекты и реши, какой пригодится в ближайшем походе.",
+      ""
+    ],
+    "groups": {
+      "Побрякушки": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Разобраться, куда надеть побрякушку",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

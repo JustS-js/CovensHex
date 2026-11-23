@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:blaze_heart",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"На память о жаре\"}",
+    "subtitle": "{\"text\": \"В глубине огненных крепостей пригодится защита\"}",
+    "description": [
+      "Если предстоит поход в огненные крепости, присмотрись к сундукам. **В сборке** там встречаются **Сердечко всполоха** и **Горящая смола**.",
+      "",
+      "Сердечко защищает от огненного урона, пока надето. Смола поджигает противника, который тебя ударил. Любой из двух предметов засчитывается.",
+      ""
+    ],
+    "groups": {
+      "Побрякушки": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи Сердечко всполоха или Горящую смолу",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "losttrinkets:blaze_heart",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "losttrinkets:blaze_heart",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "losttrinkets:ember",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

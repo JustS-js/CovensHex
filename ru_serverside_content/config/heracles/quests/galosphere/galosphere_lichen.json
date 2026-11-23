@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lichen_moss",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Свет под ногами\"}",
+    "subtitle": "{\"text\": \"Лишайниковый мох отзывается на шаги\"}",
+    "description": [
+      "В лишайниковой пещере попробуй пройти по **лишайниковому мху**. Под ногами появится свет, который вскоре погаснет.",
+      "",
+      "Так можно заметить, куда ведёт тропа. Факелы всё равно пригодятся там, где хочется оставить свет надолго.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          54,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Пройдись по лишайниковому мху",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/light_the_way"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:iron_knife",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Getting Into Cooking\"}",
+    "subtitle": "{\"text\": \"A knife and a cutting board\"}",
+    "description": [
+      "A stick and a piece of flint are enough for your first knife. Other knives work too, including wooden, stone, and iron ones. Make a cutting board from four planks and two sticks.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Obtain any knife",
+      "type": "heracles:item",
+      "item": "#c:tools/knife",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "farmersdelight:cutting_board",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:ice_crate",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Hot or Cold?\"}",
+    "subtitle": "{\"text\": \"Fermentation temperature\"}",
+    "description": [
+      "Different keg recipes can need different temperatures. Place a heat or cold source within two blocks of the keg. A lit campfire is enough to get started, and an ice crate or heating cask gives you more options.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -324,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "cheese_world"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Change the keg temperature",
+      "type": "heracles:advancement",
+      "advancements": [
+        "brewinandchewin:main/place_temperature_block_near_keg"
+      ]
+    }
+  },
+  "rewards": {}
+}

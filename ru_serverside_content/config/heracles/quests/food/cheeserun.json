@@ -1,0 +1,73 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:flaxen_cheese_wheel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Побег от сыра\"}",
+    "subtitle": "{\"text\": \"Одна головка на выбор\"}",
+    "description": [
+      "Для льняного сыра нужны молоко, коричневый гриб, тыквенные семечки и сахар. Алый сыр делают с багровым грибом и адским наростом вместо гриба и семечек. Для алого сыра нужна более высокая температура.",
+      "Когда сыр готов в бочонке, забери незрелую головку с помощью пчелиных сот. Поставь головку и дай ей созреть, затем подбери. Для обеих задач хватит одного вида сыра.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -270,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "hot_or_cold"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи любую незрелую головку сыра",
+      "type": "heracles:advancement",
+      "advancements": [
+        "brewinandchewin:main/ferment_cheese"
+      ]
+    },
+    "t2": {
+      "title": "Дождись созревания одной головки",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "brewinandchewin:flaxen_cheese_wheel",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "brewinandchewin:flaxen_cheese_wheel",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "brewinandchewin:scarlet_cheese_wheel",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

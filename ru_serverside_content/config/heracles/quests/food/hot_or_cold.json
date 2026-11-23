@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:ice_crate",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Горячо или холодно?\"}",
+    "subtitle": "{\"text\": \"Температура для брожения\"}",
+    "description": [
+      "Рецепты в бочонке могут требовать разной температуры. Поставь источник тепла или холода не дальше двух блоков от бочонка. Для первой проверки подойдёт горящий костёр; ящик для льда и нагревательная бочка дают больше возможностей.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -324,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "cheese_world"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Измени температуру бочонка",
+      "type": "heracles:advancement",
+      "advancements": [
+        "brewinandchewin:main/place_temperature_block_near_keg"
+      ]
+    }
+  },
+  "rewards": {}
+}

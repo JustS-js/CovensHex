@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:skillet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Подгоревшие яйки\"}",
+    "subtitle": "{\"text\": \"Сковорода и первый завтрак\"}",
+    "description": [
+      "Для сковороды нужны четыре железных слитка и один кирпич. Поставь её над источником тепла, например над горящей плитой. Положи яйцо нажатием ПКМ, дождись готовности и забери яичницу.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "home_kitchen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Поставь сковороду",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/place_skillet"
+      ]
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "farmersdelight:fried_egg",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

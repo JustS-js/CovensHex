@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:splash_elixir",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"An Elixir to Throw\"}",
+    "subtitle": "{\"text\": \"Split one brew between several bottles\"}",
+    "description": [
+      "If you want to deliver an effect with a throw, combine **a drinkable elixir, gunpowder and at least one empty glass bottle** in a crafting grid. Their arrangement does not matter.",
+      "",
+      "Put each empty bottle in its own slot. You get one splash elixir per empty bottle, and the contents of the original dose are divided among them.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_first_brew"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "elixirum:splash_elixir",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:glass_cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Taste for Alchemy\"}",
+    "subtitle": "{\"text\": \"Familiar herbs, unfamiliar effects\"}",
+    "description": [
+      "If night vision would make your next cave trip easier, take a look at the supplies you already have. The most ordinary items can hide **essences**, which you can brew into elixirs in a glass cauldron.",
+      "",
+      "Most ingredients have different properties in each world. If another coven works out a recipe, it will work for you in the same world. Ordinary potions still turn up as loot, and the brewing stand now lets you study ingredients. A cauldron and a campfire are enough for your first experiments.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,115 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "natures_delight:sweet_and_savory_saute",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Trendy Gourmet\"}",
+    "subtitle": "{\"text\": \"A Nature’s Delight menu\"}",
+    "description": [
+      "Try cooking with the ingredients from Nature’s Delight. Choose a main course and one extra. Manakish is an option for the second task if you have no coconuts.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -108,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "gourment"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Choose one main course",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "natures_delight:alfredo_pasta",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "natures_delight:alfredo_pasta",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "natures_delight:turnip_tagine",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "natures_delight:sweet_and_savory_saute",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "natures_delight:fafaru",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t2": {
+      "title": "Choose one more dish",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "natures_delight:manakish",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "natures_delight:manakish",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "natures_delight:coconut_sauce",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "natures_delight:coconut_pancakes",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "natures_delight:coconut_bread",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

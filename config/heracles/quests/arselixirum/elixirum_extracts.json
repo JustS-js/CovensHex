@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:extract",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Break It Down\"}",
+    "subtitle": "{\"text\": \"Put the brewing stand to work\"}",
+    "description": [
+      "Once you have **blaze powder**, try breaking an ingredient down into its essences. Fuel a brewing stand with the powder, place empty glass bottles in the lower slots, and put the ingredient at the top.",
+      "",
+      "Take the extracts out of the stand. Studying an ingredient reveals up to three essences at a time, and its tooltip shows their weights. If you still see “???”, repeat the experiment.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          162,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_first_brew"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain an extract",
+      "type": "heracles:item",
+      "item": "elixirum:extract",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Книга на возвышении\"}",
+    "subtitle": "{\"text\": \"У Encore есть своя находка в Верхнем мире\"}",
+    "description": [
+      "Если у алтаря пока не попалось нужных чар, загляни в **Rise**, сооружение Enchantments Encore. Его стоит искать среди открытых биомов, например на равнинах. Внутри есть зачарованная книга из набора Encore.",
+      "",
+      "Квест отмечает посещение постройки. Содержимое книги можно посмотреть в её подсказке и решить, какому предмету пригодятся эти чары.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Посети сооружение Rise",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:enchanted_book",
+          "count": 1
+        }
+      },
+      "type": "heracles:structure",
+      "structures": "enchantencore:rise"
+    }
+  },
+  "rewards": {}
+}

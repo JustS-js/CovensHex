@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:turtle_shell",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Панцирь для ныряльщика\"}",
+    "subtitle": "{\"text\": \"История одного затонувшего сундука\"}",
+    "description": [
+      "Если хочется подольше оставаться под водой, поищи **Панцирь черепашки**. **В сборке** он встречается в добыче из крупных подводных руин и сундуков с сокровищами на затонувших кораблях.",
+      "",
+      "Надетый панцирь позволяет дышать под водой. На поиски первого всё-таки захвати свой обычный запас воздуха.",
+      ""
+    ],
+    "groups": {
+      "Побрякушки": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "losttrinkets:turtle_shell",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

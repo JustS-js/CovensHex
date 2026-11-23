@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:beer",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Пивозавр\"}",
+    "subtitle": "{\"text\": \"Первый напиток из бочонка\"}",
+    "description": [
+      "Чтобы начать с пива, добавь в бочонок ведро воды, пшеницу, семена пшеницы и коричневый гриб. Пиву подходит умеренная температура. Если бочонок слишком нагрелся, убери часть источников тепла. Когда напиток будет готов, налей порцию в кружку. Для квеста подойдёт и другой ферментированный напиток.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -270,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "hot_or_cold"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи любой ферментированный напиток",
+      "type": "heracles:advancement",
+      "advancements": [
+        "brewinandchewin:main/brew_drink"
+      ]
+    }
+  },
+  "rewards": {}
+}

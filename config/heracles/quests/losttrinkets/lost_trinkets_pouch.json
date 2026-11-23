@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "lost-trinkets-accessory-compat:trinket_pouch",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Pouch after the Fight\"}",
+    "subtitle": "{\"text\": \"The loot is in your hand, ready to open\"}",
+    "description": [
+      "**In this pack**, some bosses drop a **Trinket Pouch**. If one comes your way, pick it up. The quest tracks the pouch itself, so wait for it to register before opening it.",
+      "",
+      "Right-click with the pouch in hand. It contains one random trinket. Common trinkets turn up more often than rare ones.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          108,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "lost-trinkets-accessory-compat:trinket_pouch",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

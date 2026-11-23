@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lapis_lazuli",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Your First Enchantment\"}",
+    "subtitle": "{\"text\": \"Read the effect before you pay\"}",
+    "description": [
+      "Place an enchantable item and **lapis lazuli** in the altar. Hover over the options to read the effect and cost. Choose Apply once you find what you want. You need both lapis and experience levels.",
+      "",
+      "If you keep running short on levels, put bookshelves around the altar with a gap, as you would around a regular table. They lower the cost. You can make your first attempt without them.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_activate_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Enchant an item",
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:story/enchant_item"
+      ]
+    }
+  },
+  "rewards": {}
+}

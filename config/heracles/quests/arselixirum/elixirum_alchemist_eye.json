@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:alchemist_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Alchemist Eye\"}",
+    "subtitle": "{\"text\": \"Take a closer look at what you are carrying\"}",
+    "description": [
+      "Wear the **Alchemist Eye** in your helmet slot to tell a useful ingredient from an empty one. It takes an eye of ender, two iron ingots and three pieces of string. The tooltip shows whether an item has alchemical properties even before you study it.",
+      "",
+      "Once you know all of an ingredient's essences, you can also see its **affixes**. Some strengthen ingredients next to them. Change the order in your next batch and compare the result.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_extracts"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "elixirum:alchemist_eye",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

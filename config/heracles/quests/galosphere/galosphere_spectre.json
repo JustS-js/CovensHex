@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:bottle_of_spectre",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Spectre in a Bottle\"}",
+    "subtitle": "{\"text\": \"Approach with an empty glass bottle\"}",
+    "description": [
+      "If something living flits past in a Lichen Cave, take a closer look. You can catch a **spectre** by approaching with an empty glass bottle and right-clicking the creature.",
+      "",
+      "You can carry a bottled spectre away and release it. Bring an allurite shard and a spyglass for the next experiment.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_lichen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Catch a spectre in a bottle",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/watchfly"
+      ]
+    }
+  },
+  "rewards": {}
+}

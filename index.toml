@@ -6,11 +6,51 @@ hash = "08fe010329bbb4ac7b02fe39a0c0c0193b3f08be439f6b7146ba5267f042b37a"
 
 [[files]]
 file = "config/heracles/group_settings.json"
-hash = "44ad71781b4e06aaf52c181599df1658ed972be7453ec30de330ef064e33f459"
+hash = "b78480c973ba46c657c90e4457a8122f1c3c2d0e754d70149c97ecd74e31c052"
 
 [[files]]
 file = "config/heracles/groups.txt"
-hash = "98e876ee7c49ee82d9b27c4bcd36b59673ff13e3f74e3a9f8b02cc4b3cd364d2"
+hash = "4caca7f91143a6258aaaa9d519fac8100bea00eeeea63f73892bfdddc2458d20"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_alchemist_eye.json"
+hash = "6918ebdf37a47b41a78759ef66c4f38cbc214b9a469cdc307717f105ffc0315d"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_cauldron.json"
+hash = "20ae750016e00591da3a1dc24e0d5df06161e7955c3d09b5a1fa25dc3d011933"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_extracts.json"
+hash = "942e1dffb36bb2de2e2d6da1a8561a849810d705d257decdb080868c3c16eb77"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_first_brew.json"
+hash = "7f2b7f660303186ac86f680dc60ff4faf68d6296ac03994620048c18e4321c02"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_herbal_presets.json"
+hash = "003e927a831664cddfb9861ba67cebbd295a809f4044d82ad4dfe850ce19a844"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_intro.json"
+hash = "7438fa0d7fc24396f72adb05c9ac061687fb95a203c82f49bad5753e3d3c206e"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_recipe_book.json"
+hash = "350ae89ba77b126b442efa41446dd75e48f2d60bce823d364721a5090e5993fc"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_silver_tongue.json"
+hash = "824f5f5e7360a146112ddb9f785e1fc54468207e50fcd623d67b577802070dfe"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_splash.json"
+hash = "922fad7e6f6361d2449f75bf5636e9c2d44cdff7c218929ea685cad436de156f"
+
+[[files]]
+file = "config/heracles/quests/arselixirum/elixirum_witch_totem.json"
+hash = "36dfb7911f07e05dd921886be57d4401fd3a957cd0c2dbafc1513e83c087fc0f"
 
 [[files]]
 file = "config/heracles/quests/enchanted/enchanted_altar.json"
@@ -99,6 +139,198 @@ hash = "98272310c4a7823b85b07f7691c206206ba094a9388df4a355dce621d51c229b"
 [[files]]
 file = "config/heracles/quests/enchanted/enchanted_wheel.json"
 hash = "e667a2e874c02c9044085728e0a305853e65d96774c0f14c340af58fb7a37eda"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_activate_altar.json"
+hash = "1bef0e3b608b40ca4425f0e82461d3068c825e9696c5d4309fb64d794fb3aa3f"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_apply.json"
+hash = "34b8a431b2d909c2991aacd57d225357e7914ecd9b35932e9bb354677408341f"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_craft_altar.json"
+hash = "e67934354f8ffe21fd074adb00a047e5199645713d67b7226b9a969c7c9da723"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_encore_examples.json"
+hash = "4ad2bd706f97110d2f7f9ca3cadf5cff3388eca8ffddf046bbef60286030801f"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_encore_rise.json"
+hash = "3072de852ebcb13656b2c1327482b00c92d860e7f45bbe18546c21b021cdf517"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_find_tome.json"
+hash = "0661b74982226ad7093f4cc788a66937e093b9cdd38778f07e3e24f4d0fa0372"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_intro.json"
+hash = "88b48f9da74634c2e894f1664ff985e46dc68fb98edb7ea65a9768309877ff12"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_themes.json"
+hash = "3d64f7cab60376b922850e6fedc09dda2a4f4604b6f9beeba982d3d4c21e848e"
+
+[[files]]
+file = "config/heracles/quests/enchanting/enchanting_upgrade_transfer.json"
+hash = "a9173d5b7e9c894512b6ece5d912014a492aa6f8613337563660ed5f7a6787b4"
+
+[[files]]
+file = "config/heracles/quests/food/bulka.json"
+hash = "238a01abce16297f95652a32c07e8e9c316d06eb4afec72e813def78edca8ae1"
+
+[[files]]
+file = "config/heracles/quests/food/burnt_eggs.json"
+hash = "4ab1248bd2f7a6069cd9922e7e32d8f83bd9d8274cf5a524982739402c955843"
+
+[[files]]
+file = "config/heracles/quests/food/cheese_world.json"
+hash = "dcc90e3140f56c26d489088d309d50292a12af365c13d5fd078f0cb260a12376"
+
+[[files]]
+file = "config/heracles/quests/food/cheeserun.json"
+hash = "a037f0cc6e98f87fd875ce74109a0e33c7191afb6388b872270a3a8fc2ec3cbc"
+
+[[files]]
+file = "config/heracles/quests/food/chernozom.json"
+hash = "dcbea397577cd7b5aa1c59e786db3a920fcdecb98f35e248b6d401e371328f03"
+
+[[files]]
+file = "config/heracles/quests/food/crop_collector.json"
+hash = "152f072a56de590a82e4546ddbd286cf37576ba9bcf7d3e15465e52a34b69eb5"
+
+[[files]]
+file = "config/heracles/quests/food/cutting.json"
+hash = "500b968fdfeaa125e3e1b04795d0f3e3882d047c91f6ecfd771905c86049868e"
+
+[[files]]
+file = "config/heracles/quests/food/food_root.json"
+hash = "6fa62990de86779f98db8cda518a6fb77fbf9f29bf693e9096760eedce8dc451"
+
+[[files]]
+file = "config/heracles/quests/food/gardener.json"
+hash = "4c8cc85816bb7e3c891d777b6693544d3e35af44cd9fcc9640789dca9eea3ccf"
+
+[[files]]
+file = "config/heracles/quests/food/gourment.json"
+hash = "e5189655b63f921a21500c8c33fcdcb787737383bd4d582c02df01263c7692e6"
+
+[[files]]
+file = "config/heracles/quests/food/home_kitchen.json"
+hash = "c6056460ba7f50f94255d16d0f9b5c34e226c272cd45a986f4889d0242547436"
+
+[[files]]
+file = "config/heracles/quests/food/hot_or_cold.json"
+hash = "13e490343f42b602a92c1ee2e07b1f4533565347216c2b14e491a3ff64013236"
+
+[[files]]
+file = "config/heracles/quests/food/hype.json"
+hash = "d95380d97b7e7b825ba55c31eb2eeef49470a4d2e1134b72b14099fb416c7e0f"
+
+[[files]]
+file = "config/heracles/quests/food/nyamka.json"
+hash = "fa58c505d3d2e7f041427e46735511d36bdd4d7db75a9c0dce430d38b86a0633"
+
+[[files]]
+file = "config/heracles/quests/food/pivozavr.json"
+hash = "853dbf974e48dda62749aeaa174a253fbb6f6922ce7e6e989b409f578ef99463"
+
+[[files]]
+file = "config/heracles/quests/food/the_last_of_us.json"
+hash = "881ca24b195f5d0fa5b294d1725e2c3f0f0fd6d384fe5e61f21defef9cb5eae6"
+
+[[files]]
+file = "config/heracles/quests/food/the_soup.json"
+hash = "c0acd764fb89afd8a095a6eb24adc102ac3fad1eaa064f4d5b3a5bd15b7b9261"
+
+[[files]]
+file = "config/heracles/quests/food/topchik.json"
+hash = "b55a57bf133bd3a6ef47ca528c1092645bd7686dddf1485713378ebdef895854"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_crystal_lamps.json"
+hash = "1eb45f39d69902e8c5e58622cc094e35319ba31badeba8cff9348078402dd200"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_crystals.json"
+hash = "94b28183fb2410bebe64c17b95d7b0d8f1931222a30e7683c4c91fbdd8c9e6ba"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_edible_air.json"
+hash = "720755f6a90b2c3c6a962fd4a6abcd31516834b46bf1ba7d430f59a0fcd01f7b"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_intro.json"
+hash = "9f2292fd53308c8a8240f416976d65db09934c3fd92e8ac40dd528a5f88d1a57"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_lichen.json"
+hash = "5fd7bb30186e7603977e90d976f59cc6a1204d44d9de6e2b5ab3c921a2b49ad9"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_mining_pouch.json"
+hash = "d3cfcf9575a7d4219779f75208ffb0d4523b919d18618ade8ea6f67c05af5ec7"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_palladium.json"
+hash = "a06fe28cef470163633dffb6e5a1fdb8bb4236334e939639cb1aea4324d558ff"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_ruins.json"
+hash = "85f878085a69a86e3d1aa6738d2fbce337f91559b5484fe69d6520989447e9c3"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_salt.json"
+hash = "b9b5b0e392f7ad68d95224085d39411b93d804c0b8bd386904884e21367bce1e"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_shrine.json"
+hash = "fca8b1a7ef147ebc327f844da23a245bac8bba9a667f5f257d28db9f1fe21e8f"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_spectre.json"
+hash = "7984d1688ed38b5ccca31949808bffd3c192d8207748718881fb3085f3f3a3e1"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_spectre_view.json"
+hash = "1a4a4883e2d2be8124bb5ea33b9d4ba6ba3e762d97569dec796b166d24b95f01"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_sterling.json"
+hash = "5f3c1966e288a1ff08516f4dd1933412f1c8a14974489583a82fdeb552ba4c1f"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_equip.json"
+hash = "26e951ecdd14b8191273e6e4429b3ba0d8a8702a4fad78907d9518f9a47a19ff"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_golden.json"
+hash = "1c4702e26ed38e930027faf7e53a13c97c1f811ba066a11b4c18c898155c75b5"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_intro.json"
+hash = "9b6e06b37ffcd0523085e08a364a38d0857242a2f543ecdc8baf4dc23b82ffd9"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_mine.json"
+hash = "60404aab377b8a0b0867a54df0b46d0f8d5fd341a1c5e11d849dbaf141ca2939"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_pouch.json"
+hash = "4ca4c17eea93d8ca6d183cd72ec12549c75b05eb1b1f8673abdf57ed76d7d01a"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_scorched.json"
+hash = "57070c1b7c8ed766802502f027e5ebe3cf833c7ff0ed507f4f12d12d050a1877"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_sea.json"
+hash = "7a249fe639d2a2eb4f5582a41c19d65d579a53713de389f0e3a867a63fd7b6f4"
+
+[[files]]
+file = "config/heracles/quests/losttrinkets/lost_trinkets_village.json"
+hash = "425834dfcc6182ccb7b7e0b87767a025884d97b7ebbfcadd1341afc5a4ed8961"
 
 [[files]]
 file = "config/heracles/quests/scriptormagicae/scriptor_artifact.json"
@@ -500,7 +732,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "7ee86dc49ad46f6914a33552e02bf9612e60269eca9ded41f836c90e80bfd498"
+hash = "89af5b60368acc7fc43f00f8d735d9c094fcb0e2a6baeff63095cc2153c2efe3"
 metafile = true
 
 [[files]]
@@ -1038,6 +1270,10 @@ hash = "14a46267f8c0f9b4b0464f803e581e46830f08d549f4012bf8cbec63cc3e6bc1"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/biolith/lang/ru_ru.json"
 hash = "6dff88bcd43b553167e351831c879abd76ccee60a279de44ac3509f8413534b2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/covenshexpatcher/lang/ru_ru.json"
+hash = "48e2aeaa62a7dcda4e31b0ffca75661553f2118c38c2ec25ea651c6059e5814f"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/cpm/lang/ru_ru.json"
@@ -1596,6 +1832,18 @@ file = "resourcepacks/Russian Translations/assets/golemoverhaul/lang/ru_ru.json"
 hash = "99c52307fef83ba51b673807cd895a169ffe030f867d2db0cde5aeb036b0a0ae"
 
 [[files]]
+file = "resourcepacks/Russian Translations/assets/heracles/lang/ru_ru.json"
+hash = "b0e7c2d175333963cf85e22fb0ce22968f0b4b87ecbdecae56c893080d9f25b3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/heracles_rewards/lang/ru_ru.json"
+hash = "e56a745ec5f9c067f9b2266596fa2edec1b0f6a3f6fa2bb0f7150a971eb93210"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/heracles_tasks/lang/ru_ru.json"
+hash = "a567c644ba30d23234989ff115b3408f8ee9072c4a91745f992fd6cce32822a6"
+
+[[files]]
 file = "resourcepacks/Russian Translations/assets/historystages/lang/ru_ru.json"
 hash = "abb53bee8c16639c2ca36da0b9d0971711db78e5f1c07e8bd720839d026247af"
 
@@ -1678,6 +1926,10 @@ hash = "0cfb3615079d12e285a91e7216a33e7baa2f954c1de82e27a5b5a718e45c529a"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/nochatreports/lang/ru_ru.json"
 hash = "090d2240a51c0c6c4de508f1cea84dda97145d85b97e2b78de0554640bfa5e08"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/olympus/lang/ru_ru.json"
+hash = "71328a388cff85728cabe2e3729e436a4db4c0a7a0403c92c847e49f96bdaf00"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/partytrick/lang/ru_ru.json"
@@ -2369,4 +2621,4 @@ hash = "517a30d97df05c28daf10532270d59110d0184137fd9877f155e016202a6887c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/versions.txt"
-hash = "e193bf5d4ed2da301319c89c1e6860e8b5099b9cc72f033f06c6fb3d77426acf"
+hash = "10414a61109e483022035fcf3af09f7ef5e78cc33d96183c871b95fedd70cc83"

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanting_overhauled:enchanted_tome",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Keep the Enchantments You Like\"}",
+    "subtitle": "{\"text\": \"Upgrade and transfer at the altar\"}",
+    "description": [
+      "If your pickaxe already has a useful enchantment, look for Upgrade. **In this pack**, III is the usual cap for enchantments with multiple levels. Tomes sometimes carry enchantments above their usual cap.",
+      "",
+      "For Transfer, put an enchanted book or tome in the separate source slot and check whether the enchantment fits the target. An enchanted book becomes an ordinary book after the transfer, while a tome is kept. Use an anvil for repairs and the altar for transfers.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_apply"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Review upgrading and transferring",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

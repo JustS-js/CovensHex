@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_nugget",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Серебряный язык\"}",
+    "subtitle": "{\"text\": \"Для слов, которым тесно между паузами\"}",
+    "description": [
+      "Если между заклинаниями Scriptor приходится ждать дольше, чем хотелось бы, поищи палладий. **В сборке** кусочек палладия содержит эссенцию **«Серебряный язык»**. Эффект вдвое сокращает перезарядку заклинаний, пока действует. Чтобы он проявился полноценно, свари эликсир как минимум из трёх разных ингредиентов.",
+      "",
+      "Слиток можно разложить на кусочки. Прежде чем готовить запас эликсиров для ковена, проверь длительность эффекта в первой порции.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_extracts"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Узнать, чем полезен палладий",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

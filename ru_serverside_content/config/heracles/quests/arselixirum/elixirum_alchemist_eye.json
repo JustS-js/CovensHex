@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:alchemist_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Глаз алхимика\"}",
+    "subtitle": "{\"text\": \"Присмотрись к тому, что лежит в сумке\"}",
+    "description": [
+      "Чтобы отличить полезный ингредиент от пустого, надень **Глаз алхимика** в слот шлема. Он собирается из ока Края, двух железных слитков и трёх нитей. Даже до изучения подсказка покажет, есть ли у предмета алхимические свойства.",
+      "",
+      "Когда известны все эссенции ингредиента, становятся видны и **аффиксы**. Некоторые усиливают соседние ингредиенты. Поменяй порядок в следующей варке и сравни результат.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_extracts"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "elixirum:alchemist_eye",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

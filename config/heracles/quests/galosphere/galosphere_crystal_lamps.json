@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lumiere_lamp",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Light from the Canyon\"}",
+    "subtitle": "{\"text\": \"Put those shards to work above ground\"}",
+    "description": [
+      "To bring some cave light home, surround a **glowstone block** with four matching shards. Put one above, one below and one on either side. Allurite and lumiere make different lamps.",
+      "",
+      "If you prefer the look of the stone itself, those crystals can also become building blocks.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          108,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystals"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain either crystal lamp",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "galosphere:lumiere_lamp",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "galosphere:allurite_lamp",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "galosphere:lumiere_lamp",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

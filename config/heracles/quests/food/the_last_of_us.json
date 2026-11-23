@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:brown_mushroom_colony",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Last of Us\"}",
+    "subtitle": "{\"text\": \"A mushroom colony\"}",
+    "description": [
+      "Plant a red or brown mushroom on rich soil. It will grow into a colony over time. Picking up either kind of colony counts.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "gardener"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain any mushroom colony",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/get_mushroom_colony"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lichen_cordyceps",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Snack under Water\"}",
+    "subtitle": "{\"text\": \"A little air when you are running low\"}",
+    "description": [
+      "If a cave calls for a short swim, gather some **lichen cordyceps**. Eat it once you are running out of air underwater. It restores part of your air supply.",
+      "",
+      "Try it somewhere you can easily surface. One cordyceps only buys you a short breather.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          108,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_lichen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Eat lichen cordyceps",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/edible_air"
+      ]
+    }
+  },
+  "rewards": {}
+}

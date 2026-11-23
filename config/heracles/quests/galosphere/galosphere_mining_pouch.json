@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:mining_pouch",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"An Order from the Burrow\"}",
+    "subtitle": "{\"text\": \"An underground shopping list\"}",
+    "description": [
+      "**Right-click a Mole Burrow with an empty hand** to get a Mining Pouch. Its tooltip lists the materials and amounts it needs.",
+      "",
+      "Gather those materials. In your inventory, pick up a required item with the cursor and **left-click the pouch**. Once the list is empty, use the filled pouch on a Mole Burrow.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          108,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_ruins"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Hand a filled Mining Pouch in at a Mole Burrow",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/questful"
+      ]
+    }
+  },
+  "rewards": {}
+}

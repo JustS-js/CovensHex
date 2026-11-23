@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanting_overhauled:enchanted_tome",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Фолиант среди руин\"}",
+    "subtitle": "{\"text\": \"Проверь сундуки древней библиотеки\"}",
+    "description": [
+      "В дороге присматривайся к **руинам библиотек**. В их сундуках встречаются зачарованные фолианты. Это книги Enchanting Overhauled, отличные от фолиантов с заклинаниями Scriptor.",
+      "",
+      "Загляни в подсказку найденного фолианта. Если внутри есть нужные тебе чары, их можно использовать как источник переноса на работающем алтаре.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          54,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи зачарованный фолиант",
+      "type": "heracles:advancement",
+      "advancements": [
+        "enchanting_overhauled:story/find_tome"
+      ]
+    }
+  },
+  "rewards": {}
+}

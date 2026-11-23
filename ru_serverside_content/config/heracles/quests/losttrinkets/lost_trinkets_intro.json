@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "lost-trinkets-accessory-compat:trinket_pouch",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Побрякушки с пользой\"}",
+    "subtitle": "{\"text\": \"Присмотрись к мелочам в сундуках\"}",
+    "description": [
+      "Иногда из похода полезнее привезти маленькую вещь, чем ещё один меч. **Lost Trinkets** добавляет побрякушки, которые помогают дышать под водой, быстрее копать и справляться с другими трудностями.",
+      "",
+      "**В сборке** побрякушки ищут в добыче. Они не открываются случайно за добычу руды или торговлю. Начни с сундуков в знакомых местах, где уже бывает полезный лут.",
+      ""
+    ],
+    "groups": {
+      "Побрякушки": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

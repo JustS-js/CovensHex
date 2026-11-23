@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:mole_burrow",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Забытые руины\"}",
+    "subtitle": "{\"text\": \"Под землёй хватает следов прежних обитателей\"}",
+    "description": [
+      "Если обычный камень уступил место кладке, осмотрись. Под землёй можно наткнуться на **забытые руины**. Захвати свет, чтобы не пробежать мимо проходов.",
+      "",
+      "Квест отмечает посещение руин. Среди блоков присмотрись к кротовьей норе, она пригодится для следующего задания.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          54,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Посети забытые руины",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/find_forgotten_ruins"
+      ]
+    }
+  },
+  "rewards": {}
+}

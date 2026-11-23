@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:cutting_board",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Chop Chop\"}",
+    "subtitle": "{\"text\": \"Your first cut\"}",
+    "description": [
+      "Put a piece of raw chicken on the cutting board and right-click it while holding a knife. A successful cut earns the advancement.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "food_root"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Cut something on the board",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/use_cutting_board"
+      ]
+    }
+  },
+  "rewards": {}
+}

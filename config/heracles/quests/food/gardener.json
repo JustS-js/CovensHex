@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:carrot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Gardener\"}",
+    "subtitle": "{\"text\": \"A garden for your kitchen\"}",
+    "description": [
+      "Even a small garden saves trips for vegetables. Leave room for water and light, and set aside a corner for compost.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Pick a spot for your crops",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:carrot",
+          "count": 1
+        }
+      },
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {}
+}

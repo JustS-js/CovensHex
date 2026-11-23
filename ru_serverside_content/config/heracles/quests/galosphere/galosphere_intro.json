@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lumiere_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Пещеры, которые стоит запомнить\"}",
+    "subtitle": "{\"text\": \"Три повода захватить лишние факелы\"}",
+    "description": [
+      "Под землёй есть места, куда легко вернуться по одному только виду стен. **Кристальные каньоны** узнаются по друзам, **лишайниковые пещеры** по мху, а **пещеры розовой соли** по цветным пластам и кристаллам.",
+      "",
+      "Начни с той пещеры, что встретится первой. В кристаллах найдутся материалы для фонарей, в мху можно оставить светящийся след, а в соляных пещерах стоит присмотреться к постройкам.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

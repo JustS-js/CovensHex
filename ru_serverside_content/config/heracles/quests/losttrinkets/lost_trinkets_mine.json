@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:miners_pick",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Что осталось в шахте\"}",
+    "subtitle": "{\"text\": \"Две находки для следующего спуска\"}",
+    "description": [
+      "Если в заброшенной шахте попадётся вагонетка с сундуком, проверь её. **В сборке** там может лежать Кирка шахтёра, которая ускоряет добычу, или **Магнето**, которое при активации собирает лежащие рядом предметы и сферы опыта.",
+      "",
+      "У Магнето есть действие сбора в настройках управления. Когда побрякушка надета, попробуй назначить ему удобную клавишу.",
+      ""
+    ],
+    "groups": {
+      "Побрякушки": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Найди Кирку шахтёра или Магнето",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "losttrinkets:miners_pick",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "losttrinkets:miners_pick",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "losttrinkets:magneto",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

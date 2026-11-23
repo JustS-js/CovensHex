@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lumiere_lamp",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Свет из каньона\"}",
+    "subtitle": "{\"text\": \"Осколки пригодятся и на поверхности\"}",
+    "description": [
+      "Если хочется унести домой немного пещерного света, окружи **блок светокамня** четырьмя одинаковыми осколками. Положи их сверху, снизу и по бокам. Аллюрит и люмьер дают разные лампы.",
+      "",
+      "Если тебе ближе оттенок самого камня, из этих кристаллов можно сделать и строительные блоки.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          108,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystals"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи одну из двух кристальных ламп",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "galosphere:lumiere_lamp",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "galosphere:allurite_lamp",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "galosphere:lumiere_lamp",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

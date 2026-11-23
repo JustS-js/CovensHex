@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:garlic",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Familiar Herbs\"}",
+    "subtitle": "{\"text\": \"Start with something that grows nearby\"}",
+    "description": [
+      "If brewing blind is using up your supplies, try herbs from Enchanted. **In this pack**, these plants always carry the same essences.",
+      "",
+      "- Garlic contains regeneration and resistance.",
+      "- Water artichoke contains water breathing and protection from drowning.",
+      "- Belladonna flowers contain both invisibility and poison.",
+      "",
+      "Those are the ingredients' properties. The strength and duration of the finished elixir depend on the whole mixture.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          108,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_cauldron"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Choose an herb for the cauldron",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

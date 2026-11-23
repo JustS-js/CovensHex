@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:turtle_shell",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Diver's Shell\"}",
+    "subtitle": "{\"text\": \"One more reason to search a sunken chest\"}",
+    "description": [
+      "If you want to stay underwater longer, look for the **Turtle Shell**. **In this pack**, it can turn up in large underwater ruins and in treasure chests on shipwrecks.",
+      "",
+      "The equipped shell lets you breathe underwater. Bring your usual air supplies on the trip to find your first one.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "losttrinkets:turtle_shell",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,171 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:stuffed_pumpkin_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Гурман\"}",
+    "subtitle": "{\"text\": \"Основное блюдо, десерт и напиток\"}",
+    "description": [
+      "Собери обед по вкусу. Для квеста хватит по одному варианту из каждой категории. Супы, пасту и часть напитков готовят в кухонном котле, а сэндвичи и пироги собирают на верстаке.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -162,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "home_kitchen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Выбери одно основное блюдо",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:beef_stew",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "farmersdelight:beef_stew",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "farmersdelight:vegetable_noodles",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "farmersdelight:grilled_salmon",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "farmersdelight:roasted_mutton_chops",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "farmersdelight:dumplings",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a6": {
+          "type": "heracles:item",
+          "item": "farmersdelight:hamburger",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t2": {
+      "title": "Выбери один десерт",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:apple_pie",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "farmersdelight:apple_pie",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "farmersdelight:chocolate_pie",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "farmersdelight:sweet_berry_cheesecake",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "farmersdelight:honey_cookie",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "farmersdelight:fruit_salad",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a6": {
+          "type": "heracles:item",
+          "item": "farmersdelight:melon_popsicle",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t3": {
+      "title": "Выбери один напиток",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:apple_cider",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "farmersdelight:apple_cider",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "farmersdelight:melon_juice",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "farmersdelight:hot_cocoa",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

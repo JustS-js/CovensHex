@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "lost-trinkets-accessory-compat:trinket_pouch",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Мешочек после боя\"}",
+    "subtitle": "{\"text\": \"Добыча уже в руке, осталось открыть\"}",
+    "description": [
+      "**В сборке** некоторые боссы оставляют **мешочек с побрякушкой**. Если он достанется тебе, подбери его. Квест отмечает сам мешочек, поэтому дождись отметки перед открытием.",
+      "",
+      "Нажми ПКМ с мешочком в руке. Внутри одна случайная побрякушка. Обычные выпадают чаще редких.",
+      ""
+    ],
+    "groups": {
+      "Побрякушки": {
+        "position": [
+          108,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "lost-trinkets-accessory-compat:trinket_pouch",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

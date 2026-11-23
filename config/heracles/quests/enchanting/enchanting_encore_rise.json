@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Book on the Rise\"}",
+    "subtitle": "{\"text\": \"Encore has a find of its own in the Overworld\"}",
+    "description": [
+      "If the altar has yet to offer what you want, look for a **Rise**, a structure from Enchantments Encore. It can turn up in open biomes such as plains. Inside is an enchanted book from Encore.",
+      "",
+      "The quest records the visit. Read the book's tooltip and decide which piece of gear could use its enchantment.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Visit a Rise",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:enchanted_book",
+          "count": 1
+        }
+      },
+      "type": "heracles:structure",
+      "structures": "enchantencore:rise"
+    }
+  },
+  "rewards": {}
+}

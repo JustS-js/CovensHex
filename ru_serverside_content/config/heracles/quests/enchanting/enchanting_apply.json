@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lapis_lazuli",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Первые чары\"}",
+    "subtitle": "{\"text\": \"Посмотри на эффект до оплаты\"}",
+    "description": [
+      "Положи подходящий предмет и **лазурит** в алтарь. Наведи курсор на предложенные чары, чтобы увидеть эффект и цену. Выбери «Применение», когда найдётся подходящий вариант. Нужны и лазурит, и уровни опыта.",
+      "",
+      "Если часто приходится копить уровни, поставь вокруг алтаря книжные полки, оставив промежуток, как у обычного стола. Они снижают цену. Для первой попытки можно обойтись без них.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_activate_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Зачаруй предмет",
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:story/enchant_item"
+      ]
+    }
+  },
+  "rewards": {}
+}

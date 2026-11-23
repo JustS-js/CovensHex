@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:horseshoe",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Village Keepsake\"}",
+    "subtitle": "{\"text\": \"Check the chests while stocking up\"}",
+    "description": [
+      "On your way to get food, look through village chests. **In this pack**, you can find the Horseshoe or Piggy among the loot.",
+      "",
+      "- The **Horseshoe** lets you step up a full block without jumping.",
+      "- **Piggy** lets you ride a pig without a saddle or a carrot on a stick.",
+      "",
+      "Either of these finds counts towards the quest.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          108,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_equip"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Find one of these village trinkets",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "losttrinkets:horseshoe",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "losttrinkets:horseshoe",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "losttrinkets:piggy",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

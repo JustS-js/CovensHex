@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:spectre_bound_spyglass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Взгляд спектра\"}",
+    "subtitle": "{\"text\": \"Подзорная труба пригодится не только на вышке\"}",
+    "description": [
+      "Если хочется осмотреть пещеру с другой стороны, дай выпущенному **спектру осколок аллюрита**. Затем нажми по нему ПКМ с обычной подзорной трубой в руке.",
+      "",
+      "Так ты получишь **спектральную трубу**. Попробуй посмотреть через неё, пока спектр поблизости.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_spectre"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Посмотри через спектральную трубу",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/eye_for_eye"
+      ]
+    }
+  },
+  "rewards": {}
+}

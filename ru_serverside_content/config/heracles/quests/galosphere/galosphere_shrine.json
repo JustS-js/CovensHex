@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:pink_salt_bricks",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Святилище под землёй\"}",
+    "subtitle": "{\"text\": \"Соляные кирпичи среди естественных стен\"}",
+    "description": [
+      "Если среди розовой породы появились ровные кирпичи, проверь, не ведут ли они к **святилищу розовой соли**. Ищи его в одноимённых пещерах.",
+      "",
+      "Захвати еду, щит и факелы. Квест отметится при посещении святилища. Что внутри, лучше увидеть своими глазами.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Посети святилище розовой соли",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/find_pink_salt_shrine"
+      ]
+    }
+  },
+  "rewards": {}
+}

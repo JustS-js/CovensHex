@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:sterling_helmet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Свой флаг на шлеме\"}",
+    "subtitle": "{\"text\": \"Отметь, чей это доспех\"}",
+    "description": [
+      "Чтобы шлем было легко узнать, сделай **стерлинговый шлем** из трёх палладиевых слитков и двух кусков кожи. Затем прикрепи к нему выбранный флаг.",
+      "",
+      "В инвентаре возьми флаг курсором и нажми им ПКМ по шлему. Узор перенесётся на доспех.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          162,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_palladium"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прикрепи флаг к стерлинговому шлему",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/attached_sterling"
+      ]
+    }
+  },
+  "rewards": {}
+}

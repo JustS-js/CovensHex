@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lichen_cordyceps",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Перекус под водой\"}",
+    "subtitle": "{\"text\": \"Немного воздуха, когда он заканчивается\"}",
+    "description": [
+      "Если в пещере предстоит короткий заплыв, собери **лишайник кордицепс**. Когда под водой уже не хватает воздуха, съешь его. Он восстановит часть запаса воздуха.",
+      "",
+      "Попробуй там, где легко подняться на поверхность. Одного лишайника хватит только на короткую передышку.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          108,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_lichen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Съешь лишайник кордицепс",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/edible_air"
+      ]
+    }
+  },
+  "rewards": {}
+}

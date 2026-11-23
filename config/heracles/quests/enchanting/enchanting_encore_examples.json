@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Gear with Character\"}",
+    "subtitle": "{\"text\": \"Enchantments for finding, lighting and shooting\"}",
+    "description": [
+      "A good enchantment can come in handy on your very next trip.",
+      "",
+      "- **Seeker** on a helmet highlights dropped items. The enchantment level determines the range.",
+      "- **Illumination** on a helmet lights the way when there is nothing overhead.",
+      "- **Cherry Leaves Arrow Trail** on a bow or crossbow leaves cherry leaf particles behind a flying arrow.",
+      "",
+      "Encore enchantments can appear among the altar's options or on books you find. Pick an effect for gear you already use.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          270,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_apply"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Choose an Encore enchantment to try",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

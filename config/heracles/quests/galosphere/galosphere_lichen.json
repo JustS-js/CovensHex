@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lichen_moss",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Light under Foot\"}",
+    "subtitle": "{\"text\": \"Lichen moss responds to footsteps\"}",
+    "description": [
+      "In a Lichen Cave, try walking across **lichen moss**. It lights up under your feet and fades shortly afterwards.",
+      "",
+      "It is a handy way to see where a trail leads. Keep torches for places where you want the light to last.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          54,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Walk over lichen moss",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/light_the_way"
+      ]
+    }
+  },
+  "rewards": {}
+}

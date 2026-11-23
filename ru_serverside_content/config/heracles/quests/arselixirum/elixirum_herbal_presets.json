@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanted:garlic",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Знакомые травы\"}",
+    "subtitle": "{\"text\": \"Рецепт можно начать с того, что растёт рядом\"}",
+    "description": [
+      "Если варка вслепую быстро расходует запасы, начни с трав Enchanted. **В сборке** эти растения всегда содержат одни и те же эссенции.",
+      "",
+      "- Чеснок даёт регенерацию и сопротивление.",
+      "- Водяной артишок даёт подводное дыхание и защиту от утопления.",
+      "- В цветке белладонны есть и невидимость, и отравление.",
+      "",
+      "Это свойства ингредиентов. Сила и длительность готового эликсира зависят от всей смеси.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          108,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_cauldron"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Выбрать траву для котла",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

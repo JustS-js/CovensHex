@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanting_overhauled:enchanted_tome",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сохранить любимые чары\"}",
+    "subtitle": "{\"text\": \"Улучшение и перенос работают на алтаре\"}",
+    "description": [
+      "Если на кирке уже есть полезные чары, открой «Улучшение». **В сборке** обычный предел многоуровневых чар — III. В фолиантах иногда встречаются чары выше обычного предела.",
+      "",
+      "Для «Переноса» положи зачарованную книгу или фолиант в отдельный слот источника и проверь совместимость с предметом. После переноса зачарованная книга становится обычной, а фолиант сохраняется. Наковальня пригодится для ремонта, перенос делай у алтаря.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_apply"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Разобраться в улучшении и переносе",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

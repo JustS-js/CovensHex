@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:mole_burrow",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Forgotten Ruins\"}",
+    "subtitle": "{\"text\": \"Below ground, someone has been here before\"}",
+    "description": [
+      "If plain stone gives way to masonry, take a look around. You can come across **Forgotten Ruins** underground. Bring a light so you do not miss the passages.",
+      "",
+      "The quest records the visit. Look out for a mole burrow among the blocks. It will come in handy for the next quest.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          54,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Visit the Forgotten Ruins",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/find_forgotten_ruins"
+      ]
+    }
+  },
+  "rewards": {}
+}

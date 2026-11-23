@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:glass_cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Cauldron You Can See Through\"}",
+    "subtitle": "{\"text\": \"Set the glass over a fire\"}",
+    "description": [
+      "For your first batch, make a glass cauldron with **five black stained glass blocks and two iron ingots**. An ordinary cauldron cannot brew elixirs.",
+      "",
+      "Place the glass cauldron directly over a lit campfire or a magma block. Fill it with a bucket of water and wait for a full boil. Keep a few empty glass bottles nearby.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "elixirum:glass_cauldron",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

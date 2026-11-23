@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:carrot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Огородник\"}",
+    "subtitle": "{\"text\": \"Грядки для собственной кухни\"}",
+    "description": [
+      "Даже небольшая грядка сэкономит походы за овощами. Оставь место для воды и света, а рядом выдели уголок под компост.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Выбери место для грядок",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:carrot",
+          "count": 1
+        }
+      },
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {}
+}

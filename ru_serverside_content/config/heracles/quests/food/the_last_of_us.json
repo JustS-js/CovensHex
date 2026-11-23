@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:brown_mushroom_colony",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Последний из нас\"}",
+    "subtitle": "{\"text\": \"Грибная колония\"}",
+    "description": [
+      "Посади красный или коричневый гриб на плодородной почве. Со временем он разрастётся в колонию. Для задачи подойдёт любая такая колония, когда её подберёшь.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "gardener"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи любую грибную колонию",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/get_mushroom_colony"
+      ]
+    }
+  },
+  "rewards": {}
+}

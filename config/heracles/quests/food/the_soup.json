@@ -1,0 +1,84 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:cooking_pot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Soup From an Axe\"}",
+    "subtitle": "{\"text\": \"Your first bowl of soup\"}",
+    "description": [
+      "Craft a cooking pot from five iron ingots, two bricks, a water bucket and a wooden shovel. Place it above a heat source. Add the ingredients for your chosen soup and have a bowl ready for a serving.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "home_kitchen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Place a cooking pot",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/place_cooking_pot"
+      ]
+    },
+    "t2": {
+      "title": "Make one soup",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:vegetable_soup",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "farmersdelight:vegetable_soup",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "farmersdelight:chicken_soup",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "farmersdelight:onion_soup",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "farmersdelight:pumpkin_soup",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

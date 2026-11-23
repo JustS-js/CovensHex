@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:witch_totem_of_undying",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Brew for the Worst\"}",
+    "subtitle": "{\"text\": \"Make your own witch totem\"}",
+    "description": [
+      "If you have a spare totem of undying, craft it together with **one drinkable elixir**. The witch totem stores the effects of the dose you chose.",
+      "",
+      "Hold it in either hand as you would an ordinary totem. Check the elixir first. When the totem goes off, it can apply effects you would rather have left in the cauldron.",
+      ""
+    ],
+    "groups": {
+      "Ars Elixirum": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_first_brew"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "elixirum:witch_totem_of_undying",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

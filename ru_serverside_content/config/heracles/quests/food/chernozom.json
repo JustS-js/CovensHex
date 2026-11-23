@@ -1,0 +1,81 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:organic_compost",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Чернозём\"}",
+    "subtitle": "{\"text\": \"От компоста к плодородной почве\"}",
+    "description": [
+      "У органического компоста два рецепта: с гнилой плотью или древесной корой. Достаточно любого. Поставь компост на улице и дождись, пока он превратится в плодородную почву, затем подбери её.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "gardener"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Сделай компост любым способом",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:organic_compost",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "title": "Скрафти компост",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "farmersdelight:organic_compost",
+              "count": 1
+            }
+          },
+          "type": "heracles:recipe",
+          "recipes": [
+            "farmersdelight:organic_compost_from_rotten_flesh",
+            "farmersdelight:organic_compost_from_tree_bark"
+          ]
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "farmersdelight:organic_compost",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t2": {
+      "title": "Получи плодородную почву",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/get_rich_soil"
+      ]
+    }
+  },
+  "rewards": {}
+}

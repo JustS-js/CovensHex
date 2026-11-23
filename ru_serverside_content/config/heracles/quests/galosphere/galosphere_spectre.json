@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:bottle_of_spectre",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Спектр в пузырьке\"}",
+    "subtitle": "{\"text\": \"Подойди с пустым пузырьком в руке\"}",
+    "description": [
+      "Если в лишайниковой пещере мелькнуло что-то живое, присмотрись. **Спектра** можно поймать. Подойди к нему с пустым пузырьком и нажми ПКМ по существу.",
+      "",
+      "Пойманного спектра можно унести с собой и выпустить. Для следующего опыта пригодятся осколок аллюрита и подзорная труба.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_lichen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Поймай спектра в пузырёк",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/watchfly"
+      ]
+    }
+  },
+  "rewards": {}
+}

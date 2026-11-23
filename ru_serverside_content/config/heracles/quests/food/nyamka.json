@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:sweet_berry_jam",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Та самая сладость!\"}",
+    "subtitle": "{\"text\": \"Варенье в кухонном котле\"}",
+    "description": [
+      "Для бутылочки варенья положи в кухонный котёл три ягоды и сахар. Приготовь стеклянную бутылочку. **В этой сборке** подойдут сладкие ягоды и ягоды рябины. Их можно смешивать.",
+      ""
+    ],
+    "groups": {
+      "Потрясающий мир ЕДЫ": {
+        "position": [
+          -54,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_soup"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "brewinandchewin:sweet_berry_jam",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

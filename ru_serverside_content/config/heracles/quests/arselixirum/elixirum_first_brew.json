@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:elixir",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Первый пузырёк\"}",
+    "subtitle": "{\"text\": \"Закинь ингредиенты по одному\"}",
+    "description": [
+      "Добавляй ингредиенты в кипящую воду по одному, затем зачерпни эликсир пустым пузырьком. Из одной удачной варки можно набрать до трёх пузырьков. Неудачную смесь вычерпай пустым ведром.",
+      "",
+      "В котёл помещается до **девяти разных ингредиентов**. Второй такой же ничего не добавит. Перед тем как пить, загляни в подсказку эликсира. Даже удачный по цвету настой может дать неприятный эффект.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_cauldron"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Получи эликсир",
+      "type": "heracles:item",
+      "item": "elixirum:elixir",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

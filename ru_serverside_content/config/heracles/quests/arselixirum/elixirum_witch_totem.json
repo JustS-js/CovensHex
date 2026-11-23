@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:witch_totem_of_undying",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Настой на крайний случай\"}",
+    "subtitle": "{\"text\": \"Приготовь свой ведьмин тотем\"}",
+    "description": [
+      "Если у тебя есть запасной тотем бессмертия, попробуй соединить его на верстаке с **одним питьевым эликсиром**. Ведьмин тотем запоминает эффекты выбранной порции.",
+      "",
+      "Держи его в руке, как обычный тотем. Сначала проверь состав эликсира. В трудный момент сработают и те эффекты, которые ты предпочёл бы оставить в котле.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "elixirum_first_brew"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "elixirum:witch_totem_of_undying",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

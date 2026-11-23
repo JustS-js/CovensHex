@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lumiere_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Caves Worth Remembering\"}",
+    "subtitle": "{\"text\": \"Three reasons to pack extra torches\"}",
+    "description": [
+      "Some places underground are easy to recognise by their walls alone. Look for clusters in **Crystal Canyons**, moss in **Lichen Caves**, and coloured layers and crystals in **Pink Salt Caves**.",
+      "",
+      "Start with whichever cave you find first. The crystals can become lamps, moss can leave a trail of light, and structures are worth looking out for in the salt caves.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

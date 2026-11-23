@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:wet_sponge",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Set the Altar's Theme\"}",
+    "subtitle": "{\"text\": \"Surrounding blocks influence the available enchantments\"}",
+    "description": [
+      "Sometimes the enchantment you want is missing even on the right item. Some enchantments depend on an altar **theme**. Blocks in the same positions as bookshelves provide power for those themes.",
+      "",
+      "For example, a sponge contributes to the marine theme, and a wet sponge provides twice as much power. Try setting up the altar with that theme before your next underwater trip.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          270,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_apply"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Review the altar themes",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

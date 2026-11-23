@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanting_overhauled:deactivated_enchanting_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Build an Altar\"}",
+    "subtitle": "{\"text\": \"Obsidian, amethyst and red carpet\"}",
+    "description": [
+      "You can prepare the altar while looking for a tome. It takes **four obsidian, two amethyst shards and a red carpet**.",
+      "",
+      "Set it somewhere you can easily bring lapis and gear. Leave a little space around it for blocks that contribute enchanting power.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          54,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Build or activate an altar",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "enchanting_overhauled:deactivated_enchanting_table",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "enchanting_overhauled:deactivated_enchanting_table",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:advancement",
+          "advancements": [
+            "enchanting_overhauled:story/activate_altar"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

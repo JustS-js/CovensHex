@@ -1,24 +1,54 @@
 {
-  "Scriptor Magicae": {
+  "Словотворение": {
     "icon": "scriptor:tome_tier1",
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100
   },
-  "Enchanted": {
+  "Ведьмовство": {
     "icon": "enchanted:mandrake_root",
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100
   },
-  "Sophisticated": {
+  "Хранилище": {
     "icon": "sophisticatedbackpacks:backpack",
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100
   },
-  "Trickster": {
+  "Трюкачество": {
     "icon": "trickster:wand",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Алхимия": {
+    "icon": "elixirum:glass_cauldron",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Зачарования": {
+    "icon": "enchanting_overhauled:deactivated_enchanting_table",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Подземелья": {
+    "icon": "galosphere:lumiere_shard",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Побрякушки": {
+    "icon": "lost-trinkets-accessory-compat:trinket_pouch",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Потрясающий мир ЕДЫ": {
+    "icon": "farmersdelight:cabbage_crate",
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100

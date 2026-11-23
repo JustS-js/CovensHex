@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "losttrinkets:horseshoe",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Make Room for a Trinket\"}",
+    "subtitle": "{\"text\": \"A trinket in your bag has no effect\"}",
+    "description": [
+      "When you find your first trinket, open **Accessories** from your inventory and put it in a fitting slot. The slot depends on the item. A ring, for example, usually goes in a ring slot.",
+      "",
+      "**In this pack**, the add-on enables the effect while the trinket is equipped through Accessories. There is no need to use the old Lost Trinkets screen or spend experience on separate slots. If the right slot is occupied, decide which effect is more useful for your next trip.",
+      ""
+    ],
+    "groups": {
+      "Lost Trinkets": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "lost_trinkets_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Find where to equip a trinket",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

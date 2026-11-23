@@ -1,0 +1,171 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "moredelight:egg_with_bacon_sandwich",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Top Gourmet\"}",
+    "subtitle": "{\"text\": \"A More Delight menu\"}",
+    "description": [
+      "More Delight gives familiar meals a few new twists. Pick a sandwich or burger, a hot dish and a sweet toast.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -216,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "gourment"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Choose one sandwich or burger",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "moredelight:egg_with_bacon_sandwich",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "moredelight:egg_with_bacon_sandwich",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "moredelight:tomato_sandwich",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "moredelight:steak_sandwich",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "moredelight:simple_hamburger",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "moredelight:loaded_hamburger",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t2": {
+      "title": "Choose one hot dish",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "moredelight:creamy_pasta_with_chicken_cuts",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "moredelight:creamy_pasta_with_chicken_cuts",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "moredelight:cooked_rice_with_beef",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "moredelight:diced_potatoes_with_porkchop",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "moredelight:mashed_potatoes",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a5": {
+          "type": "heracles:item",
+          "item": "moredelight:carrot_soup",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a6": {
+          "type": "heracles:item",
+          "item": "moredelight:omelette",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t3": {
+      "title": "Choose one sweet toast",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "moredelight:toast_with_honey",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "moredelight:toast_with_honey",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "moredelight:toast_with_sweet_berries",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "moredelight:toast_with_glow_berries",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "moredelight:toast_with_chocolate",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

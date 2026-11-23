@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:wet_sponge",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Алтарь меняет тему\"}",
+    "subtitle": "{\"text\": \"Окружение влияет на доступные чары\"}",
+    "description": [
+      "Иногда нужных чар в списке нет даже на подходящем предмете. Некоторые чары зависят от **темы** алтаря. Темы подпитываются блоками по краям, на тех же позициях, где ставят книжные полки.",
+      "",
+      "Например, для морской темы подходит губка, а мокрая даёт вдвое больше силы. Если хочешь подобрать чары для подводного похода, попробуй обустроить алтарь под эту тему.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          270,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_apply"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Разобраться в темах алтаря",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

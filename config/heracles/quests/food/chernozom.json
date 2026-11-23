@@ -1,0 +1,81 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:organic_compost",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Rich Soil\"}",
+    "subtitle": "{\"text\": \"Turn compost into rich soil\"}",
+    "description": [
+      "Organic compost has two recipes, one with rotten flesh and one with tree bark. Either works. Place it outdoors, let it turn into rich soil, then pick the soil up.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          108,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "gardener"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Make compost either way",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:organic_compost",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "title": "Craft compost",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "farmersdelight:organic_compost",
+              "count": 1
+            }
+          },
+          "type": "heracles:recipe",
+          "recipes": [
+            "farmersdelight:organic_compost_from_rotten_flesh",
+            "farmersdelight:organic_compost_from_tree_bark"
+          ]
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "farmersdelight:organic_compost",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t2": {
+      "title": "Obtain rich soil",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/get_rich_soil"
+      ]
+    }
+  },
+  "rewards": {}
+}

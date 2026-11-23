@@ -22,5 +22,35 @@
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100
+  },
+  "Ars Elixirum": {
+    "icon": "elixirum:glass_cauldron",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Enchanting": {
+    "icon": "enchanting_overhauled:deactivated_enchanting_table",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Galosphere": {
+    "icon": "galosphere:lumiere_shard",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Lost Trinkets": {
+    "icon": "lost-trinkets-accessory-compat:trinket_pouch",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Food": {
+    "icon": "farmersdelight:cabbage_crate",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
   }
 }

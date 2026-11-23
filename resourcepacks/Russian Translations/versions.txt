@@ -15,3 +15,4 @@ Trickster 2.0.0-beta.57
 Trickster Math Tricks 1.1.1
 Trickster Radial Hat Menu 1.1.1
 Eternal Nether 21.1.3
+Heracles 2.0.3

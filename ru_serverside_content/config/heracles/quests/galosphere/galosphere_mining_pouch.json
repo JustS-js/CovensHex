@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:mining_pouch",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Заказ из кротовьей норы\"}",
+    "subtitle": "{\"text\": \"Список покупок на подземный лад\"}",
+    "description": [
+      "Нажми **ПКМ пустой рукой по кротовьей норе**, чтобы получить мешок добытчика. В подсказке мешка указан список материалов и их количество.",
+      "",
+      "Собери материалы. В инвентаре возьми нужный предмет курсором и нажми **ЛКМ по мешку**. Когда список опустеет, применяй заполненный мешок на кротовьей норе.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          108,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_ruins"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Отдай заполненный мешок в кротовью нору",
+      "type": "heracles:advancement",
+      "advancements": [
+        "galosphere:adventure/questful"
+      ]
+    }
+  },
+  "rewards": {}
+}

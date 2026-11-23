@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "elixirum:glass_cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Алхимия на пробу\"}",
+    "subtitle": "{\"text\": \"Знакомые травы, незнакомые эффекты\"}",
+    "description": [
+      "Если в подземелье пригодилось бы ночное зрение, присмотрись к тому, что уже лежит в сундуке с припасами. В самых обычных предметах могут скрываться **эссенции**. Из них в стеклянном котле варят эликсиры.",
+      "",
+      "Большинство свойств ингредиентов зависит от мира. Если соседний ковен выяснил, из чего получается нужный эффект, его рецепт пригодится и тебе. Обычные зелья всё ещё встречаются в добыче, а варочная стойка теперь помогает изучать ингредиенты. Для первых опытов хватит котла и костра.",
+      ""
+    ],
+    "groups": {
+      "Алхимия": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

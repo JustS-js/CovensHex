@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Enchanting Starts with a Find\"}",
+    "subtitle": "{\"text\": \"The old table has a replacement\"}",
+    "description": [
+      "If you are ready to enchant your first pickaxe, start with a trip. This pack uses an **Enchanting Altar** in place of the familiar table. To get it working, find an **Enchanted Tome**.",
+      "",
+      "The altar can apply new enchantments, upgrade existing ones or transfer an enchantment from a book. Enchantments Encore adds effects that give familiar gear new uses.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

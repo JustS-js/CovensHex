@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:beer",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Beer-o-saur\"}",
+    "subtitle": "{\"text\": \"Your first keg drink\"}",
+    "description": [
+      "For beer, add a bucket of water, wheat, wheat seeds and a brown mushroom to the keg. Beer needs a moderate temperature. If the keg is too hot, remove some heat sources. When fermentation is done, pour a serving into a tankard. Another fermented drink counts too.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -270,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "hot_or_cold"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain any fermented drink",
+      "type": "heracles:advancement",
+      "advancements": [
+        "brewinandchewin:main/brew_drink"
+      ]
+    }
+  },
+  "rewards": {}
+}

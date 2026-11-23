@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:sweet_berry_jam",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"That Sweet Treat!\"}",
+    "subtitle": "{\"text\": \"Jam in the cooking pot\"}",
+    "description": [
+      "Add three berries and sugar to the cooking pot for a batch of jam. Have a glass bottle ready. **In this pack**, sweet berries and rowan berries both work and can be mixed.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -54,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_soup"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "brewinandchewin:sweet_berry_jam",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

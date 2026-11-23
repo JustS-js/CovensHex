@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:stove",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Did I Turn Off the Stove?\"}",
+    "subtitle": "{\"text\": \"Cooking directly on the stove\"}",
+    "description": [
+      "Craft a stove from three iron ingots, four brick blocks and a campfire. Place the stove, then right-click it with an egg or raw meat.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -216,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "home_kitchen"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "farmersdelight:stove",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "title": "Right-click a placed stove",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:stove",
+          "count": 1
+        }
+      },
+      "type": "heracles:block_interaction",
+      "block": "farmersdelight:stove"
+    }
+  },
+  "rewards": {}
+}

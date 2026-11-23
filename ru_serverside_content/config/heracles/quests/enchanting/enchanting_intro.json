@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Чары начинаются с находки\"}",
+    "subtitle": "{\"text\": \"У обычного стола появилась замена\"}",
+    "description": [
+      "Если хочется зачаровать первую кирку, начни с путешествия. В этой сборке вместо привычного стола нужен **алтарь зачарования**. Чтобы он заработал, найди **зачарованный фолиант**.",
+      "",
+      "На алтаре можно наложить новые чары, улучшить имеющиеся или перенести чары из книги. А Enchantments Encore добавляет эффекты, с которыми привычное снаряжение можно использовать по-новому.",
+      ""
+    ],
+    "groups": {
+      "Зачарования": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

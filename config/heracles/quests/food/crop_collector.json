@@ -1,0 +1,109 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:cabbage",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Vegetable Collector\"}",
+    "subtitle": "{\"text\": \"Two crops for your garden\"}",
+    "description": [
+      "Start with one familiar root crop and one Farmer’s Delight crop. Wild plants can supply seeds, and the harvest will come in handy in the kitchen.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          108,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "gardener"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Choose one root crop",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:carrot",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "minecraft:carrot",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "minecraft:potato",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "minecraft:beetroot",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    },
+    "t2": {
+      "title": "Choose one Farmer’s Delight crop",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:cabbage",
+          "count": 1
+        }
+      },
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "a1": {
+          "type": "heracles:item",
+          "item": "farmersdelight:cabbage",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a2": {
+          "type": "heracles:item",
+          "item": "farmersdelight:onion",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a3": {
+          "type": "heracles:item",
+          "item": "farmersdelight:tomato",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "a4": {
+          "type": "heracles:item",
+          "item": "farmersdelight:rice",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

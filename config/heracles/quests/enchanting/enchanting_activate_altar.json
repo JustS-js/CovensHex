@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanting_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Wake the Altar\"}",
+    "subtitle": "{\"text\": \"Bring the right book\"}",
+    "description": [
+      "Hold an Enchanted Tome and **right-click the inactive altar**. Once it wakes up, you can open the enchanting interface.",
+      "",
+      "Use an Enchanted Tome on the inactive altar. Trying an ordinary book or an enchanted book can make the altar explode.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_craft_altar",
+    "enchanting_find_tome"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Activate an Enchanting Altar",
+      "type": "heracles:advancement",
+      "advancements": [
+        "enchanting_overhauled:story/activate_altar"
+      ]
+    }
+  },
+  "rewards": {}
+}

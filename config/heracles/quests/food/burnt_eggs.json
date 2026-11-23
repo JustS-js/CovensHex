@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:skillet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Burnt Eggs\"}",
+    "subtitle": "{\"text\": \"A skillet and your first breakfast\"}",
+    "description": [
+      "Craft a skillet from four iron ingots and one brick. Place it above a heat source, such as a lit stove. Right-click the skillet with an egg, wait for it to cook, and pick up the fried egg.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "home_kitchen"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Place a skillet",
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/place_skillet"
+      ]
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "farmersdelight:fried_egg",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

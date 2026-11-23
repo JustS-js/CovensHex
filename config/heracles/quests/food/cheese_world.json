@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brewinandchewin:keg",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Dionysus’s Paradise\"}",
+    "subtitle": "{\"text\": \"Your first keg\"}",
+    "description": [
+      "Craft a keg from four iron ingots, four planks and a honeycomb. Place it where there is room for heat or cold sources nearby.",
+      ""
+    ],
+    "groups": {
+      "Food": {
+        "position": [
+          -378,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Place a keg",
+      "type": "heracles:advancement",
+      "advancements": [
+        "brewinandchewin:main/place_keg"
+      ]
+    }
+  },
+  "rewards": {}
+}

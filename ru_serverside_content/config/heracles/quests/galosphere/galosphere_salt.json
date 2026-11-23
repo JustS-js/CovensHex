@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:pink_salt_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Розовые кристаллы\"}",
+    "subtitle": "{\"text\": \"Присмотрись к стенам соляной пещеры\"}",
+    "description": [
+      "Там, где стены розовые, поищи выросшие **кластеры розовой соли**. Кирка без «Шёлкового касания» даст осколки. Если нужен целый кластер для лампы, используй «Шёлковое касание».",
+      "",
+      "Сохрани немного соли на потом. Соляная пещера может привести к святилищу.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          54,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:pink_salt_shard",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

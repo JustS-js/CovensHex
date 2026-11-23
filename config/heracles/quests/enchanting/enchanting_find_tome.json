@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "enchanting_overhauled:enchanted_tome",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Tome among the Ruins\"}",
+    "subtitle": "{\"text\": \"Check the chests in an old library\"}",
+    "description": [
+      "Keep an eye out for **library ruins** on your travels. Their chests can hold Enchanted Tomes. Those are books from Enchanting Overhauled, separate from Scriptor's spell tomes.",
+      "",
+      "Read the tome's tooltip when you find one. If it holds an enchantment you want, you can use it as a transfer source at an active altar.",
+      ""
+    ],
+    "groups": {
+      "Enchanting": {
+        "position": [
+          54,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "enchanting_intro"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Obtain an Enchanted Tome",
+      "type": "heracles:advancement",
+      "advancements": [
+        "enchanting_overhauled:story/find_tome"
+      ]
+    }
+  },
+  "rewards": {}
+}
