@@ -2,6 +2,14 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.1.5] — 2026-12-03
+
+### Changed
+- Coven's Hex Patcher was updated to 1.1.5.
+
+### Fixed
+- **Surveyor:** crash on player death from enchanted renamed item.
+
 ## [3.1.4] — 2026-11-21
 
 ### Added
