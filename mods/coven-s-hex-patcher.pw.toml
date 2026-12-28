@@ -1,8 +1,8 @@
 name = "Coven's Hex Patcher"
-filename = "covenshexpatcher-1.2.1.jar"
+filename = "covenshexpatcher-1.2.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/JustS-js/CovensHexPatcher/releases/download/v1.2.1/covenshexpatcher-1.2.1.jar"
+url = "https://github.com/JustS-js/CovensHexPatcher/releases/download/v1.2.2/covenshexpatcher-1.2.2.jar"
 hash-format = "sha256"
-hash = "6ac16191a2b6430a46ae45ffd1c32d854fb5bf6c55b822af2ab40b1f468639a3"
+hash = "a3b934fdc711a476cec36f9435134012cd03c43f0422318253de0975a9f06ed0"
