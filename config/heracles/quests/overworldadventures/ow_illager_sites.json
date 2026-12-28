@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:map",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Following the Raiders\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The mod provides sorcerer and firecaller huts, illusioner towers, a fort and a labyrinth. Mark discovered buildings and inspect them from outside before entering. Firecallers can be found in badlands.",
+      "",
+      "**In this pack**, sorcerer huts and illusioner towers can hold Scriptor tomes, and selected chests hold trinkets. Clear backpack space before entering.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illagers"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

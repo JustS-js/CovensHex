@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Longer Weapon\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Vanilla Backport spears offer reach and charge attacks that benefit from movement. Craft an available variant through JEI and test both a normal attack and a charge in an open area.",
+      "",
+      "Mounted combat depends on speed and direction. Leave turning room and keep charges away from companions and cliff edges.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          270,
+          432
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_nautilus"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

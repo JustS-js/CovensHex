@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Hallowed Materials\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Consecration also affects building materials. Try small samples of ordinary logs, leaves, stone and iron ingots in Hallow water. Iron produces Hallowed Ingots for late crafting.",
+      "",
+      "For home experiments, add Starlight Soot to a water cauldron. Single samples make it easier to follow each conversion and build an altar supply.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          378,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_shimmer"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

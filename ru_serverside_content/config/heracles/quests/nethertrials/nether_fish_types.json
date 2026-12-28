@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:searing_cod",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Кого ждать на крючке\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Лавовые рыбы встречаются в разных местах: меняй биом и глубину, если попадается один и тот же улов. В моде есть огненная треска, ифриторыба, скелеторыба, визер-скелеторыба, светорыба, рыба-глаз, лавобрюх, магмакубовая рыба, обсидианорыба, крепостной группер и высасыватель душ.",
+      "",
+      "Заведённую коллекцию удобно разложить по отдельным ящикам. Рядом с крепостями и в долинах душ ищи местные виды; для редкой рыбы пригодится несколько рыболовных точек.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          108,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fishing"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

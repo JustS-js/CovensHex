@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:phantom_membrane",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Remember to Sleep\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity adds threats before the End journey too, including unusually large phantoms. If night attacks interrupt travel, arrange accessible beds along the route.",
+      "",
+      "Membranes have crafting uses, including Altar of the Accursed recipes. Hunt from level ground with cover, then sleep to stop the ordinary nightly visits.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          54,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

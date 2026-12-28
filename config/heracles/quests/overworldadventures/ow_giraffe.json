@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:hay_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Above the Grass\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "A giraffe can grow into a riding companion. Begin with a baby and feed **apples, golden apples or hay bales** until taming hearts appear. Each feeding has a 1-in-3 taming chance. Then let it mature.",
+      "",
+      "The owner can mount an adult tame giraffe with an empty hand. Food also restores its health. Choose an open route for a long journey; the elevated seat gives a broad view.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_bear"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

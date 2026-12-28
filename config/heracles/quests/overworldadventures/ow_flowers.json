@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:flower_pot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Garden of Your Travels\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Plant the flowers you brought back and compare the woods in small wall samples. Nature’s Spirit provides planks, stairs, slabs, doors and fences; JEI shows the available shapes.",
+      "",
+      "**In this pack**, some Nature’s Spirit plants power the Enchanted altar and many plants yield mana to Trickster’s Drain Matter. See those chapters for details. Keep planting stock before using your entire supply.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          -432
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_nature"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

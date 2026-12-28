@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:lava_pufferfish",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Живой улов бывает опасен\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Лавобрюх раздувается рядом с угрозой, колет и накладывает иссушение. Крепостной группер — крупная защищённая рыба с сильной атакой. Для близкого наблюдения раздели аквариум перегородками.",
+      "",
+      "При плавании в лавовом озере следи не только за огнестойкостью, но и за существами рядом. Сначала осмотри место через стекло или с берега с видением в лаве.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          108,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_types"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

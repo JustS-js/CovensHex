@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:golden_lichen_cordyceps",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Air in Reserve\"}",
+    "subtitle": "{\"text\": \"Golden Lichen Cordyceps\"}",
+    "description": [
+      "Ordinary cordyceps helps when air runs low. Eat the **golden** version in advance: with nearly full breath, it grants an additional golden air reserve. When air is already low, it also restores part of the ordinary supply.",
+      "",
+      "Check JEI for its gold recipe. The extra air runs out too. Test how long it lasts in shallow water.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          162,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_edible_air"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:golden_lichen_cordyceps",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Особые приёмы оружия\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Именное оружие Stellarity имеет действия, которые стоит проверить отдельно. Хорусный кинжал при приседании перемещает к ближайшему противнику и ускоряет владельца. Медный электрощит даёт рывок; его заряды восстанавливаются, а попадание рывком по противникам сокращает ожидание.",
+      "",
+      "У Dragonblade есть мощный удар с отбрасыванием; столкновение цели со стеной важно для его действия. Изучай подсказку конкретной находки и тренируйся на просторной площадке, прежде чем пользоваться перемещением над пустотой.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          432,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_carrot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Food with a Lasting Effect\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Some consecrated foods grant lasting upgrades. Experiment with golden carrots, beetroot, sweet berries, chorus fruit, rabbit stew, poisonous potatoes and enchanted golden apples.",
+      "",
+      "Results have different properties, including luck, damage, attack speed, movement speed, armour or special restoration. Read the resulting item’s tooltip before eating. Repeating one food does not replace finding the other upgrades.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          324,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_shimmer"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:exploration/shimmer/ambrosia"
+      ]
+    }
+  },
+  "rewards": {}
+}

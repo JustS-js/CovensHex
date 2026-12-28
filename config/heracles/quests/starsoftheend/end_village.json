@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Residents amid the Void\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "End villages provide a place to restock and examine local trades. Clerics can exchange enderite shards for blaze rods.",
+      "",
+      "Search camps, fishing huts, ruins and ships too. Inspect named loot carefully: some Stellarity items look like familiar vanilla objects but have their own names and abilities.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          162,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:exploration/find_end_village"
+      ]
+    }
+  },
+  "rewards": {}
+}

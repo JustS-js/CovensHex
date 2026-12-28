@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Как читается круг\"}",
+    "subtitle": "{\"text\": \"Входы, вычисление и результат\"}",
+    "description": [
+      "Заклинание — дерево кругов. Вложенные круги передают результаты родительскому: сначала вычисляются самые глубокие ветки, затем те, что их используют.",
+      "",
+      "Одни глифы дают значения, другие преобразуют их, третьи действуют на мир. В книге у каждого трюка указаны входы и выход. Если ошибка говорит о неверном типе, проверь, что пришло из дочерних кругов: сущность, позиция и число — разные вещи.",
+      "",
+      "Начни с главы «Первое заклинание» и разбери её пример по кругам. Не нужно сразу запоминать весь справочник.",
+      ""
+    ],
+    "groups": {
+      "Трюкачество": {
+        "position": [
+          216,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_scroll"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

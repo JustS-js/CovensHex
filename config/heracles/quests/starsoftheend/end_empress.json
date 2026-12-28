@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:glowstone_dust",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Starlight Soot at the Altar\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The **Altar of the Sacred** summons the Empress of Light. Sacrifice Starlight Soot only after preparing an arena, with room to move and healing supplies.",
+      "",
+      "There is a special daytime Overworld encounter intended for prepared players. Learn the ordinary fight first and keep its drops for crafting. **In this pack**, victory also contributes trinket loot.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          378,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_divine_food"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:eol/summon_empress"
+      ]
+    }
+  },
+  "rewards": {}
+}

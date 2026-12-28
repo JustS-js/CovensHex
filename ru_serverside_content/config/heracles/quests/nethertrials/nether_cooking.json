@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bowl",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Горячий улов на столе\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "У Nether Depths Upgrade есть нарезка рыбы, приготовленные кусочки, роллы, блюда на гриле и похлёбки для Farmer’s Delight. Начни с одного рецепта JEI и подготовь нож, доску и нужную кухонную станцию.",
+      "",
+      "Разные виды рыбы дают разные эффекты в блюдах. Перед походом проверь описание результата: среди эффектов есть огнестойкость, сопротивление, ускорение и видение в лаве. Сырые колючие экземпляры пробовать без проверки не стоит.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          270,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_soulsucker"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

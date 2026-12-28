@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:chorus_flower",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Растения и припасы\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Хорус можно выращивать за пределами Края; собственное достижение Stellarity предлагает посадить цветок во всех измерениях. Плоды перерабатываются в еду и ряд привычных материалов — открой применения в JEI.",
+      "",
+      "У сумеречных ягод отдельные взаимодействия: их можно съесть, посадить и дать лисе. Прежде чем пробовать неизвестную еду в походе, проверь её описание и оставь запас безопасной пищи.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          216,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_anchor"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

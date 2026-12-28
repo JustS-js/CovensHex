@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crafting_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Home after the Journey\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "[Let’s Do] Furniture provides pieces for kitchens, bedrooms, living rooms and workshops. Start with a table, seat and small storage area. Search the mod name in JEI to browse the options.",
+      "",
+      "Check each piece’s functions: some store items or support interaction, while others decorate. Match Nature’s Spirit wood to the room and leave walking space.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          594
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

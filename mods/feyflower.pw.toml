@@ -1,0 +1,13 @@
+name = "Feyflower"
+filename = "feyflower-1.0.0-alpha.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4Sfpfe0L/versions/fb2ndKqF/feyflower-1.0.0-alpha.20.jar"
+hash-format = "sha512"
+hash = "5af69f5c7262c4e5ef9b911b9df633516f0cd6031c9a289d7ca00732c492834243a695833f7f79fa657273838f0f788da5f0f74b5b866d9e8e4dbc32bcb1c563"
+
+[update]
+[update.modrinth]
+mod-id = "4Sfpfe0L"
+version = "fb2ndKqF"

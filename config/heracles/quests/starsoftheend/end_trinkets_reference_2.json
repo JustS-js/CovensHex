@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Finds with Special Properties 2\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "These finds help with searching, movement and loot:",
+      "- **Soaring Insignia** allows hovering and flight with limited mobility. Hold sneak and look up or down to change height.",
+      "- **Living Flesh** improves recovery and movement after taking damage.",
+      "",
+      "Test flight over solid ground and learn the controls before going over the void.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          486,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_trinkets_reference_1"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

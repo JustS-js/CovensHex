@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Длинное оружие\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Копья Vanilla Backport позволяют атаковать на расстоянии и использовать разгон для сильного столкновения. Изготовь один из доступных вариантов через JEI и проверь обычную атаку и заряженное движение на открытой площадке.",
+      "",
+      "Для боя верхом важны скорость и направление. Оставляй место для разворота и не направляй рывок в соседей или к краю обрыва.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          270,
+          432
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_nautilus"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Cauldron Recipes 7\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "These combinations need a water cauldron supplied with Dragon’s Breath. Add ingredients individually, including repeated ingredients.",
+      "",
+      "- **Regeneraga**: Regeneraga + Starlight Soot (breath: 4).",
+      "- **Royal Jelly**: honey bottle + Starlight Soot + 2 × amethyst shard (breath: 5).",
+      "- **Royal Jelly**: Royal Jelly + Starlight Soot (breath: 3).",
+      "",
+      "The number in brackets is the breath cost. Clear ingredients from a different recipe before the next experiment.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          702,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_cauldron_recipes_6"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

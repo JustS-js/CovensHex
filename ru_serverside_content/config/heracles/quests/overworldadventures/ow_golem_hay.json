@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:hay_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сенной голем\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Сенной голем строится из снопа сена, деревянных заборов и вырезанной тыквы по схеме JEI. Он подходит для первых опытов с созданием големов. Пшеница восстанавливает ему здоровье.",
+      "",
+      "С голема можно снять тыкву ножницами. Держи загон свободным и посмотри, как он выбирает цели, прежде чем выпускать его к хозяйству.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golems"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

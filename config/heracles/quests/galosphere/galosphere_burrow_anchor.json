@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:burrow_anchor",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Shortcut Underground\"}",
+    "subtitle": "{\"text\": \"Burrow Anchors on sculk\"}",
+    "description": [
+      "Use **Burrow Anchors** to travel between nearby points. Place two anchors on a continuous path of sculk and leave room at the destination.",
+      "",
+      "Stand on an anchor and crouch: it searches the connected sculk for another anchor and teleports you there. For a first test, build a short straight line without branches.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          270,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_echo_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:burrow_anchor",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:block_comparator",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сравнить два блока\"}",
+    "subtitle": "{\"text\": \"Сравниватель для редстоун-схем\"}",
+    "description": [
+      "Обычный компаратор читает содержимое ёмкостей, а **сравниватель Galosphere** проверяет другое: совпадает ли тип блока с двух противоположных сторон.",
+      "",
+      "Если типы одинаковые, он выдаёт сигнал силой 15 в стороны. Состояния вроде поворота не сравниваются. Поставь два одинаковых блока по оси сравнения, затем замени один другим: так проще понять ориентацию прибора до включения его в схему.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          378,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_shadow"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:block_comparator",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

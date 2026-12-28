@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:purpur_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Город под защитой\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Города Края защищены особыми кристаллами. Найди и уничтожь их, чтобы полностью захватить город; кристаллы также дают добычу. Не стой вплотную при разрушении.",
+      "",
+      "Подготовь средство от падения и прикрытие от шалкеров. После снятия защиты осмотри комнаты и корабль. **В сборке** выбранные таблицы добычи дополнены побрякушками.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:end_city/conqueror"
+      ]
+    }
+  },
+  "rewards": {}
+}

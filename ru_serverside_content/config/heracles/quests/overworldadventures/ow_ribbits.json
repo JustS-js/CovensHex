@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lily_pad",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Соседи с болота\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Ищи в болотах деревню риббитов: домики среди грибов, больших кувшинок и болотной растительности. У жителей есть разные занятия — торговец, рыбак, садовник и колдун. Осмотри поселение днём и оставь его обитателям свободные проходы.",
+      "",
+      "В хижинах встречаются материалы и растения Ribbits. **В сборке** некоторые сундуки также содержат тома Scriptor и побрякушки.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          54,
+          -216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

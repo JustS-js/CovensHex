@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:chest",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Loot for Everyone\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Lootr gives supported structure containers **personal loot**: different players see their own contents in the same container. Check a chest even if a companion opened it first.",
+      "",
+      "This applies to loot containers supported by Lootr. Household chests remain shared storage. Search rooms carefully, including barrels and other containers.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_graves"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

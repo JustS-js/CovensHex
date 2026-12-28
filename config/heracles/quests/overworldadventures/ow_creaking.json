@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Night in the Pale Garden\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "A Creaking is linked to a **Creaking Heart** among pale oak logs. At night it moves when unwatched. Hitting the creature reveals particles connecting it to its heart; follow them into the logs.",
+      "",
+      "Destroying the heart ends the threat from that Creaking. If you want to collect the heart, prepare the appropriate tool first. Observation from a safe distance is enough for an initial visit.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_backport"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:slime_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Голем из слизи\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Слизневый голем имеет несколько размеров, от которых зависят здоровье и сила. После гибели большая форма распадается на меньшие. Для восстановления здоровья используются сгустки слизи.",
+      "",
+      "Приготовь ограждённую площадку: несколько маленьких големов требуют больше внимания, чем один большой. Схему создания проверь в JEI.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golems"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

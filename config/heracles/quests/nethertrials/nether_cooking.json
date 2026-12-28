@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bowl",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Hot Catch for Dinner\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Nether Depths Upgrade includes fish cuts, cooked slices, rolls, grilled dishes and stews for Farmer’s Delight. Pick one JEI recipe and prepare a knife, cutting board and the required kitchen station.",
+      "",
+      "Different fish provide different effects in meals. Check the result before packing for a trip: possible effects include fire resistance, resistance, speed and Lava Vision. Check raw spiny fish carefully before eating them.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          270,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_soulsucker"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

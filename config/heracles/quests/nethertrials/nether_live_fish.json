@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bucket",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Bring a Fish Home\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Use a lava bucket on a fish to obtain the corresponding creature bucket. Prepare a lava tank with reliable walls before releasing it.",
+      "",
+      "Separate species that need room or could endanger one another. Keep a few specimens in buckets to make moving and expanding the aquarium easier.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          324,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_aquarium"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

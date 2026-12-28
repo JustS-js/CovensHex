@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Находки с особыми свойствами 3\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для боя у Stellarity есть ещё несколько защитных находок:",
+      "- **Звёздный щит** вызывает падение звёзд после блокирования урона.",
+      "- **Герб Края** усиливает следующую атаку после отражения урона.",
+      "- **Глаз Дракона** усмиряет большинство существ Края и защищает от части отрицательных эффектов, пока находится в руке.",
+      "",
+      "Эти предметы имеют собственные условия действия. Проверь подсказку конкретной находки и её совместимость со своим основным оружием.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          540,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_trinkets_reference_2"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Stellarity Spellbooks 2\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The **Light** tome creates an area that reduces incoming damage and heals players inside. Before a group fight, choose a place everyone can reach for recovery.",
+      "",
+      "Test the radius and duration before the journey. Support works best when the group knows where the healing area is.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          378,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_spellbooks_reference_1"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

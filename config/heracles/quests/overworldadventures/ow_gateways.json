@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_pearl",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Road through Gateways\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Immersive Gateways** are paired gates that shorten long journeys. Their first use creates or links the destination, which may be far from the entrance.",
+      "",
+      "Bring supplies for the return and mark both ends on your map. The pack uses these gates for player travel. They can link a base to a useful forest or distant settlement.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

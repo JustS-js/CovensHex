@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "eternalnether:withered_bone_meal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Иссушенная костная мука\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Иссушенные кости можно переработать в **иссушенную костную муку**. При использовании на поддерживаемом растении она выполняет несколько попыток роста подряд. Подходит и для соответствующих водных растений.",
+      "",
+      "Начни с небольшой грядки и сравни результат. Часть добычи катакомб стоит откладывать для фермы, даже если строительных материалов уже достаточно.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_eternal_tools"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "eternalnether:withered_bone_meal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

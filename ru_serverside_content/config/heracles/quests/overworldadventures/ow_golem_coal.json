@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:coal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Маленький угольный боец\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Угольные големы изготавливаются как предметы и размещаются в мире; предмет можно метнуть. Огниво или огненный заряд поджигают голема, а применение пустой руки гасит.",
+      "",
+      "Уголь восстанавливает ему здоровье. Начни с одного и проследи за его поведением после броска. Такие небольшие помощники удобны для опытов, но их легко потерять в высокой траве.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golems"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

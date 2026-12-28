@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:painting",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Walls with a Story\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Artistry Live decorates a base with images. Craft a suitable display, open its interface and follow the prompts to add a picture. Upload availability depends on settings and permissions.",
+      "",
+      "Begin with a small image near the entrance. Match its size to the wall and check how it looks from normal viewing distance.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          162,
+          594
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_lights"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

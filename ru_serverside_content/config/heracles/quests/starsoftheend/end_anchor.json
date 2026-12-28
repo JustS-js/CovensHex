@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:respawn_anchor",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Точка возвращения\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В Stellarity **якорь возрождения работает в Крае**. Установи его на защищённой площадке, заряди светокамнем и задай точку возрождения. Рядом оставь сундук с запасной едой и инструментом.",
+      "",
+      "Для исследования пустоты особенно пригодятся тотемы и запас жемчуга. Могила YAGM после неудачного падения может быть труднодоступной: перед рискованным маршрутом разгрузи рюкзак.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          162,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:nether/charge_anchor_end"
+      ]
+    }
+  },
+  "rewards": {}
+}

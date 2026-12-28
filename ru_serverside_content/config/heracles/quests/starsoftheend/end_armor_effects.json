@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Для чего нужен комплект\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Выбирай комплект под способ боя:",
+      "- **святой** позволяет уклониться от атаки с отменой урона и отбрасывания;",
+      "- **шалкеровый** выпускает снаряды по нападающим и снижает урон, когда врагов много;",
+      "- **цветочный** отмечает поражённую стрелой цель цветком, который вскоре взрывается; позволяет прятаться среди высоких растений при приседании;",
+      "- **хорус-хранитель** усиливает последовательные атаки.",
+      "",
+      "Это свойства полного набора. У отдельных частей бывают дополнительные эффекты: шалкеровый нагрудник защищает от слабости, цветочный повышает скорость стрел.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          486,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor_recipes"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:lava_glass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Лаваквариум\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Лавовое стекло** позволяет наблюдать за лавой и её обитателями. Рецепт из обычного стекла, четырёх глаз и четырёх пластин группера даёт 32 блока. Сначала собери герметичную ёмкость, затем заполняй её лавой.",
+      "",
+      "Живых рыб переносят соответствующими вёдрами. До выпуска проверь место для каждого вида и отдели опасные экземпляры. Стекло также удобно для окна в лавовое озеро.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          270,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_lava_vision"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "netherdepthsupgrade:lava_glass",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

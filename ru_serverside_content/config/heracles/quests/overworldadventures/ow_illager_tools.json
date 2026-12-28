@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:horn_of_sight",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Рог и потерянная свеча\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Рог видимости** ненадолго подсвечивает живых врагов в радиусе 48 блоков. Он помогает найти оставшегося участника боя за стеной.",
+      "",
+      "**Потерянную свечу** применяют к блоку: она сообщает о поддерживаемых рудах поблизости и сопровождает находку звуком. Проверяются алмазы, железо, золото, медь и уголь в окрестности восьми блоков по каждой оси. Точную жилу всё равно придётся искать киркой.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_fighters"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

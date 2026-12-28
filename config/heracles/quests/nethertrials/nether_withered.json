@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:wither_skeleton_skull",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Catacomb Inhabitants\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Catacombs contain Wither Skeleton Knights, Wraithers and Withered Skeleton Horses. Watch for ranged attacks and heal before entering another room. Corpors and Wexes are other new threats.",
+      "",
+      "A Withered Skeleton Horse can serve as a mount after removing its rider and preparing a saddle. Try it on level ground first: lava and drops are the greater danger. Riding the horse completes this quest.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_warped"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "eternalnether:ride_wither_skeleton_horse"
+      ]
+    }
+  },
+  "rewards": {}
+}

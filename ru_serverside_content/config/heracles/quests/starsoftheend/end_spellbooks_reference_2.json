@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Книги заклинаний Stellarity 2\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Фолиант света** создаёт область, которая уменьшает входящий урон и лечит игроков внутри. Для совместного боя заранее выберите место, куда всем удобно отступить.",
+      "",
+      "Проверь радиус и длительность на площадке перед походом. Поддержка полезнее, если группа знает, где находится лечебная область.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          378,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_spellbooks_reference_1"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

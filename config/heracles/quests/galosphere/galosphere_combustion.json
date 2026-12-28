@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:combustion_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Tune the Bomb\"}",
+    "subtitle": "{\"text\": \"Three additions at a Combustion Table\"}",
+    "description": [
+      "Different jobs need different blasts. Craft a **Combustion Table** with two palladium ingots above four planks. Put a bomb in the upper input and additions in the three lower slots.",
+      "",
+      "- gunpowder increases explosion power;",
+      "- string increases time before detonation;",
+      "- slime balls add bounce.",
+      "",
+      "Each property allows up to three levels, including levels already on the bomb. Take the finished bomb from the output and read its tooltip. The quest records obtaining the table; try modifying a bomb yourself.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          324,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_bombs"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:combustion_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

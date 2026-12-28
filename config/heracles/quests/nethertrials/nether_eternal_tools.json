@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "eternalnether:cutlass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Nether Blade and Shield\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Eternal Nether equipment includes a **Cutlass** and **Gilded Netherite Shield**. Compare their attributes and durability with your existing gear before travelling farther. The shield cannot be repaired normally, so watch its remaining durability.",
+      "",
+      "New bricks, blackstone and withered building blocks suit a workshop. Browse their smelting and stonecutting options in JEI.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_withered"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

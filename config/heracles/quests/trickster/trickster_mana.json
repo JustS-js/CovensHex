@@ -10,11 +10,11 @@
     "title": "{\"text\": \"Esoteric Mana and the Mirror\"}",
     "subtitle": "{\"text\": \"Testing spells\"}",
     "description": [
-      "In Trickster, mistakes are costly: a bad trick can do real damage. So you test a spell first.",
-      "- **Esoteric Mana** (pack recipe): glass bottle, glow ink sac, amethyst shard and Enchanted **Whiff of Magic**.",
-      "- **Mirror of Evaluation**: esoteric mana, 3 gold ingots, a glass pane.",
+      "Before drawing your first working spell, prepare a **Mirror of Evaluation** and a scroll. In this pack, Esoteric Mana takes a glass bottle, glow ink sac, amethyst shard and Enchanted Whiff of Magic. The mirror needs Esoteric Mana, three gold ingots and a glass pane.",
       "",
-      "The mirror shows what a spell evaluates to without touching the world. It is your main debugging tool. The habit of testing tricks in the mirror before casting will save you a lot of grief.",
+      "Circles in the mirror have an evaluation button: it executes a branch and replaces it with its result. This helps produce constants and examine spells piece by piece. **The mirror executes tricks in the world:** a block-breaking spell really breaks its target.",
+      "",
+      "Read Getting Started, then The Basics of Mana. Create an amethyst knot before attempting a spell that spends mana.",
       ""
     ],
     "groups": {

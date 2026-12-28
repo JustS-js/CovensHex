@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bucket",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Перенести рыбу домой\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для живой коллекции используй ведро с лавой и взаимодействие с рыбой, чтобы получить соответствующее ведро с существом. Перед выпуском подготовь лавовый объём с надёжными стенками.",
+      "",
+      "Раздели виды, которым может быть тесно или опасно вместе. Сохрани несколько пойманных рыб в вёдрах: так проще перенести коллекцию при расширении лаваквариума.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          324,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_aquarium"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Дыхание в котле\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для ремесла Stellarity брось **дыхание дракона в котёл с водой**. Затем добавляй ингредиенты выбранного рецепта. Здесь делают еду и особые напитки.",
+      "",
+      "Первый пример: плод хоруса, миска и цветок хоруса дают похлёбку; плод хоруса и золотой блок — золотой плод. Дыхание расходуется на операции, поэтому держи запас бутылок. Подробные сочетания собраны в справочнике котла этой главы.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          324,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_vitality"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:cauldron/dilute_breath"
+      ]
+    }
+  },
+  "rewards": {}
+}

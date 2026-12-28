@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:gold_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Hunters and Prisoners\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Manors contain Piglin Hunters and Prisoners. Hunters are armed opponents, so gold armour alone will not solve every encounter.",
+      "",
+      "A **Netherite Bell** is important for rescuing prisoners: its ringing affects nearby captives. Locate the bell, clear an escape route and ring it. Rescued prisoners can interact with gold. Remove nearby threats before setting them free.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_eternal"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "eternalnether:rescue_piglin_prisoner"
+      ]
+    }
+  },
+  "rewards": {}
+}

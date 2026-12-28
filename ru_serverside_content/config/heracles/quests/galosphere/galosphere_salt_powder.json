@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:pink_salt_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Порох без крипера\"}",
+    "subtitle": "{\"text\": \"У соли есть ремесленное применение\"}",
+    "description": [
+      "Если для бомб не хватает пороха, используй находки соляной пещеры. **Осколок розовой соли, уголь и костная мука** дают одну порцию пороха в бесформенном рецепте. Нужен именно уголь, не древесный.",
+      "",
+      "Соль также превращает гнилую плоть в солёную еду и участвует в изготовлении отвердевшей мембраны. Остальные рецепты с осколком можно посмотреть в JEI.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Сделай порох из соли",
+      "type": "heracles:recipe",
+      "recipes": [
+        "galosphere:gunpowder_from_pink_salt_shard"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:barrel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Pandora’s Barrel\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "At the Altar of the Accursed, **a barrel, an iron block and a gold block** make Pandora’s Barrel. Its random contents can be dangerous. Open it away from residents, storage and important machinery.",
+      "",
+      "Prepare level ground, light and an escape route. Location influences some outcomes. Begin with a single barrel.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          378,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_cauldron"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:pandoras_barrel/place"
+      ]
+    }
+  },
+  "rewards": {}
+}

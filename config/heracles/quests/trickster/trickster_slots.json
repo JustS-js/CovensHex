@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:wand",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Spell Is Still Running\"}",
+    "subtitle": "{\"text\": \"Slots and execution over time\"}",
+    "description": [
+      "Some spells need more than one tick. A wand occupies a spell slot while its spell runs; a player has five slots. A stuck or endless spell keeps its slot occupied.",
+      "",
+      "The mirror suits short experiments, but execution through it lasts only while its interface is open. Use a wand for longer actions and a construct for a permanent installation.",
+      "",
+      "Read the book's section on multi-tick execution and slot management. Check the stopping condition before starting a repeating spell.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_cast"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

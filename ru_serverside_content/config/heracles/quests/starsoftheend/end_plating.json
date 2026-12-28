@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:popped_chorus_fruit",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Материалы для улучшений\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "На Алтаре проклятых **железный слиток и два прожаренных плода хоруса** дают хорусное покрытие. Положи слиток отдельной стопкой, плоды — вместе.",
+      "",
+      "Для копирования эндеритового кузнечного шаблона нужны сам шаблон, девять пурпурных блоков и пять осколков эндерита тремя стопками. Сначала собери материалы для одного улучшения и проверь, что используешь именной шаблон Stellarity.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          324,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

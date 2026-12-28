@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:platinum_chunk",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Platinum after Battle\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Platinum loot goes into sheets, a throwable hatchet and armour trimming. Platinum-trimmed helmets increase kill experience, chestplates improve breaking with an unsuitable tool, leggings reduce hunger use and boots protect farmland from trampling. The hatchet works in melee and can be thrown; leave room to recover it. Check JEI for the sheet and equipment recipes.",
+      "",
+      "Keep Unusual Dust and Primal Essence together as materials for Illager Invasion’s magical crafting.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_tools"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "illagerinvasion:platinum_chunk",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

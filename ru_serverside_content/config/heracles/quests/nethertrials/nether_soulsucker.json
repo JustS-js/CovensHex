@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:soul_sucker_boots",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Кожа высасывателя душ\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Кожа высасывателя душ идёт на особые ботинки: пять кусков кожи и две нити по рецепту JEI. Сравни их защиту и доступные чары со своей обувью.",
+      "",
+      "Живой высасыватель душ может менять песок душ на почву душ. **В сборке** это действие учитывает правило разрушения мира мобами. Если сохраняешь животное в коллекции, подготовь отдельное место и не рассчитывай на неизменность дна.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          216,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_materials"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

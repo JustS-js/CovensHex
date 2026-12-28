@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:coal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Little Coal Fighter\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Coal Golems are crafted as items and can be deployed or thrown into the world. Flint and steel or a fire charge lights a golem; using an empty hand extinguishes it.",
+      "",
+      "Coal restores its health. Begin with one and watch what happens after throwing it. Small helpers are easy to lose in tall grass.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golems"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

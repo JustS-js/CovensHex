@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bone_meal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Жизнь деревни\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Останься в деревне ненадолго и понаблюдай за садовником и колдуном. Садовник поливает растения, а колдун применяет усиливающую магию. Внешний вид помогает отличить занятия жителей.",
+      "",
+      "Из растений Ribbits можно устроить болотный уголок у дома. **В сборке** жабий гриб и болотная ромашка дают силу алтарю Enchanted, а жабий гриб можно получить мутандисом возле грязи или корней мангра. Начни с маленькой клумбы и сохрани образцы для размножения.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          162,
+          -216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_ribbit_trade"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

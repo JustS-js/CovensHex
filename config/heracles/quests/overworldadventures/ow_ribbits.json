@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lily_pad",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Neighbours in the Swamp\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Look for a Ribbit village in the swamps, with homes among mushrooms, large lily pads and wetland plants. Residents include merchants, fishermen, gardeners and sorcerers. Visit during daylight and leave their paths clear.",
+      "",
+      "Ribbit homes contain materials and plants. **In this pack**, selected chests can also contain Scriptor tomes and trinkets.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          -216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

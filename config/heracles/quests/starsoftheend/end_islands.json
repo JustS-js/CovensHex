@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:end_stone",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Outer Islands\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Beyond the gateway are crystal and amethyst areas, cold lands, overgrown regions and sandy terrain. Search local structures and mark safe landing places.",
+      "",
+      "Leather armour helps in the coldest biomes. Carry bridge blocks and mark the return gateway. Stellarity’s exploration advancements track visits to its biomes.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_dragon"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

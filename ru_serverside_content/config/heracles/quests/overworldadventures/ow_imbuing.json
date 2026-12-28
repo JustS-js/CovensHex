@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:imbuing_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"На уровень выше\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Стол наполнения** повышает поддерживаемые чары на один уровень сверх обычного максимума. Понадобятся предмет с чарами обычного максимального уровня, книга ровно с одним таким же зачарованием на максимуме и **священный камень**.",
+      "",
+      "Положи книгу, предмет и самоцвет в соответствующие слоты. Если результата нет, проверь совпадение чар, их уровни и допустимость зачарования для стола. Книги с несколькими чарами не подходят. В сборке обычное зачаровывание снаряжения изучается в главе «Зачарования».",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          270,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_platinum"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "illagerinvasion:imbuing_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

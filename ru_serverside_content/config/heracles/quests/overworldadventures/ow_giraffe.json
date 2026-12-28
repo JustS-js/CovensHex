@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:hay_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Выше травы\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Жирафа можно вырастить как ездового спутника. Начни с детёныша: корми его **яблоками, золотыми яблоками или снопами сена** до появления сердечек приручения. У каждого кормления шанс приручения 1 из 3. Затем дождись взросления.",
+      "",
+      "На взрослого приручённого жирафа хозяин садится пустой рукой. Корм также восстанавливает ему здоровье. Для длинного путешествия выбери открытый маршрут: высокая посадка особенно удобна для обзора.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_bear"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crying_obsidian",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Алтарь проклятых\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "После победы над драконом начинает работать **Алтарь проклятых**. Для ремесла бросай на него точные наборы ингредиентов и убирай посторонние предметы. Число отдельных стопок и количество в каждой важны.",
+      "",
+      "Обычная книга JEI не показывает весь набор рецептов Stellarity. Следующие записи содержат основные сочетания. Подбирай результат после окончания эффектов; сохраняй материалы отдельно от случайно выпавших вещей.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_flight"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

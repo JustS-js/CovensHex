@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:stranded_membrane_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Лента для предметов\"}",
+    "subtitle": "{\"text\": \"Отвердевшая мембрана и конвейер\"}",
+    "description": [
+      "Четыре осколка розовой соли вокруг мембраны фантома дают **отвердевшую мембрану**. Из неё делаются строительные блоки и мембранный конвейер; рецепты отличаются, так что выбери нужный в JEI.",
+      "",
+      "Поставь конвейер по направлению будущего потока и брось на него ненужный предмет. Сущности внутри перемещаются вдоль его направления. Так можно довести выпавшие предметы до места сбора без водяной дорожки.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          270,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt_powder"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:stranded_membrane_block",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

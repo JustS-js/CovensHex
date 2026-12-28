@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:painting",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Стены с историей\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Artistry Live позволяет оформлять базу изображениями. Изготовь подходящий носитель, открой его интерфейс и следуй подсказкам для добавления картинки. Возможность загрузки зависит от настроек и разрешений.",
+      "",
+      "Начни с одного небольшого изображения у входа. Подбери размер под стену и убедись, что картинка нормально видна с обычного расстояния.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          162,
+          594
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_lights"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

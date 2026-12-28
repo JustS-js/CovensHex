@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:stranded_membrane_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Belt for Items\"}",
+    "subtitle": "{\"text\": \"Cured Membrane and conveyors\"}",
+    "description": [
+      "Four pink salt shards around a phantom membrane make **Cured Membrane**. It goes into building blocks and a Stranded Membrane conveyor; these use different recipes, so select the right one in JEI.",
+      "",
+      "Place the conveyor facing along the route and drop an expendable item onto it. Entities inside move in its facing direction. This can carry dropped items to a collection point without a water channel.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          270,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt_powder"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:stranded_membrane_block",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

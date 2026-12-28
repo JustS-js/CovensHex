@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:echo_altar",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Remove an Item Curse\"}",
+    "subtitle": "{\"text\": \"The Echo Altar\"}",
+    "description": [
+      "If an enchantment curse spoils a useful item, an **Echo Altar** can help. Place one enchanted item on it, then apply an echo shard. If the item carries a curse, cleansing begins.",
+      "",
+      "Wait for it to finish and retrieve the item with an empty hand: curse enchantments are removed. Take particular care with enchanted books: processing turns them into ordinary books and loses their other enchantments too.",
+      "",
+      "The pack's story seals and witchcraft curses have their own ways of being lifted.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          216,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_ruins"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

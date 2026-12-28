@@ -2,6 +2,33 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.2.0] — 2026-12-28
+
+### Added
+- Three adventure chapters with 110 new guide quests: Overworld Adventures (48), Nether Trials (19) and Stars of the End (43), in English and Russian. Includes detailed illager and golem branches, Nether exploration and lava fishing, and Stellarity mechanics with altar and cauldron recipe references. Existing quest IDs and progress requirements are preserved.
+- Expanded the Galosphere guide from 13 to 30 quests, covering palladium dust, bombs and their workstation, compost processing, cave tools and building utilities.
+- Five Trickster guide quests on spell trees, execution slots, redstone output and the Math Tricks and Lunatrick references.
+- **Lunatrick 0.2.2** adds movable props, text fragments and new ways to route spells through ichor.
+- **Feyflower 1.0.0-alpha.20** is the new guidebook dependency for Trickster.
+
+### Changed
+- Galosphere and Illager Invasion quests now explain Sterling Armour protection, its compatibility with modded illagers and protection from individual armour pieces.
+- **Coven's Hex Patcher** updated to 1.2.1, now downloaded from GitHub.
+- **Scriptor:** repeated descriptors are limited to 10, with extra cost above the limit; weather and time spells share a 10-minute cooldown.
+- **Trickster** updated to 2.0.0-beta.61, **Party Trick** to 4.5.3, **Trickster Math Tricks** to 1.1.2 and **oωo** to 0.13.0-alpha.15.1.
+- The Russian resource pack now covers the Feyflower interface, the Trickster guidebook and its Party Trick, Math Tricks and Lunatrick additions.
+
+### Fixed
+- **Enchanted:** named broomsticks keep their custom names when placed and when dropped after destruction.
+- Corrected guide facts: giraffe food, golem harvesting and water requirements, Torment Core shell crafting, and a Stellarity cauldron ingredient count. Removed unsupported Stellarity item-effect instructions.
+- Updated Trickster quests for beta.61 and Feyflower: mana preparation order, mirror execution, knot charging, construct types and the torment-core advancement.
+- **Patcher:** compatibility with Trickster beta.61 and optional mod dependencies.
+- **Naturalist:** optimized multipart entity lookups.
+- **Scriptor:** safer teleport destinations at world borders and improved Ledger tracking of spell effects.
+
+### Removed
+- **ImmediatelyFast** is incompatible with this version of Trickster.
+
 ## [3.1.5] — 2026-12-03
 
 ### Changed

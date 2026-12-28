@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Reading a Spell Tree\"}",
+    "subtitle": "{\"text\": \"Inputs, evaluation and results\"}",
+    "description": [
+      "A spell is a tree of circles. Nested circles pass results to their parent: the deepest branches evaluate first, then the circles that use their results.",
+      "",
+      "Some glyphs provide values, others transform them, and others affect the world. The book lists each trick's inputs and output. If an error reports a wrong type, check what the child circles supplied: entities, positions and numbers are different values.",
+      "",
+      "Start with Your First Spell and trace its example circle by circle. You do not need to memorise the whole reference at once.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          216,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_scroll"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

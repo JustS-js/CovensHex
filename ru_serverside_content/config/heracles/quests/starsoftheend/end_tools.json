@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_pickaxe",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Инструменты после дракона\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Шалкеровые инструменты и особая кирка Stellarity изготавливаются на Алтаре проклятых. Для **кровавой кирки** нужны эндеритовый шаблон, живая плоть и незеритовая кирка. Свойства результата проверяй по его описанию.",
+      "",
+      "Улучшения с шаблоном относятся к позднему ремеслу: заранее сохрани запас алмазного или незеритового инструмента. Для первого опыта выбери предмет, который действительно часто используешь.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_dark_book"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

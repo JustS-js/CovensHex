@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:barrel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Crate from Below\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Open a caught crate to collect its contents. Separate unusual materials and fish: they are used in cauldron crafting, consecration and late equipment.",
+      "",
+      "Move to another fishing spot when seeking new catches. Different End biomes support their own finds, so exploration remains useful.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          216,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_fishing"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:void_fishing/the_void_provides"
+      ]
+    }
+  },
+  "rewards": {}
+}

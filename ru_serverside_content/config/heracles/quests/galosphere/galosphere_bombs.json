@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_bomb",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Взрыв в руке\"}",
+    "subtitle": "{\"text\": \"Метательная палладиевая бомба\"}",
+    "description": [
+      "Для взрыва на расстоянии сделай **палладиевую бомбу**: четыре слитка палладия вокруг пороха дают две бомбы. ПКМ бросает одну вперёд.",
+      "",
+      "Не испытывай её рядом с запасами и постройками. Если обычное поведение не подходит, следующий шаг — стол зажигания: там меняются мощность, длительность и упругость.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          270,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_dust"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:palladium_bomb",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

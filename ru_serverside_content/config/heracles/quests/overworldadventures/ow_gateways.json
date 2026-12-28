@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_pearl",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Дорога через врата\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В мире встречаются **Immersive Gateways** — парные врата, которые сокращают дальние переходы. Первое использование создаёт или связывает выходную сторону; место выхода может оказаться далеко от входа.",
+      "",
+      "Возьми припасы для возвращения и сразу отметь оба конца на карте. В сборке через них проходят игроки. Врата пригодятся для маршрута между базой, биомом с нужной древесиной и далёким поселением.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          54,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

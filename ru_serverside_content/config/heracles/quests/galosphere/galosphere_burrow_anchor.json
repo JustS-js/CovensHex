@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:burrow_anchor",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Короткий путь под землёй\"}",
+    "subtitle": "{\"text\": \"Тоннельные якоря на скалке\"}",
+    "description": [
+      "Для перехода между близкими точками можно использовать **тоннельные якоря**. Поставь два якоря поверх непрерывной дорожки скалка и оставь место для выхода.",
+      "",
+      "Встань на один якорь и присядь: он ищет другой по соединённому скалку и переносит тебя к нему. Для первого опыта сделай короткую прямую линию без развилок.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          270,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_echo_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:burrow_anchor",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

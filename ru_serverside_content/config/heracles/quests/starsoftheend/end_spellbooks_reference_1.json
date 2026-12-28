@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Книги заклинаний Stellarity 1\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Именные книги Stellarity дают готовые магические действия:",
+      "- **Справочник несчастий** создаёт расширяющееся облако, временно снижающее защиту существ.",
+      "- **Восходящий поток** подбрасывает владельца и позволяет некоторое время планировать.",
+      "- **Томик возврата** возвращает к точке возрождения.",
+      "- **Томик-телепорт** выпускает медленную искру. Направляй её взглядом: первый задетый блок становится местом перемещения.",
+      "",
+      "Перед использованием проверь, куда ведёт перемещение. Сначала испытай книгу рядом с подготовленной площадкой.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          324,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_dark_book"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

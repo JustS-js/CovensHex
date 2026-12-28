@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Жители среди пустоты\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В Крае можно найти деревни. Здесь удобно устроить перевалочный пункт, пополнить припасы и изучить местную торговлю. У священника есть обмен огненных стержней на осколки эндерита.",
+      "",
+      "Осмотри также лагеря, рыбацкие хижины, руины и корабли. Внимательно проверяй контейнеры: часть предметов Stellarity выглядит как знакомая ванильная вещь, но имеет собственное имя и свойства.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          162,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:exploration/find_end_village"
+      ]
+    }
+  },
+  "rewards": {}
+}

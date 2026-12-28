@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:basalt",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Пространство над лавой\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Amplified Nether делает Преисподнюю высокой и просторной. Cinderscapes добавляет пепельные берега, чернитовые сланцы, светящуюся рощу и кварцевый каньон. Дороги здесь удобно отмечать блоками, заметными на фоне местной породы.",
+      "",
+      "**В сборке** сера и эктоплазма Cinderscapes используются в перегонном кубе Enchanted, растения питают алтарь, а выжженные гифы нужны для его изготовления. Собери образцы до возвращения домой.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          54,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

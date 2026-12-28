@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Снаряжение Края\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Алтарь проклятых превращает незеритовое снаряжение в особые комплекты. Для **святой брони** нужны эндеритовый шаблон, соответствующая незеритовая часть и святые слитки; для шалкерового комплекта используются его собственные материалы. На одну часть святого комплекта требуется четыре святых слитка.",
+      "",
+      "Полный святой комплект способен уклоняться от атаки; у шалкерового есть свои защитные эффекты. Прочитай свойства каждой части и собери комплект осмысленно. Ниже в справочнике главы указаны точные наборы алтаря.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          378,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_plating"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

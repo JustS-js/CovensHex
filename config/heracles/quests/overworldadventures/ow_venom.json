@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:spider_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Use for Venom\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Some Naturalist animals are venomous, so keep dangerous collections away from household paths. Scorpion glands remain useful after a hunt.",
+      "",
+      "**In this pack**, a scorpion poison gland carries the Ars Elixirum antidote essence and appears in an Enchanted Curse of Misfortune variant. Study the ingredient for alchemy and replenish food and healing before heading out again.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          270,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_giraffe"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

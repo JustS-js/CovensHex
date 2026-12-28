@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dragon_head",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Логово дракона\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Бой с драконом Stellarity проходит в изменённом логове. Разберись с кристаллами, держи открытым путь между укрытиями и следи за дыханием на земле. Для сбора дыхания нужны пустые бутылки.",
+      "",
+      "Победа открывает дальнейшее исследование. Войди в **шлюз Края**, чтобы снять ограничение Trickster в сборке. Подготовь эндер-жемчуг и мостовые блоки до подхода к шлюзу.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_start"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:dragons_den/final_showdown"
+      ]
+    }
+  },
+  "rewards": {}
+}

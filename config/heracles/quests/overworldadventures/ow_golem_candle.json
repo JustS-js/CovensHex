@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:candle",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Flame on Guard\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The Candle Golem starts as its own block. Light it with flint and steel or a fire charge; it can attack with flame projectiles.",
+      "",
+      "Right-click with an empty hand to toggle sitting. Sneak-use an empty hand to extinguish a lit golem. Seat it with a clear view of the approach and leave room for its line of fire.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_clay"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Маленькие обитатели\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для мелких существ Naturalist пригодится **сачок**. Подготовь его по рецепту JEI, затем попробуй поймать бабочку, светлячка или стрекозу. Пойманное существо можно перенести к дому и выпустить.",
+      "",
+      "Оставь вокруг цветы и укрытия. Небольшой сад с насекомыми удобно устроить отдельно от хищников и проходного двора.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_wildlife"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

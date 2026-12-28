@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:stone_bricks",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Return for Your Belongings\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "YAGM stores belongings and experience in a grave after death. Use **/yagm pos** to check the grave’s coordinates. Compare them with the death marker on your map, then bring spare food and blocks.",
+      "",
+      "The grave may be above or below the familiar route, so check elevation and nearby caves. Take extra precautions over the End’s void. Grave protection settings determine who may open it and when; recover your own grave with room available for the items.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          162,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_atlas"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

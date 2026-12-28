@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:water_bucket",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Raise a Flying Companion\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Rehydrate a **Dried Ghast in water**. Let the young ghast grow; snowballs help with feeding. An adult Happy Ghast can wear a harness and carry riders.",
+      "",
+      "Prepare an open pool and a landing area. Check item hints for harnesses and controls, and choose a first flight over safe ground.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          162,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_creaking"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

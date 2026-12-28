@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Ещё один набор инструментов\"}",
+    "subtitle": "{\"text\": \"Lunatrick в общей книге\"}",
+    "description": [
+      "**Lunatrick 0.2.2** добавляет подвижные объекты, текстовые фрагменты и способы проводить заклинания через ихор. Его страницы и вставки собраны в общей книге Feyflower и переведены в русском ресурс-паке.",
+      "",
+      "Начни со справочной страницы нужного действия: проверь входы, результат и ограничения. Не стоит переносить большой пример вслепую. Разбери один новый трюк и добавь его к уже понятному заклинанию.",
+      ""
+    ],
+    "groups": {
+      "Трюкачество": {
+        "position": [
+          270,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_spell_tree"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

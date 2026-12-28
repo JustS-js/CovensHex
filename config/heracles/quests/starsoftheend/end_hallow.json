@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Hallow\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "In **The Hallow**, look for its water and Chapel of Light. This area opens a branch of materials, transmutation and late equipment. Begin by finding a safe bank and marking it on the map.",
+      "",
+      "Bring small samples of ordinary items and foods for experiments. Water in this biome transforms supported items, so keep valuables away from the edge.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          216,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_village"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:exploration/enter_hallow"
+      ]
+    }
+  },
+  "rewards": {}
+}

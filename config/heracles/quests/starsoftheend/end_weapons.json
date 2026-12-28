@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Special Weapon Actions\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Named Stellarity weapons have actions worth testing separately. A Chorus Dagger warps toward a nearby enemy while sneaking and grants speed. The Copper Elektra Shield provides rechargeable dashes, with hits shortening the recharge.",
+      "",
+      "Dragonblade has a powerful knockback punch whose effect benefits from targets hitting walls. Read each find’s tooltip and practise in an open area before using movement abilities over the void.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          432,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

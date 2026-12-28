@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:map",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Map with Notes\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Antique Atlas 4** draws explored places, with Surveyor providing mapping data and markers. Open it using its assigned key; check Antique Atlas in the controls menu if none is set.",
+      "",
+      "Give your home, gateways and dangerous structures distinct names. A marker explaining a place and its route is more useful than many identical icons.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_gateways"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

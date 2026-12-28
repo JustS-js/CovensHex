@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lumiere_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Glowstone from Compost\"}",
+    "subtitle": "{\"text\": \"Lumiere changes the output\"}",
+    "description": [
+      "You do not have to travel somewhere dangerous for glowstone. Start filling an ordinary composter with plants, then apply a **lumiere shard** while it is no longer empty but not yet ready to harvest.",
+      "",
+      "Finish filling it and collect **glowstone dust instead of bone meal**. Harvesting returns it to an ordinary composter, so the next batch needs another shard.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          162,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystals"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

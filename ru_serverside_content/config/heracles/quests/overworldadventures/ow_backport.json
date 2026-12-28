@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:oak_log",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Знакомый мир стал новее\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Vanilla Backport переносит в 1.21.1 часть содержимого новых выпусков: Бледный сад, скрипуна, счастливого гаста, медные предметы и другие находки. В этой ветке собраны основные занятия, для которых полезна инструкция.",
+      "",
+      "При встрече нового предмета сначала открой его рецепт и применения в JEI: версия сборки остаётся 1.21.1, а доступный набор зависит от установленного порта.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          54,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

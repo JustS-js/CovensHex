@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_dust",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Взрывная дорожка\"}",
+    "subtitle": "{\"text\": \"Палладиевая пыль для проходки\"}",
+    "description": [
+      "Если киркой долго пробивать проход, попробуй **палладиевую пыль**: порох и кусочек палладия дают четыре порции. Пыль размещается на поверхностях, в том числе на стенах и потолке.",
+      "",
+      "Подожги её огнивом и отойди: первая порция взрывается через пять секунд, соседние подхватывают цепочку с короткой задержкой. Взрыв расчищает породу, но щадит блоки, в чьём внутреннем имени есть ore. Постройки тоже могут пострадать, поэтому первый опыт проведи на ненужном участке камня.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          216,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_palladium"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:palladium_dust",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

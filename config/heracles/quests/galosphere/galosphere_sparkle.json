@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:allurite_cluster",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Sparkle among Crystals\"}",
+    "subtitle": "{\"text\": \"Gather without hunting the creature\"}",
+    "description": [
+      "**Sparkles** live in crystal caves. Use a pickaxe on an adult with a grown crystal by right-clicking it. Silk Touch gathers the crystal; without it, you get the corresponding shards.",
+      "",
+      "The crystal regrows after harvesting. Glow lichen speeds recovery when fed to the creature during growth. Sparkles also turn suitable nearby amethyst, allurite and lumiere clusters into glinted clusters. Leave access to the clusters and watch one work.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          108,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystals"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

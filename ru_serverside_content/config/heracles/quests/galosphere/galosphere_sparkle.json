@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:allurite_cluster",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Блеск среди кристаллов\"}",
+    "subtitle": "{\"text\": \"Добыча без охоты на существо\"}",
+    "description": [
+      "В кристальных пещерах живёт **блеск**. У взрослого существа с выросшим кристаллом можно собрать добычу, применив кирку ПКМ. С «Шёлковым касанием» добывается кристалл, без него — соответствующие осколки.",
+      "",
+      "После сбора кристалл отрастает заново. Светящийся лишайник ускоряет восстановление: примени его к существу, пока идёт рост. Блеск также превращает находящиеся рядом подходящие друзы аметиста, аллюрита и люмьера в сверкающие. Оставь ему доступ к друзам и понаблюдай за работой.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          108,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystals"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

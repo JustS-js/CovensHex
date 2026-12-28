@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:shadow_frame",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Стена, сквозь которую проходят\"}",
+    "subtitle": "{\"text\": \"Неосязаемый каркас\"}",
+    "description": [
+      "Для прохода, который выглядит частью стены, сделай **неосязаемый каркас** из палладия и отвердевших мембран. Поставь его и примени к нему обычный полноразмерный блок без собственного инвентаря: каркас примет его вид.",
+      "",
+      "Без редстоун-сигнала сквозь каркас можно пройти; с сигналом у него появляется столкновение. Пустая рука позволяет забрать вложенный блок, а пчелиные соты закрепляют оформление. Сначала проверь небольшой дверной проём, прежде чем строить целую стену.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          324,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_membrane"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:shadow_frame",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

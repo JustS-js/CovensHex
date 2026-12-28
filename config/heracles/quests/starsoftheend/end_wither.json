@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:nether_star",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Wither in the End\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity has a separate milestone for summoning and defeating the Wither in the End. Prepare an area far from your base, portals and villagers, as the fight can damage its surroundings.",
+      "",
+      "**In this pack**, Nether Stars support Trickster Astral Knots and late Sophisticated upgrade rites. Decide which project needs the drop before summoning.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          540,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_repeat_dragon"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:nether/the_beginning"
+      ]
+    }
+  },
+  "rewards": {}
+}

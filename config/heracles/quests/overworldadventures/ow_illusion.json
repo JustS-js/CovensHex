@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:illusionary_dust",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Illusionary Dust\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Illusioners hide through invisibility and create decoys. Watch where attacks originate and use cover. Their **Illusionary Dust** grants one minute of invisibility and a brief speed boost when used.",
+      "",
+      "**In this pack**, the dust also has a witchcraft curse variant. Keep some loot if you plan to explore Enchanted rites.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_magic"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "illagerinvasion:illusionary_dust",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

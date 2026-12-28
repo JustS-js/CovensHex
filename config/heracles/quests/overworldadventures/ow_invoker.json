@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Invoker\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The Invoker is a powerful caster with teleportation, fangs and summoned servants. Projectiles cannot damage it during its shielded phase; watch for changes instead of wasting arrows.",
+      "",
+      "The pack currently disables its raid spawning. This is a reading entry, and defeating it is not required to continue the chapter.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          324,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_imbuing"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:pink_salt_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Gunpowder without Creepers\"}",
+    "subtitle": "{\"text\": \"Salt has a place in crafting\"}",
+    "description": [
+      "When bombs need more gunpowder, use your salt-cave finds. A **pink salt shard, coal and bone meal** make one gunpowder in a shapeless recipe. Use coal, not charcoal.",
+      "",
+      "Salt also turns rotten flesh into salted food and helps make Cured Membrane. Browse the shard's other recipes in JEI.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Craft gunpowder from salt",
+      "type": "heracles:recipe",
+      "recipes": [
+        "galosphere:gunpowder_from_pink_salt_shard"
+      ]
+    }
+  },
+  "rewards": {}
+}

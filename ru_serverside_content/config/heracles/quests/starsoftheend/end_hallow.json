@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Святые земли\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В **Святых землях** обрати внимание на воду и часовню света. Здесь открывается отдельная ветка материалов, превращений и позднего снаряжения. Начни с поиска безопасного берега и отметки места на карте.",
+      "",
+      "Для опытов возьми несколько обычных предметов и продуктов маленькими порциями. Вода этого биома меняет поддерживаемые предметы, поэтому ценные вещи лучше держать подальше от края.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          216,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_village"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:exploration/enter_hallow"
+      ]
+    }
+  },
+  "rewards": {}
+}

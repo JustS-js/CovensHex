@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:pink_salt_straw",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Salt Drips Down\"}",
+    "subtitle": "{\"text\": \"Compost and copper oxidation\"}",
+    "description": [
+      "A **Pink Salt Straw** can work at home too. Hang it pointing down above an ordinary composter that already contains some organic matter, leaving a clear path between them. Over time, it makes the compost saline.",
+      "",
+      "Finish filling that composter to obtain **coarse dirt instead of bone meal**. Harvesting returns it to normal. Salt drips also gradually oxidise eligible copper blocks below them. Compare two matching copper blocks, one below salt and one off to the side.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

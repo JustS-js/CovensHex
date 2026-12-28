@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Ночь в Бледном саду\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Скрипун связан с **сердцем скрипуна** среди бледных дубов. Ночью он двигается, когда на него не смотрят. Обычная атака по существу помогает заметить связь с сердцем: следи за частицами и ищи источник среди брёвен.",
+      "",
+      "Уничтожение сердца прекращает угрозу от связанного скрипуна. Если хочешь сохранить сердце, заранее подготовь инструмент и проверь способ добычи. Для первой прогулки хватит наблюдения с безопасной дистанции.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_backport"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

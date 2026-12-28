@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Cauldron Recipes 1\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "These combinations need a water cauldron supplied with Dragon’s Breath. Add ingredients individually, including repeated ingredients.",
+      "",
+      "- **Chorus Stew**: chorus fruit + bowl + chorus flower (breath: 2).",
+      "- **experience bottle**: glass bottle + 2 × lapis lazuli (breath: 1).",
+      "- **golden chorus fruit**: chorus fruit + gold block (breath: 3).",
+      "- **Candied Chorus Fruit**: chorus fruit + 2 × sugar (breath: 1).",
+      "- **Fried Chorus Fruit**: chorus fruit + wheat + blaze powder (breath: 1).",
+      "- **Grilled Enderman Flesh**: Enderman Flesh + blaze powder (breath: 1).",
+      "",
+      "The number in brackets is the breath cost. Clear ingredients from a different recipe before the next experiment.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          378,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_cauldron"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

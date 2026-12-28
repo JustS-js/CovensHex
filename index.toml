@@ -6,11 +6,11 @@ hash = "08fe010329bbb4ac7b02fe39a0c0c0193b3f08be439f6b7146ba5267f042b37a"
 
 [[files]]
 file = "config/heracles/group_settings.json"
-hash = "b78480c973ba46c657c90e4457a8122f1c3c2d0e754d70149c97ecd74e31c052"
+hash = "93b9b66cd6ff4774f144d581a31a108a7f02e645648e514765b5d31eb7a3651f"
 
 [[files]]
 file = "config/heracles/groups.txt"
-hash = "4caca7f91143a6258aaaa9d519fac8100bea00eeeea63f73892bfdddc2458d20"
+hash = "77b119616970cc80b7f16beca87fb649bb1587d651ddd7bc7aec1c91c39ffdc4"
 
 [[files]]
 file = "config/heracles/quests/arselixirum/elixirum_alchemist_eye.json"
@@ -298,7 +298,7 @@ hash = "1a4a4883e2d2be8124bb5ea33b9d4ba6ba3e762d97569dec796b166d24b95f01"
 
 [[files]]
 file = "config/heracles/quests/galosphere/galosphere_sterling.json"
-hash = "5f3c1966e288a1ff08516f4dd1933412f1c8a14974489583a82fdeb552ba4c1f"
+hash = "35a245a07cc4f843f1c2f788e0cdb4f394431a03c8388688ae91bbfe7f227275"
 
 [[files]]
 file = "config/heracles/quests/losttrinkets/lost_trinkets_equip.json"
@@ -466,27 +466,27 @@ hash = "5d35f226cd3ea771d81b9e87ff59fbce3de51fb30f9aee8370c8d0c2580af697"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_book.json"
-hash = "41094a6832bc5ab23186ead1446aa16be6672d71f8bee8de7828e6ea860c5389"
+hash = "fe2308d3773b1e535b589db508e5b9eadd38b4fd02b7408809028538123d824e"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_cast.json"
-hash = "8e962d452de3eb4b5358bf973f4f369770e4f1e41610857fddd81d7832f7e649"
+hash = "fae8ec57b0f5e1de8582212a927cde9e688a230c1b87e058ecc8316d26868c2a"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_charge.json"
-hash = "c11563199d7fbb498f449189b7951b92c0ce4234ff6ab4f6fd545b1841425dc0"
+hash = "5ff86791b2a74da06b34c1952fd6fd40db0ee976f67a1dad28690ab34f4e0395"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_construct.json"
-hash = "b9e8070ac5a4d8b72811e5a570cec0ec9a74527d2036dc21a58bf7af08addabf"
+hash = "2b417f3320198054f063edcee9164d4fda3d7f5148138fd11295b5ba4c4531b1"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_cores.json"
-hash = "adee3f3ca716e6d3af2f4ffb8a59f811052b8b01ed0072f83906f27d028d4d49"
+hash = "02febb43a5890584755a555edf78378069d3c3cf9dc7019a4c7551d20972c16f"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_garden.json"
-hash = "cf4069fe5cf4caed8c100070b3c755094b59969143fe8f6098dabc92e8d83b91"
+hash = "091fbf8938c10afb853d96b88dfb3d5325d102bac5ae84adda695ffb80da1dea"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_gate.json"
@@ -494,35 +494,35 @@ hash = "340ded834d3ffa3b146e99b9f702a456ee0d38fd4fdeca34673460c1d2f379c5"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_great.json"
-hash = "0f39c60469ebc63553d93b71e4409eadbf8a8c53f706955f815223ff89ba07f4"
+hash = "5e5bf0ee4d5f57616f5ea8bcf4f5aa23fafc2fa9430396cbcade5fd4cac7cf78"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_hat.json"
-hash = "1bb68996b805b3cac29b3a79b2dcddcd895017124a7e171d05c88a2d947647f4"
+hash = "2650791138b97b3f864e612dc756a94ffe65bbd41da37561a45c41fdbc18b433"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_inscribe.json"
-hash = "d03b1ffd56c9bcd0b2460b484ff873458ddb79d0487c8d978e22b25bad441b5a"
+hash = "0854508e6dee4125458dc48f20275def593d0019a25f1e2c98b6794d1d395095"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_intro.json"
-hash = "cba51bd478b9dfea4d43fe51607a87a561f81895d5803c1f57b2302f8217e300"
+hash = "4424d2a6aa7ce599526ce31743368af262ecfe997e2a8ca3cf1d4dc38cd4c798"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_knot.json"
-hash = "f4aa7984997654b98595d1b930abce182aa6e62c061627fba2a8dc474e57a333"
+hash = "a8836a0cefc4cba251a445e0628157678f3d80716fad761efedabf60269561d5"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_knots_special.json"
-hash = "e5278b524e01be27a4205a841bf8f8de4e97dacde6bec0cbd7f0a005f609a3f5"
+hash = "0666228f4ce86ddccb24941ec1ac0bd10f0a8b1843555a583d45bcbbff6b9a01"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_mana.json"
-hash = "52d205d1febb59602b2c0a043ee3644013d588d9eab104023d5901f693157a3b"
+hash = "d737198679db1288e39f6df87e94ee89357dea3a5ed49af5f7fa73b50e5677b4"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_party.json"
-hash = "dda637118d6212d998b57330f263758569ae6f119cf9d4764ea16475069ee988"
+hash = "e7609e9fa24de2a5a0927853f9f2a4e1a3ddaa69d2366fff33e5add0394cf0d4"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_scroll.json"
@@ -530,11 +530,11 @@ hash = "514a002bb4bfb82e68f8beb6f9de52d118112bf71655fda8c37595e37c66483a"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_structures.json"
-hash = "d63a60594468c7ac240dff124460798836551dcde4cb68301478b8b2e82a117f"
+hash = "d2c216551abbe4fe0632dd1696b285016a536d4e9acee350e1f9f010e017f9e3"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_wand.json"
-hash = "7787bd4d71b33df967ce476f43f81c3ed43acb2a36759b96ac1b69899534d12b"
+hash = "455cdbcef50f061829304b698d78f46a5454e36022667a60b06e51d15283d465"
 
 [[files]]
 file = "config/historystages/individual/trickster.json"
@@ -732,7 +732,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "bf116f963d7bddf71a29440f16d8f1c097f254719135f5161193783b341f06b4"
+hash = "b699f2bf995691e5ef362b4bd6ed3e75c08b15577bf7f0faa811c99fc233e8b0"
 metafile = true
 
 [[files]]
@@ -791,6 +791,11 @@ hash = "1d5799cd3b6ea714602c18546b99ba894e7511835b77803304792468fb7ee187"
 metafile = true
 
 [[files]]
+file = "mods/feyflower.pw.toml"
+hash = "69874bbc86c181c59ba0a4bd5aabb23778c202780e31d74ed030553044f83d1d"
+metafile = true
+
+[[files]]
 file = "mods/fiw-bosses.pw.toml"
 hash = "0682f303cb6b8473ccd0fe52b9b7c8592a96c5a6761bbd6977562dced42dbe4a"
 metafile = true
@@ -843,11 +848,6 @@ metafile = true
 [[files]]
 file = "mods/illager-invasion.pw.toml"
 hash = "5b2241365555857a9878a938b6ee80210c02d4193468a58a253ae4c10b2b4762"
-metafile = true
-
-[[files]]
-file = "mods/immediatelyfast.pw.toml"
-hash = "9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682"
 metafile = true
 
 [[files]]
@@ -913,6 +913,11 @@ metafile = true
 [[files]]
 file = "mods/lost-trinkets-renewed.pw.toml"
 hash = "b43f4addc4d1c6cda35473a1d1281f345d0ec309bd1add1f6895b2cc1d055824"
+metafile = true
+
+[[files]]
+file = "mods/lunatrick.pw.toml"
+hash = "97a0b62e0c13dff06b44d685ce4bac6df4fb0a12de99d373582a657e190649c7"
 metafile = true
 
 [[files]]
@@ -1007,12 +1012,12 @@ metafile = true
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
-hash = "31e7b4d016cbdf3f0abbb1ab202cf60e84ff8330ebbf6f043739128fb9133fad"
+hash = "50123c09c4693cf847ac3420fcef7cdb94ba57096b9dbb9f13deabedc8d9f62e"
 metafile = true
 
 [[files]]
 file = "mods/partytrick.pw.toml"
-hash = "b78698a252cc78aea9aacd32f158e0248a336f50e58d1d1879064820f1f96c5f"
+hash = "12f4b8c433dc70037b224831aed31edbfbc4287ea6562296f39e27c1081bb306"
 metafile = true
 
 [[files]]
@@ -1152,7 +1157,7 @@ metafile = true
 
 [[files]]
 file = "mods/trickster-math-tricks.pw.toml"
-hash = "17de33cc67c3056dc3e129262e698778a847db43cae8119a544b1db50f99704d"
+hash = "d10c0f736292efc5dabe47f52f02163d14dd7510a92879376efc4c5cff228eea"
 metafile = true
 
 [[files]]
@@ -1162,7 +1167,7 @@ metafile = true
 
 [[files]]
 file = "mods/trickster.pw.toml"
-hash = "58e64c4746894409ce5a0cf7250076ad5dd829f1b7b5b2e8ca48a30764b4153f"
+hash = "dd089514ee2793d789cba42619695e5ef43ac347966bf05bc8bda828dbc86cf6"
 metafile = true
 
 [[files]]
@@ -1812,6 +1817,10 @@ file = "resourcepacks/Russian Translations/assets/farmersdelight/lang/ru_ru.json
 hash = "83b98bc091875ae1500f23ba52f951a09b3b771e7fb5ec363e238c86278c81cd"
 
 [[files]]
+file = "resourcepacks/Russian Translations/assets/feyflower/lang/ru_ru.json"
+hash = "7e21fcdc957c38882cc13a0fc587a19515e68bf5cd42ce2164038317beb96c39"
+
+[[files]]
 file = "resourcepacks/Russian Translations/assets/foundation/lang/ru_ru.json"
 hash = "47273a7c7c419a20ad9b44e726e901e7f48412ce3794d575075c57128916bb99"
 
@@ -1880,6 +1889,38 @@ file = "resourcepacks/Russian Translations/assets/losttrinkets/lang/ru_ru.json"
 hash = "aa5c4191787f2e69c098eebb70c4e832badea14c61e4ec3a89f90971b178ab30"
 
 [[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/feyflower/trickster_extension/ru_ru/content/items/infrastructure/congealed_ichor.md"
+hash = "951193161845c95bd8242ced10ab58243ea6c88c519d8eee1e59a1f92eccc44e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/feyflower/trickster_extension/ru_ru/content/items/infrastructure/sculk_hint.md"
+hash = "2d98314bd2fc75db3be647897a0b94e01e88d4e12074576be8d697e796ea7792"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/feyflower/trickster_extension/ru_ru/content/tricks/distortions_stratagems/text.md"
+hash = "081aadb8a5314c5b25e62dca0ff34bfc9f49e8fcee59178159dbd3da097cf5bd"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/feyflower/trickster_extension/ru_ru/content/tricks/ploys/props.md"
+hash = "4a4f44d3828e11b53d9cf80663cb77b772045afa431769f7255672ab46c06d15"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/feyflower/trickster_extension/ru_ru/content/tricks/using_strands.md"
+hash = "dbde38381704de3f4b7bf4e4c4cc3d8b145823c188f9b7a74ab9e92a258f4326"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/feyflower/trickster_extension/ru_ru/injections/color_block.md"
+hash = "880c992d3a79d6add33d59b663b675cc762d01047ecfdf10eb4a3f37467f5190"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/feyflower/trickster_extension/ru_ru/injections/shift_position.md"
+hash = "d074dea6892fe713465b9430f1327ff5b30a3d15fde174816d0090ce12619cdd"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/lunatrick/lang/ru_ru.json"
+hash = "72bb536703df8a9d0959145003efa724775abcc8cc23a50e6d70622f3eb53424"
+
+[[files]]
 file = "resourcepacks/Russian Translations/assets/minecraft/font/alt.json"
 hash = "c0287481edc5affafd356a8112fc3ce1e6ad36dda4dc58d9669f203562394018"
 
@@ -1930,6 +1971,34 @@ hash = "090d2240a51c0c6c4de508f1cea84dda97145d85b97e2b78de0554640bfa5e08"
 [[files]]
 file = "resourcepacks/Russian Translations/assets/olympus/lang/ru_ru.json"
 hash = "71328a388cff85728cabe2e3729e436a4db4c0a7a0403c92c847e49f96bdaf00"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/feyflower/extension/ru_ru/content/concepts/triggers.md"
+hash = "1ac7dc6530c7d1a9effe59070a98ac6d1869fac8294088ec59580cf66928f8f1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/feyflower/extension/ru_ru/content/items/mana/cracked_quartz_knot.md"
+hash = "f7a0e8ab89e9ebaee09a738c218a8e3e7fd843ba0cd690d65375ae815fb7f1fe"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/feyflower/extension/ru_ru/content/tricks/colors.md"
+hash = "86d696ec4b01d4c99431a15e3706a1ae62f9862e080ecdee14b8664e8efc55a4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/feyflower/extension/ru_ru/content/tricks/decorative_entity.md"
+hash = "51b7b88199200d5be8f1a10be4445976f1873f5e76c1f01074a9f0688a10e05e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/feyflower/extension/ru_ru/content/tricks/entity.md"
+hash = "ca708cfa88388f8d03514494129274430b25fe7f12eb9d3ec8998443f9b2c27d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/feyflower/extension/ru_ru/content/tricks/ploys/variants.md"
+hash = "226e3daa7ef64beb7cc30942be31c2ed550b2fe5ceef707e63b9a875150bf50d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/partytrick/feyflower/extension/ru_ru/content/tricks/sounds.md"
+hash = "ca60192aad9d48cffdb62c215254281f50f6ce5f1d61a2b06355bba6f3e3288c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/partytrick/lang/ru_ru.json"
@@ -2116,8 +2185,36 @@ file = "resourcepacks/Russian Translations/assets/trender/lang/ru_ru.json"
 hash = "c58d87035ffa81130dee033bc50dc9e7685892de644b31533faaf8cf87ee1bce"
 
 [[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/quaternions.md"
+hash = "73fff605ecf60163ffa099b8c10fb5255754f04a89f91c7550de5154e2c6e9fc"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/feyflower/guidebook/ru_ru/content/tricks/math-tricks.md"
+hash = "15d2921101eb77dd8af5e53819232db526b5c079423b76769ad30207616aee8e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/feyflower/guidebook/ru_ru/content/tricks/math_tricks/_index.md"
+hash = "d08bbf68268e964631c299188c37b6f8b203fab237d69bbe9db923f0927d642d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/feyflower/guidebook/ru_ru/content/tricks/math_tricks/caster.md"
+hash = "5dc6ed4c769d072a2138ad89f9b0c8488a681e5e9825cc77989d450727636c28"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/feyflower/guidebook/ru_ru/content/tricks/math_tricks/constants.md"
+hash = "6669bcdd565f68ab4f175a9e19bca3e2323af62dc89c2684f1a773f4b3bed84b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/feyflower/guidebook/ru_ru/content/tricks/math_tricks/entity.md"
+hash = "8941be04f90a2a30a1018400d89241c5357636e9d47ed74da5430089c58be6aa"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/feyflower/guidebook/ru_ru/content/tricks/math_tricks/quaternions.md"
+hash = "a53841a2f5c2de7e974c7609fa6d84725cad186b01f40d9320df4d0da775ca44"
+
+[[files]]
 file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lang/ru_ru.json"
-hash = "78d9dd96c17ad689991ee3d05ef2a246791085b3023233fb2fecfc5346530b57"
+hash = "d4817870d8ba82d8bbd0e3bad8b5391804ad44c8a3e173e08b6100efba891147"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender/categories/guidebook/ru_ru/math-tricks.md"
@@ -2148,8 +2245,488 @@ file = "resourcepacks/Russian Translations/assets/trickster-math-tricks/lavender
 hash = "55f1998bdc15921cd754e773e99749860261d790e89bea675d0e90849dca46f4"
 
 [[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/_index.md"
+hash = "2c4a177dec0bc1fc27ddf084f2ef5a0036c9dab7a8d365cf87264bc24db99c54"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/_index.md"
+hash = "a7532ea5b38312e6b5a522cd1899b2ef95c627f71283fe80217bf881daf1a873"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/casting_items.md"
+hash = "9e9f979e72b42be41d9aa770e524dd5b856f81b1a3d6a561670fc9dde989273e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/fragment_decay.md"
+hash = "afdb28fa1a33f0a2332f9e17398cfb3b0f30e8d44046e976c33dd28f3bb5cc6b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/ley.md"
+hash = "40ccefeb19bee668e571d0ebfb74a6ee6d762e2dd98298dde6c2716349595610"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/macro.md"
+hash = "1ebd7aff484c4dddb8c1bb137e623140de47c7fced64fa472d686cf53d1912af"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/mana.md"
+hash = "6d35e01d72d0c9e81b21305f9551dc8965aeef7439579f55fd7b8e5c0a466904"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/multi_tick.md"
+hash = "8562439e3471c435d0198391d9e54aad8b6be64a16dfad85c84650d5cf278a3f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/reading_fragments.md"
+hash = "65970f0391121791dd88449f087b7fed798975596a0bcad8a728ee2f7e1c09de"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/signatures.md"
+hash = "9aea1225e8dba88f0b74397a360fd7eaab64ee93ef23d2b238b10149beba91d4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/trace.md"
+hash = "22a6bfeafb0b5c81ade72be5816754122e890dca3f7493d5ec532f9e12a27b46"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/concepts/tricks_explanation.md"
+hash = "781e71efbb6a2e4160eab5564db2b008a1300618d369c547f4638ce4ca7d34f2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/constants.md"
+hash = "1fd3b9a6a5402c4036d4715112ba2374bacc57da0e9734ca3b2563ee90ed2d9b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/editing.md"
+hash = "fdb6b3d1c1c081b20c84e1f1b5301be36f6068bde1afa24c40b8ea145f5c835f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/intro.md"
+hash = "c7e36dfadd3d70a79d024c435c449aba0ebc21999cabec91da01b486cfd8433d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/_index.md"
+hash = "070d04ece98cac07f201753931a68777adba855b74f04d3d213b62a22a2701d1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/feyflower_petal.md"
+hash = "98aa83bc4108ba5553714309de433f4634f324d3eeaf8043680237f6245825fe"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/_index.md"
+hash = "6effdced3ef57fd486d4e6c8f31db3d65e31d60d5cf6bb5b4c2834a78861ea2b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/modular_spell_construct.md"
+hash = "238d7af709160131a93f55ff85a6fe10af5d1a560367716b01a9c261b85c2899"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/ominous_spell_core.md"
+hash = "56578d0ec0b09a270198151f55567de520dec009fa8041d195e8115fe56f3e87"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/rusted_spell_core.md"
+hash = "d1edcd79ea9accfeefbeff5def36fe249e1003759cc7058454ad09ea8184d515"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/spawner_hint.md"
+hash = "4369374e8e5fee501328740df56bbd7209350637015f669907e42f988eea86b7"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/spell_construct.md"
+hash = "8ead3e7c18fda3d8fa1e4ebd005466d2268ee056c269e3841caf9a9680a719c9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/spell_core.md"
+hash = "99cda31f97227a4afcae58acce33609e0b607b4f7ccd38f0c3cdb61fb322ae39"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/spell_resonator.md"
+hash = "9865e056f13112eb3d30ffd3c592e2c54a91f74ea44cd70707593035c39c9655"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/torment_spell_core.md"
+hash = "3d05c91f3591fef1132563ba9a167563ca66c022bb4698229b384433609cb3e9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/torment_spell_core_shell.md"
+hash = "ba80009abc61e8000a23c88c7cd51ed591b82c3a521c31b3232ac4477f82a981"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infrastructure/trial_chamber_hint.md"
+hash = "702a27184de657f0202c5a03c6fe760bae4e975373dcc2fa5db880006c08f39e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/infused_ceramic.md"
+hash = "1a762782aa4101cccad2595862dfe9644aa07829d2df7348608033910fddcfb3"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/luminous_bottle.md"
+hash = "9a1a7d09743547eda96fab7b5c361071325d6546f4c241789a9813f0cc827584"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/_index.md"
+hash = "c16dfcd76a3704435bfeaaafe87a4f2c37336997aa12225e26afa922d33dbcd8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/astral_hint.md"
+hash = "bf02dcb7bea2d1914fcc9a4641b28be3181373bc515a050cc88d83ddc0ba9e76"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/astral_knot.md"
+hash = "e2ece96031d314721f6f270943ca57ba1d4b43cb4b2f555418c7606855f2799d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/charging_array.md"
+hash = "df708be730343674264320fe1dd8da1c198e7cc113fc9a039f440976dcb267c8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/charging_belt.md"
+hash = "065942f88cf244e553af4d2ff20cbaa99ebd95f99d6f550d92568c04cea1af21"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/cracked_amethyst_knot.md"
+hash = "f2840b3ac769ff48d73fb9ca315c8f9f56874f08d484edbd8dc660ca18df4ee9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/cracked_astral_knot.md"
+hash = "37d3cf514c44b3ff04d2c8f6f2de35eb1086ed9a93ee8e9e100a6c76543b25d4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/cracked_echo_knot.md"
+hash = "9351e30c5e2ffa3e236999ca9fa671df7e0f10acdaf8dc576bdfd5dadfdab6ec"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/cracked_knots.md"
+hash = "002de8e78c25db0a82d7b8e7f4a425d5bbab03f1a95adb8eb7217b107f6ffbf2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/cracked_prismatic_knot.md"
+hash = "a0087c2538dc45204a169e1bf1d0d5243d96ec14b6d516d9998040384bfa8a50"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/cracked_quartz_knot.md"
+hash = "869325f938e4a1ce47c9ee23d1e04fb7075f81c9df6792a90ebecea81a27b7c6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/echo_knot.md"
+hash = "e028f796e05d79678d949132c1cfb7086c4dad5a0bd173711f2ee68acafcb95e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/esoteric_mana.md"
+hash = "3c5c1be33e035badd358a2134288e3bd67ecb116c676c101ad7a8ee98b6a2c3f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/feyflower.md"
+hash = "49f92a8cd63f580ff7f7d08d0f7cebafc46d0726d8e21bc22810879d7cd67452"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/knots.md"
+hash = "6b7abd318f3d7c21987461de0cecd022e757501ada29d766c4cc0c1aae4bb5ed"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/ley_linkers.md"
+hash = "412a2b90d55564f2ba80b444a4659d2db1a446b238b4c15492f7ab78b8fef286"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/prismatic_hint.md"
+hash = "8aa06451636115cb89f9a0771b842092d9c750352b16e2f504173f6006a151d9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/prismatic_knot.md"
+hash = "eb48a13f2b86ec710d2dd95fb56b30088e7797747dfa88ddf2b4c272982166be"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/mana/quartz_knot.md"
+hash = "8f6da178a1c2a0cfdb5ab6ee0fc5ace43ff31cb28945db786ffd6f849c98f6c5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/_index.md"
+hash = "565a99d3e4e4174590eb200a09523b9765b0480e20dc1f3b08be1b49a9ac34f2"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/hats.md"
+hash = "d269664bb64451b8789b430c1d5969e3f3e966d32bd96b6dec170b6c6f084dd4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/leash_and_collar.md"
+hash = "a7d7c628bb6d2adf75703169cba3c7bb2f81216d5908cd2d13a3cbe3e275bc8e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/macro_ring.md"
+hash = "a4358c79e52743c98cab1c93172b9240fb3cc4ab4d45dc0a1dd5588e58f5476e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/mirror_of_evaluation.md"
+hash = "41b55385afc9aaeeef45326491803cf0adda1859db03d6b17b4152f15db44efe"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/scroll_and_quill.md"
+hash = "745c0bcda3c3dc0470f992297cf349937dafa9f5da5b8c92ae4bdc2d6e03b4d9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/scroll_shelf.md"
+hash = "46122771507b472d4f5edb2f2e60c1094f7dc7b6d3892926f348cbbe56cd9b62"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/scryglasses.md"
+hash = "f030d3f1c0bb41c1b900b132f49ab523f8a2bb1bb9acd662f398622d130e7a1b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/torment_on_a_chain.md"
+hash = "0ffb3e8379433330a787733e33071a05fe514db26258b01a6ed514b8b59f7213"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/items/writing_casting/wand.md"
+hash = "84927f51e9c551ffa4d6c02dc6d05d5f0f6bee3af68b88c05eb422f0fd94e6ff"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/mana_types/_index.md"
+hash = "e128d8fe3c70dd4a355186eb53c35bee07f7826c699c0830d9212171bf430b19"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/mana_types/color_mana.md"
+hash = "fb64e12d020614b1df57c37ba0b315ef7c0fbae98b1efd5d59b99cc3387600ba"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/mana_types/impotent_mana.md"
+hash = "1136bc2e6a8b99a597fc279ed206ebbbfd3ab6841b8075dd0211e9b58f01b1a8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/mana_types/mana_types.md"
+hash = "a5e135511f292b515a6b22df40798d77bece962b5a5b8b6f2e9261ec0dcc82ab"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/mana_types/storm_mana.md"
+hash = "be7268049100b92810cf55a01d08446ee04f040eeb6890e6c5d37d8ed154b9b8"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/this_book.md"
+hash = "adc0d39f78d671c08a9bcccbd59f38e4ab96c4271fa632e8a95708bb27a45f1a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/_index.md"
+hash = "ebdecf9e55b49cd7f39760a5131a71cc2a10a9b99ac3980ddb5074cbc6bcc2ef"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/basic.md"
+hash = "b924700fd6360251acce4731d3af3f49c1af859e6808de91fe89141df3808c21"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/cost.md"
+hash = "7a271c43409115c304c83b41c9ca8456d05d4fcf7a1649643180d371464d0311"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/_index.md"
+hash = "3a237964b6bf273f492fdfd1892c04ff5d80647da7dc145f7dcc776926e1a242"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/arguments.md"
+hash = "376764eab4ce1fe9c64bd9fb8367478700ab719afcf2b8f33bcb767aa71eec45"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/block.md"
+hash = "234a6bff7ea64aec69508d1cb3e4912470ad7bbecc008fdbebf3c2b60aa0115f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/caster_tricks.md"
+hash = "16a2e943876287c7a2a63e197bd57c752e6f4a8c352135ddd2ebdb1c6622871b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/colors.md"
+hash = "f4f38735cee8cc8b0538d55315e9ebe6c80d87555209cbcad4626544983bcbfc"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/entity.md"
+hash = "c6a19a7af85ff445eef13cb6fc18d1b2f87cffce9b9a365d4b2d0252a9b832ac"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/entity_locating.md"
+hash = "d6786d4421f3ecec04c9a08db76f55977597b06bd9a50c1fb431cc6a59a45e85"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/inventory.md"
+hash = "c19026d5479d6eab5b8a1790d4977ea4af8ee9090584f70c9d70fff2a8bde206"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/mana.md"
+hash = "84050a0615143d8e8b2d296d98ce6cc4b027bf73da133ee01b7e21dff6bb4ba9"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/misc.md"
+hash = "4df1153d35b90f79bd15bcbc77d4357a2fc3e9038b3375ba36c9e590614e290b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/delusions_ingresses/raycast.md"
+hash = "1ad8916cca7a2d9363c00572d72b58013563c8f9a5c67cc53a05f2bb4125f31a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/displacement.md"
+hash = "3a42b073eedc21ca9f795bc1baa527b430ea63d81a3505970a23c2e4f4948313"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/_index.md"
+hash = "77e05b9eace5487200a1d83d1b96da4c965ded99a775a589b23e8c0fa7f017c6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/arithmetic.md"
+hash = "7c4c6a9086342d3bb481ff78c2e45c1340f272b68048a544e1b767ae8f2594d6"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/boolean.md"
+hash = "b8b25f821eaac4db8b6aedd63e6d07c74bceb6d1ad363c3d32bf675b30c47a4c"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/inventory.md"
+hash = "9e404c8776e304c9da053b279479321e38d14c0a791472f07ffa8c3dd26477ed"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/item.md"
+hash = "2a89e93288c6cfba40fb4589e3c12eec9426371ec6887c5debf79a37e43a1204"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/list.md"
+hash = "cc178cd0bf3a108f7909ae37d0c0d8e2b51871cd329c02b8b2fffd719163c15d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/map.md"
+hash = "e152fcc67474fa952500dcba9c2eb5e55c335f5c786aacf859ec4f9c8c216e79"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/misc.md"
+hash = "b72a9f9a362feda08e36b6aef06dd9e1f2e19f9d202613fc3564cac61981cf59"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/tree.md"
+hash = "2138cc0667bf9f0be312e817a4d9f4feec9dff5a721e3c6c4f3089e7139666ba"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/distortions_stratagems/vector.md"
+hash = "3a60639037a5a902028ace429d63b0c4824b4afbb6923d1f1531db44f3fb1f66"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/functions.md"
+hash = "778e4cae5e199ec66592856db272f0a90ce8f017ea8ba6f1a6551c5150815d59"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/imports.md"
+hash = "bff87a8f45ead60ec9bf06767e5c60119fbc95f65fcf16d89e3db9df87bb2d91"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/_index.md"
+hash = "f1f588e1b52b7475721bece05f4e458a3aec21916fe6aff0c390425d71e2d28b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/block.md"
+hash = "f5ae06d53a5329d1878c65b5b4a7ece409ff85ed8d78474e9ec3f2797206558b"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/entity.md"
+hash = "b296e8b2d1bbe2da95ce9ae57a0b472d1f0bb2232f516c0efaa6930ac4e1c0e4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/flecks.md"
+hash = "d746bdb0a96242d88c2832e1d865b1210c98dd9eebbe65b2e40b37e5513d2684"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/inventory.md"
+hash = "2cff2cab31ad46c38d94d0554b5a26a2391f141137091a189d44073fd323c6c1"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/mana.md"
+hash = "0158abe30b4edaa6204550862c2ac7786aeb4e138b4f3ab66936986a16579622"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/mana_generation.md"
+hash = "ab0519e434e148af11d1d0b0ae08f1f49f683fbf0e6fee1533e355bd0076a101"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/message.md"
+hash = "4ff6b126f2283f03fa59425420317d430fc67b147b694083a40bdfb780601453"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/misc.md"
+hash = "321035375f9a9b429ff550e965b25225b03e2e9879bc9b141195cf44f19d5bfc"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/particle.md"
+hash = "4e6a2d7a65b313c6eedd9068644ccf5d0e90db5765e3e040e7901c52f479fcae"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/ploys/projectile.md"
+hash = "515b03f3bdf70169090c36a08684b92411e6166a757cd7cc62824c8e77f7fe67"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/sable.md"
+hash = "b1b8eb617df07a81870ce1d8866791f4c73c3321a992c1e85ec882c50301bfc0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tricks/transmog.md"
+hash = "a7de969451cb32777a77a548aa3200306ee0330236a167c8146711e604a65045"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/1_getting_started.md"
+hash = "4d1e5ac3bf3dfcb15c9a822e405cab76579bd7aded668807529777f03fd139ce"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/2_mana_basics.md"
+hash = "3d273317ed74e4cbd03c9c4e2d9a5b9edd31c527cbd80497ad01217f9389005f"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/3_first_spell.md"
+hash = "9c0dcf2f1e61b06b0e78e57f6553f79314d5ff589f40fdccb3f4719309e6cbf4"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/4_easier_casting.md"
+hash = "b4ffd628935213608f42cbfcafb7ffe0c79698c38364ae4ed1508d9f00bca71a"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/5_spell_structure.md"
+hash = "060553277ccffcd1e1a6af9501822be8a53f506afcc1d5a97cee8c7361a1d907"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/6_functions.md"
+hash = "2a97049759115869cb77fdbc525cd57016df46cfe441f4ae5566e43e48549470"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/_index.md"
+hash = "00eca79e00bdba5364549b2ed242aee6113e796038febaef48c72499c37958a0"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/content/tutorials/advanced_recursion.md"
+hash = "de1ac7fe69c9a3d3ebd153f9a2da22b3f8bc93d4b5c236f536e66c06e714c2ac"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/injections/feyflower/charge.md"
+hash = "6c5fa2dd110eaad5d63907994d7394fb4b6cb80541e4435c8fbd83e873baaa31"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/injections/ley/ley_linkers.md"
+hash = "cd26c4d84f23aa1e5c7950e3b1a58c46d11abb0d4f51beb2e271df83f3a8aea5"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/injections/ley/post_petal/ley_linkers.md"
+hash = "b34712d33aeff514a9b99fe69e0df05d8005d2cde352f381307b04cecfe89a2e"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/injections/ley/post_sender/ley_linkers.md"
+hash = "2dc08664f9bbd97d4194629788eb0f2360e989229e998374ff6f820c78e88e32"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/injections/storm/add_velocity.md"
+hash = "e001dd39c54307a6a1140d446c55c32b54201ef868e864040861c0f6e2b8621d"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/injections/storm/summon_lightning.md"
+hash = "d8ee6fbddcf949dc8f589b1809d0d68c8f5af74534fd6d0b2203de8ad1b0cb73"
+
+[[files]]
+file = "resourcepacks/Russian Translations/assets/trickster/feyflower/guidebook/ru_ru/injections/storm/summon_wind_charge.md"
+hash = "e982b14e15bdf2852c43145b0f46b156cd67ba9a57c5c097458fd8dce407b2d9"
+
+[[files]]
 file = "resourcepacks/Russian Translations/assets/trickster/lang/ru_ru.json"
-hash = "edaf273e5c61d669de1086b1d2950de33a90274bbfdff94d778b4026679caab2"
+hash = "928ac2735ab9e925832b804f400cf1357b28d4c31e517a95b9435cc0b7d0596e"
 
 [[files]]
 file = "resourcepacks/Russian Translations/assets/trickster/lavender/categories/guidebook/ru_ru/concepts.md"
@@ -2621,4 +3198,532 @@ hash = "517a30d97df05c28daf10532270d59110d0184137fd9877f155e016202a6887c"
 
 [[files]]
 file = "resourcepacks/Russian Translations/versions.txt"
-hash = "10414a61109e483022035fcf3af09f7ef5e78cc33d96183c871b95fedd70cc83"
+hash = "350ef81b7226a6672ee48b72e6bfb16b6b8c42a108c2046ae29f46cc0cde7984"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_anvil.json"
+hash = "fedef4329be64b73a8d6d0a498b281d81662319caabc27aab8f4635be96534d9"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_bombs.json"
+hash = "6f9501f57333a1ff7b5a7eda9812a25d2d1d9a37f9a4f95a64de0f3ea75630a1"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_burrow_anchor.json"
+hash = "61565aa3affdccef9bfed2401e37df90209cb928d24a8b2dafa9810f58b2dca4"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_combustion.json"
+hash = "62d75847b89914cccbc7e8fe495b2312dce12c3f8093d3abf79fd0ae33b4e605"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_comparator.json"
+hash = "e9e6da970ac5976066a76c9d67b0a938854cdd4361af3a051117b2d0dcb2a400"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_compost.json"
+hash = "2c4dabb4b04f069fbc253e7b5d093c680d6114c90379523393ad1add622f7107"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_dust.json"
+hash = "f38d0012a0a0c04a981e0ef77069521fc95fa61557cec86ed3347e30e0471226"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_echo_altar.json"
+hash = "2698edc4e030b2fb54c1563b0db1a4d8285ac982e2b72ab99aa801e450000702"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_golden_air.json"
+hash = "07577666d57c5c3fcdc5083e03a7225efe05f223a408139cebff0bd325dedede"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_lighting.json"
+hash = "c19737df5c0f8bb44ad8d269f69592f2ad4fb354d9671fde1df9aee48d8c8edd"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_membrane.json"
+hash = "d2178c5f745baf9b85337520cb10734305151c5ecb4871460bddc5d2f9fd1097"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_monstrometer.json"
+hash = "3bf7bd5262a730d74cec44ef99961cd182c213a9e5351c54451f9c3e3c5a42a7"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_opal.json"
+hash = "9c8419e6fc20155215eb586fe943118aa2828ba4a0c4326cf294e97ac6719411"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_salt_compost.json"
+hash = "a63c0db833b0a19e06c7d0a0d597db3a4e5d65ccbcee6d283af3eef9d582dfe9"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_salt_powder.json"
+hash = "d3d2c6b432476b839c684e05cad95a952d660171838999f4b2076ec3516c674f"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_shadow.json"
+hash = "1fadb5e5d610a72c5740ad6cf99c5b20e44b919174ba6ce628648772431b7969"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_sparkle.json"
+hash = "f7bc6211a16496942f251c8c61be71ff58790894631698d1734d55c197dfbdbb"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_lunatrick.json"
+hash = "24bd233dcc8f283176750c082281a5cd9dbc24b920e0081bd23ccbc320bbc2be"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_mathtricks.json"
+hash = "4560eb1bd5e6f8517bab215acb1760b03d0af0aa226aa5855619db8b6e424378"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_resonator.json"
+hash = "69e86f881aa6968e3bc956859cf84c85ac66b7fa3a771d3536ebf23dd752e8f1"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_slots.json"
+hash = "081e8d12f6f5daa5aa097c832c90b7357b6b7c08a65af62439f4ce5495b94e09"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_spell_tree.json"
+hash = "fa555a4945b7f453edbe114eadc2e1834d69ffe923a8e084c30fd9cb82d5ee02"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_artistry.json"
+hash = "99774ec5990db13828bf784a055e9486d60f7007e2dd3b25b072bf56d2efb465"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_atlas.json"
+hash = "fc3fc6349f801930da83cd8d3072e3f027e665a483b2259240b570b68473bbdf"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_backport.json"
+hash = "76f0bb0dc1e7a5864a6aafe6473810f6278643897fbe06b5acaa76652b739d4b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_bear.json"
+hash = "fcf2e7f62961dd7cf95ae4a226e46ca88de4d94f242843a9d51e2bb06ce9e53c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_copper.json"
+hash = "50ebf74655a771e15154af0208aa5c9b67be9c2b3531b6769597dbf87c7a8b2e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_creaking.json"
+hash = "6978323d7e17f6342e2e8619b03a6df6d36422701c95690300abef76a03dbd0b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_dandelion.json"
+hash = "5e71b2f3e70b88e6f6921faf3153138f1354bb20abdf583c80f674b1a74da3a1"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_flowers.json"
+hash = "cf70a4769b00113365aeea8b9e4b5f16e64820d35f4b62c8d881532e2936832b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_furniture.json"
+hash = "0546dc2e3f23d7d1e3a6554c8ddbd37e461283973a8de60c88eb1385cceb2a19"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_gateways.json"
+hash = "f10d1eb88ee75d9b8ec4928209c2ceb2871a9d698c30a8b85e7f5e3567a09a1c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ghast.json"
+hash = "f8b822c3a922d189aa8fb43811209132395648efe428e3c4a5f71d70b01e00e4"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_giraffe.json"
+hash = "36c96406b06e27e68e891133484b097eba25f4ecd3273fed77dd71fc3f16f63f"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_barrel.json"
+hash = "7e41461b78c5e2f00215b1fd720c4bd296aaf260d5749aa657e35fd3857be072"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_candle.json"
+hash = "984b15cc3ef40050f67054f0478b51c072a5096697f558f771a9123f2c4ffe8e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_clay.json"
+hash = "8f80492415a515d9f15d3bd9f38091ec66bee35cf6efd6225afa71de9d07e675"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_coal.json"
+hash = "7b08419c10ec92b1313cd64584fb6f11406b81479b299778ed1bf0f0c45e8a4b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_hay.json"
+hash = "db830b3b25500bcb35bada6f9f3f58e0b097132b2bce8c6f42b5175bb8643fdd"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_honey.json"
+hash = "52be26446994428ae0c74ee0d759547ebb60ddcf8650a271373ac9f217ddb67e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_kelp.json"
+hash = "0611d8f81ffdce4e0e21c29068db541720c34bdb8e5474b69bc515f6a6528dc1"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_netherite.json"
+hash = "f3025467934eed828d9ad56057b12161de62cc27bb67d565985caef4789a987e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_slime.json"
+hash = "d7ac51b8c70542cad6ba1fe60416a161b6246aa06bc82a668a1a95f5aa769da2"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golems.json"
+hash = "18087fa5c5fdedefe2b893af431ae47c9cafa58b12f24899d0c46ebe7cf0bdad"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_graves.json"
+hash = "e46363d8c60e42a4fa7fef4f3bfc990244e97b65f69b3ba63c49fc2fafdc6ed2"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_fighters.json"
+hash = "76b89729284b87e4ecb4bdd4de57b20da4862a112f588379c82369605de94aaa"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_gem.json"
+hash = "75aa3a07bfd5e89218319dd4e75341b0b9954870e661848642e60bc30ebd109e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_magic.json"
+hash = "c76e7590548f8e7a6ff52767f5800b06c504e04b35719fe815e67b0689d939ac"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_sites.json"
+hash = "a071fdcc0ad10e7745507467da40d92ced7e18d376c257bf55d6f82d07c15e58"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_support.json"
+hash = "5f3f55f2fd9299614cbdc880cba759caa42d7529d8a510888eee46b78e3a5e86"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_tools.json"
+hash = "a6b14d670804c40684d5db4d6ff5766e2f684e857ffb174a49435432dab49d16"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illagers.json"
+hash = "6a4c4c833b3efb23db6998712fe991ecc81246ecda025312939292f056548013"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illusion.json"
+hash = "99c86f4d34866135e80acbba3d9dcc92e5b1054fa1340cc9e53f29767fb1fd09"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_imbuing.json"
+hash = "33738de52431b14742991deed77a04947ee76aca8d68583051fb6318e2b3fd25"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_insects.json"
+hash = "1afbdbe04e0e2ae0c9542a4f433ab72b6c183a6349895caa5fb20ec097b227f8"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_invoker.json"
+hash = "2288c01b03f28b470207f0b351e60abd467b8004a5f78578e288e3c64b011990"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_lights.json"
+hash = "5864d3cddc2ae8fa9402930b7e6724285e20e58058d2d56ff4ff658af84400cf"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_lootr.json"
+hash = "bb1d38bf6a236157a13140ceced140243cc44908156d021019f28082b7f1b54b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_magic_fire.json"
+hash = "d54027183b95c10de37dcda0fcee169948f7db6c1f8eb99d12463debc457e63c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_nature.json"
+hash = "9f61f2940bcf7fa56c1d5e6b6273bf2faeb7baedf4e5659ea6b412110ea422f7"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_nautilus.json"
+hash = "85417565d50d5028cca507cb821a751daca86fdef2d0d5a6fa5128c31e81f48d"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_platinum.json"
+hash = "9447d1d7c8527ef38ba3f4190279c1b8513575500ad95bbcf1b1d86f65193749"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbit_life.json"
+hash = "20a3f13e9a3dd7d378257834de482588201f19f4bb3577d07514fd41a1feebdd"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbit_music.json"
+hash = "27e54dc7e48854bb9d534ccb0cca3c5e9db6e0527c07c4eef366444b2a27582c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbit_trade.json"
+hash = "9b6fb4f046a4bbfe63ddf8d509e3f5e141c90ecc86b8207564ad6c838c74b80d"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbits.json"
+hash = "331cdcebbcd3c2a6cd9c31701690f35c1296c69c2afa4911d77d52704267a124"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_spear.json"
+hash = "1c0692963a942fe5de0e374a22a01dccd20e2cf0688b07451fe8fabde9076eca"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_start.json"
+hash = "1a3cd19e18287e47859a864dfa117b365cce45046c0536e9a9aa166bfb7127b4"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_venom.json"
+hash = "3cfbb0afb85bb3ba801fa237831b5ad8b28f304dbf2bc7ec71051ab20b6b2349"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_wildlife.json"
+hash = "e312c6df236b019712f9b42f86630b7d0455c9ffa9c57ac4cff4bb9ad3ecb0f9"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_aquarium.json"
+hash = "ddf09024c75343203b5a66c789dfa44ec26ca47efd55f42a531732c7c34763e6"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_bone_meal.json"
+hash = "5713a0b83971a1d0532766593aa85beb16ea1c7371418db50790cf682bf434d1"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_cooking.json"
+hash = "79a822c7d674fcb8b5e0a75ae6cd1f67f14729734415c3212b89d1c72dbbbf3a"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_eternal.json"
+hash = "eb1121952eb7e1b494eab56d6b9a4ce5867cfd40f66d0377c5707e5c203678c4"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_eternal_tools.json"
+hash = "d0302365a9ad1d818f541421ceb7d1224d0b4094d019e7599e30cc07f41819f6"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fish_danger.json"
+hash = "a2629774fa30129098f7a3eb6d73a90cddb838076b44b0da4e1e8483fabae10b"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fish_materials.json"
+hash = "13c5adc825203de99c07cfecd4d11ddbe2f3d3d6e2062ec9ba81d3f2681a6285"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fish_types.json"
+hash = "757459da311f5b4c16275fdf10f6f6dee2d2893ca2177122c9ce470d01c7bd60"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fishing.json"
+hash = "e83a6f25e4610174070ad416a2d1287b135e4aaf5c8b8c5f209069282f0b2b96"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_kelp.json"
+hash = "fcde600211fbc3bc6431258f7dc99f5f23205cb01510590ac394a55249acd0d3"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_landscape.json"
+hash = "fe2e04324ed4cd3d0d391de80a75f10a0775e7f08a5ae835a8d45ef4410904c4"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_lava_vision.json"
+hash = "ca4cf6835f28337a253172d29e458ae51affb424a8320eb4d52e370fc77eab5a"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_live_fish.json"
+hash = "f797b743e4b1a21356e6315b7d99f411747660616641e3aedf31f50afffec836"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_piglins.json"
+hash = "178190f8bc387bcb99decad10c264af8a5544291d2e678e88b07c4b2da117e8e"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_soulsucker.json"
+hash = "826529c54d35d9c7389de4ddf3f3dd5450ed1d6697e8b1d0f6650a76104f7e52"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_sponge.json"
+hash = "ea5dade1dd2b76dee28d30af8f6a58bc5f8401c5d1699e99c0994ae8d0ca0fab"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_start.json"
+hash = "eea504cf0b83c54036a0de6a66ad239579e096e157ee9f0a2aa1f8bc3c4d862d"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_warped.json"
+hash = "04e2772de5eb48ddbb613cab638f2f642359dacdf860d70c40f3b97c34b1b2fc"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_withered.json"
+hash = "72662c0bb652d1f4005e50c3e64646f82652c530ac05643419f3b2b4621dd5a5"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_altar.json"
+hash = "0031d9701ee2f6b59ce1082fcfa6bf4d434ac22d0a134736860d4ea5585a92d7"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_anchor.json"
+hash = "8491733e1eb2bb3d94f98242dc6fe0a2ee114fb18affa24b5fd87055a717951e"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_armor.json"
+hash = "5f61b87a19ca675b05633f96aa9299b58a8077d9ccdff60ef3ffe3d2198c53c6"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_armor_effects.json"
+hash = "3b6bc277e70e1434952b51304a7df3ee693e851b33e41e348159a5dd5a3fa660"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_armor_recipes.json"
+hash = "4196ca363c3a4ac07d78173fa8912494c990852d0b711adcb327eec04f5e5c74"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_botany.json"
+hash = "2a3b917426f6e46d1a53d54ec31e9117fdc89a0c334fb90f4f97cbdbd386009b"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron.json"
+hash = "db0d470699d294760f1b0e057b406b1a795e6f3f38ea99a7aebba0e09fdfc71e"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_1.json"
+hash = "2f3ddee636ed4b35ad6e7843ac97b5d7289287def7ee2b812592b326f7b00515"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_2.json"
+hash = "2159ac1a8e71eb5d3db958d642fcdf1365eb97635a8e18479a3f9ee7160db88e"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_3.json"
+hash = "f6e309ab04a691bddefda63bc26b929913c0356caf9c5455d35a9d92714cb1eb"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_4.json"
+hash = "f838a12679dc3685c45e89681f729179842d0f11c6b731b18e3c28213b592f35"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_5.json"
+hash = "18d2c2cb3f64659e15a4930a269596efdc5ed0e9c6423a982aebc2286fcada22"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_6.json"
+hash = "9ace7fde5c1656f602e38a53ae90261bb1605613ecd3a71cba376a3caf1ee65a"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_7.json"
+hash = "b8ecce6ea6b66b0f89ea6cebb86ac1908e9bb6abf7da543e65e93dd3a36bdb65"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_city.json"
+hash = "2fd9cfc91127f7fb18371760332316cc91a740c2146c73750c906e144aca16c9"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_consecration_materials.json"
+hash = "50e0d7ed81f4d48443af6eb8a2d3a6fef1e3996892797fb6cdabe4eda1e24688"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_crates.json"
+hash = "fb8f1051b486ed9b748887971bdf92c6a414ed55a6b15d170943e6dec88055a0"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_dark_book.json"
+hash = "5d97b7f63dad5b107d8cc31c2fee56e6b1ec37017ba668e5451615906378ac65"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_divine_food.json"
+hash = "fdba71958cd73f31fc146864e31b464fb74a8d51c78252f9b834b67a1ec559dd"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_dragon.json"
+hash = "199ebfed05d0db44d0f899bad45eae2dec04338f11014c6cbeb050861903d1ca"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_empress.json"
+hash = "a722c865437d9f46bf280318f0474539a68001b28f871202f29a9044817e3405"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_fishing.json"
+hash = "b05939a183a0394a3045781ba0c4f49d660aa06dfd93225bc22581d0f494eb04"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_flight.json"
+hash = "f834d662060c0dd6ebaa26b00265a6ce66a56ae3d51c2e073790490079f98796"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_hallow.json"
+hash = "b10ab5ffae31b8fb0dfc66dc800c71252dd9ebec1a575fcad570e1d156d15414"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_islands.json"
+hash = "709d138d324406b772511fafbc2716d3f35ae5b0f1936f2d9cca3a005dbc6ab7"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_pack_cores.json"
+hash = "55c0d473e9727ec21d0aea9f78f1091033c785c28d909cdbf344d57cafa664a3"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_pandora.json"
+hash = "57740c6a3e8c2c8e776ac72b72809fbf631c57cfb8b3eba8192e1c20d1b6c072"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_phantoms.json"
+hash = "236f2bf9ce524efaeca99b2861abd914f74306350c16cf0d016792e0f9063ab1"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_plating.json"
+hash = "c6d9eb0ba8c1a2778041c21b22331e6686460f4946258742dbfcd093212c0676"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_repeat_dragon.json"
+hash = "33fd4871729f6d6842f0d2b41d1020671520512ab6334c006ff5d8ae907cf64a"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_shimmer.json"
+hash = "4ae209a435ff6604079561c751176d904edfc1020467c992de6fbb7d0b115ceb"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_spellbooks_reference_1.json"
+hash = "678e843c7148ba592543c3ed833e1696f1a571d3df978dfc4259a6cef927927d"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_spellbooks_reference_2.json"
+hash = "92d7b4cfd882a6ee0519bfcf04327a72c7423ca4be6782a6c18e5dd97810613c"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_start.json"
+hash = "d0705c54df6dc18df5a1b55ebe55d36310ff573aef30e85df4285618434df2de"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_tools.json"
+hash = "1a1521b63988810cdae87a698ead570498f6d48518375d5cc809d86139488af8"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_trinkets_reference_1.json"
+hash = "8a2d7ed933f60609d94d279cec3527eeeab3959c29636f29512d6749f036a1a1"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_trinkets_reference_2.json"
+hash = "0689665cf35e361c45af663d841559106a51cdc0b6b8ed37b741d84d0ae88884"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_trinkets_reference_3.json"
+hash = "b07f6f16049642ed7556932cea6772a05296904452525cc130cfdc043953c873"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_village.json"
+hash = "0da58176fddfd908bc6926d336383670b5de606a483307803ea1cea5858175f8"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_vitality.json"
+hash = "5e810e9fdde4bc7cb50c7524c7bd2837b7043734497f83b66ac049a84b05ebb5"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_weapon_recipes.json"
+hash = "bb4cd2c483842c27c0532e42137111ed00804ea45f49b2c38de6e3e1cdc77e97"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_weapons.json"
+hash = "afc683ab85cc86638e8a1ddbff6a69455eaeb5923fac344670965d540e24bdd1"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_wither.json"
+hash = "532d5073090088b30215a4513f7b4ab436ab4b92a237bf0d282a41d01c567017"

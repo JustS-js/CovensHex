@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:lumiere_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Светокамень из компоста\"}",
+    "subtitle": "{\"text\": \"Люмьер меняет результат переработки\"}",
+    "description": [
+      "Не обязательно идти за светокамнем в опасные места. Начни заполнять обычную компостницу растениями, затем примени к ней **осколок люмьера**, пока она уже не пустая, но ещё не готова к выдаче.",
+      "",
+      "Дополни компост до готовности и забери **светокаменную пыль вместо костной муки**. После выдачи компостница снова обычная: для следующей порции добавка нужна заново.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          162,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystals"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

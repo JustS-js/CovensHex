@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:soul_sucker_boots",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Soul Sucker Leather\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Soul Sucker Leather makes special boots from five leather pieces and two strings in JEI’s pattern. Compare their protection and available enchantments with your current footwear.",
+      "",
+      "A living Soul Sucker can turn soul sand into soul soil. **In this pack**, this respects the mob-griefing rule. Give a captive specimen a dedicated enclosure and expect changes to its floor.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          216,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_materials"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

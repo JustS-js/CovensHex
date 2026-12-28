@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:phantom_membrane",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Не забывай про сон\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity добавляет опасности ещё до перехода в Край. Среди фантомов встречаются увеличенные особи. Если ночные нападения мешают возвращаться с добычей, устрой доступный ночлег на маршруте.",
+      "",
+      "Мембраны пригодятся в ремесле, включая рецепты на Алтаре проклятых. Для охоты подготовь ровную площадку с укрытием, а после неё поспи, чтобы прекратить обычные ночные визиты.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          54,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

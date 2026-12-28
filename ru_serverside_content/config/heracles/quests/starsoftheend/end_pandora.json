@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:barrel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Бочка Пандоры\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "На Алтаре проклятых **бочка, железный блок и золотой блок** превращаются в бочку Пандоры. Её содержимое случайно и может быть опасным. Открывай вдали от жителей, склада и важных механизмов.",
+      "",
+      "Подготовь ровную площадку, свет и путь отхода. Место открытия влияет на некоторые результаты. Для первого опыта достаточно одной бочки.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          378,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_cauldron"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:pandoras_barrel/place"
+      ]
+    }
+  },
+  "rewards": {}
+}

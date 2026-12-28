@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ancient_debris",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Heavy Mount\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The Netherite Golem requires ancient debris and a carved pumpkin. You can mount and steer it, using the jump control to prepare a powerful attack.",
+      "",
+      "Netherite scraps restore health. A lava bucket charges it, and a gold ingot adds gilding that can be removed with shears. Test attacks in an open area: they can affect several targets.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_kelp"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

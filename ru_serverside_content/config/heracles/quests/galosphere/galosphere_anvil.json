@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Наковальня ещё послужит\"}",
+    "subtitle": "{\"text\": \"Ремонт рабочего места железом\"}",
+    "description": [
+      "Потрескавшуюся наковальню не обязательно сразу менять. Galosphere позволяет **применить железный слиток ПКМ к повреждённой наковальне** и восстановить одну ступень её состояния.",
+      "",
+      "Для сильно повреждённой понадобится два применения: сначала она станет треснувшей, потом целой. Держи немного железа рядом с рабочим местом.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          162,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_palladium"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

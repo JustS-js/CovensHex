@@ -1,0 +1,13 @@
+name = "Lunatrick"
+filename = "lunatrick-0.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LkpPpXDe/versions/QWQFkh7f/lunatrick-0.2.2.jar"
+hash-format = "sha512"
+hash = "b243439398b800c33698f76b4521e615d0007bd5a6c7203bd574773bea3e8396ac532f97a19e9bcc0fd13a0a635f3c1408fef082dccf2f66acc7ec30d2970cc3"
+
+[update]
+[update.modrinth]
+mod-id = "LkpPpXDe"
+version = "QWQFkh7f"

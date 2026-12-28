@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dandelion",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Оставить малыша маленьким\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Золотой одуванчик** позволяет остановить взросление поддерживаемого детёныша. Изготовь цветок по рецепту JEI и примени к животному. Повторное применение снова разрешает рост.",
+      "",
+      "Проверь действие на одном детёныше и сохрани отдельную взрослую пару для разведения. Совместимость с необычными животными зависит от их реализации.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          270,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_backport"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

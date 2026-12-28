@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:light_stand",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Cave Light at Home\"}",
+    "subtitle": "{\"text\": \"Light stands and glow flares\"}",
+    "description": [
+      "**Light Stands** and Chandeliers provide lasting lighting and have soul-fire variants. Throw a Glow Flare to leave a glowing mark where it lands.",
+      "",
+      "**In this pack**, Galosphere Light Stands count as candles for the Enchanted altar. Combine function and decoration: place suitable lights on the altar and illuminate the rest of the room separately.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          162,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystal_lamps"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:light_stand",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

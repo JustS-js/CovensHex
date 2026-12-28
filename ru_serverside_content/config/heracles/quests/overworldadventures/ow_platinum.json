@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:platinum_chunk",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Платина после боя\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Платиновая добыча идёт в листы, метательный томагавк и отделку брони. Платиновая отделка шлема повышает опыт за убийства, нагрудника — скорость копания неподходящим инструментом, поножей — экономию голода, а ботинки защищают грядки от вытаптывания. Томагавк можно использовать как оружие ближнего боя и бросать; перед броском оставь место для подбора. Рецепты листов и снаряжения открывай через JEI.",
+      "",
+      "Необычная пыль и первичная эссенция нужны для магического ремесла Illager Invasion. Храни их вместе с другими ингредиентами.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_tools"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "illagerinvasion:platinum_chunk",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

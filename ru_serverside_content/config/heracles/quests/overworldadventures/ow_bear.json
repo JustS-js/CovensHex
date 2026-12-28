@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:honeycomb",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Медведь и соты\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Медведи Naturalist интересуются мёдом и могут разорять полные ульи. Пасеку лучше отделить от мест, где они свободно ходят. Соты пригодятся и для знакомства с медведем.",
+      "",
+      "У медвежонка есть механика приручения кормлением; взрослого дикого медведя таким способом не приручить. Подходящую еду проверяй по его реакции, а рядом со взрослой особью держи путь к отступлению.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          162,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_insects"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

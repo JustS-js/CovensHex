@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:water_bucket",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Вырастить воздушного спутника\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Высохшего гаста оживляют **в воде**. После появления детёныша дай ему вырасти; снежки помогают с кормлением. Взрослый счастливый гаст носит упряжь и позволяет летать вместе.",
+      "",
+      "Подготовь открытый водоём и площадку для посадки. Упряжь и способы управления смотри в подсказках предметов; для первого полёта выбери маршрут над безопасной землёй.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          162,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_creaking"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

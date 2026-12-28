@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Cauldron Recipes 6\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "These combinations need a water cauldron supplied with Dragon’s Breath. Add ingredients individually, including repeated ingredients.",
+      "",
+      "- **Spelunker Potion**: Spelunker Potion + redstone (breath: 3).",
+      "- **Spelunker Potion**: Spelunker Potion + glowstone dust (breath: 3).",
+      "- **luck potion**: nether wart + glass bottle + 2 × short grass + diamond (breath: 5).",
+      "- **Poseidon's Nectar**: Bubblefish + nautilus shell + prismarine shard + honey bottle + kelp (breath: 6).",
+      "- **Red Potion**: wither rose + wither skeleton skull + red dye + sweet berries + nether wart block + glass bottle (breath: 7).",
+      "- **Regeneraga**: Crimson Tigerfish + Prismite + glistering melon slice + ghast tear + nether wart + glass bottle (breath: 4).",
+      "",
+      "The number in brackets is the breath cost. Clear ingredients from a different recipe before the next experiment.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          648,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_cauldron_recipes_5"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

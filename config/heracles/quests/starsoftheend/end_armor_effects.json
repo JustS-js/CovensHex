@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Choosing an Armour Set\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Choose a set for your fighting style:",
+      "- **Hallowed** can dodge an attack, cancelling its damage and knockback;",
+      "- **Shulker** sends bullets after attackers and reduces damage when surrounded;",
+      "- **Floral** grows a flower on an enemy hit by an arrow, which soon explodes, and lets you blend into tall plants while sneaking;",
+      "- **Chorus Champion** strengthens successive combo attacks.",
+      "",
+      "These are full-set abilities. Individual pieces can have extra effects: a Shulker Chestplate protects against Weakness, while a Floral Chestplate increases arrow velocity.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          486,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor_recipes"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

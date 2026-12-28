@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:basalt",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Space above the Lava\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Amplified Nether makes the dimension taller and more open. Cinderscapes adds Ashy Shoals, Blackstone Shales, Luminous Groves and Quartz Caverns. Mark routes with blocks that stand out against the local terrain.",
+      "",
+      "**In this pack**, Cinderscapes sulphur and ectoplasm have Enchanted distillery recipes, plants power the altar, and Scorched Hyphae are needed to build it. Gather samples before returning home.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          54,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

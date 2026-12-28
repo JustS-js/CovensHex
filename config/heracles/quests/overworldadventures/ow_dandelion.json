@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dandelion",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Keep a Baby Small\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "A **Golden Dandelion** pauses growth for supported baby animals. Craft the flower through JEI and use it on the animal. Another application allows growth again.",
+      "",
+      "Test it on one baby and keep a separate adult breeding pair. Compatibility with unusual animals depends on their implementation.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          270,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_backport"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

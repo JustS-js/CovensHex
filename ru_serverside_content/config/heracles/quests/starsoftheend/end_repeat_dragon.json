@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:end_crystal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Вернуться в логово\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для повторного призыва дракона Stellarity требует **четыре кристалла на четырёх приподнятых бедроковых блоках** арены. Осмотри расположение заранее и подготовь снаряжение для нового боя.",
+      "",
+      "У повторных побед свои достижения и добыча. **В сборке** дракон даёт мешочек с побрякушкой. После повторного боя проверь сохранность проходов и место возвращения.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          486,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_pack_cores"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:dragons_den/sacrificial_ritual"
+      ]
+    }
+  },
+  "rewards": {}
+}

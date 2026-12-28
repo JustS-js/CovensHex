@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:gold_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Охотники и пленники\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В особняках встречаются пиглины-охотники и заключённые. Охотники вооружены для боя, поэтому не рассчитывай, что золотая броня решит любую встречу.",
+      "",
+      "Для спасения заключённых важен **незеритовый колокол**: его звон взаимодействует с пленниками поблизости. Найди колокол, расчисти дорогу и позвони. После спасения с заключёнными можно взаимодействовать золотом. Сначала убери угрозу, чтобы освобождённым было куда идти.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_eternal"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "eternalnether:rescue_piglin_prisoner"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:chest",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Добыча для каждого\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Lootr делает поддерживаемые сундуки структур **личными**: разные игроки получают собственное содержимое в одном и том же контейнере. Если спутник открыл сундук первым, загляни туда тоже.",
+      "",
+      "Это относится к контейнерам с добычей, которые поддерживает Lootr. Домашние сундуки остаются общим хранилищем. Осматривай комнаты полностью: добыча бывает в бочках и других контейнерах.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_graves"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

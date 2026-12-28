@@ -11,10 +11,11 @@
     "subtitle": "{\"text\": \"Where mana comes from\"}",
     "description": [
       "An empty knot is no problem: you can charge it again. There are several ways:",
-      "- **The sky**: knots charge at night under the open sky, faster at full moon.",
+      "- **The sky**: most knots charge under an open night sky, fastest around a full moon. Amethyst is an exception; moon charging does not work at new moon.",
       "- **Charging Array** (pack recipe): tuff, a copper ingot and a Galosphere **lumiere shard**.",
-      "- **Charging Belt** charges knots while you walk.",
+      "- **Charging Belt** holds up to four knots and exposes them to the night sky while worn.",
       "- **Feyflower** charges fast but wears out.",
+      "- **Ley-Linkers** turn a difference in ley into mana. See the textbook for the setup.",
       "",
       "For a trickster, a night walk under the full moon is not romance, it is work.",
       ""
@@ -22,8 +23,8 @@
     "groups": {
       "Trickster": {
         "position": [
-          432,
-          -54
+          324,
+          108
         ]
       }
     }

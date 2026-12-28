@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dried_kelp_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"An Underwater Guard\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Build a Kelp Golem from dried kelp blocks and a sea lantern using JEI. It can swim and serves as an underwater guard. Kelp restores its health.",
+      "",
+      "While in water or rain within an active conduit’s range, it receives Conduit Power and gains strength, resistance and regeneration. Out of water it eventually suffocates. Set up a conduit and test the guard around your planned underwater base.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          162,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_slime"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

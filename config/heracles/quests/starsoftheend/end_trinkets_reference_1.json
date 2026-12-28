@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Finds with Special Properties 1\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Keep these finds ready when needed:",
+      "- **Life Crystal** improves health recovery while you remain still.",
+      "- **Duskberry** maintains Night Vision while held. Eating it inflicts Darkness, Nausea, Slowness, Mining Fatigue and Weakness.",
+      "- **Copper Elektra Shield** provides up to three recharging sneak-dashes. Hitting enemies with a dash shortens recharge.",
+      "",
+      "Check the item’s held position and tooltip before testing it.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          432,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_weapons"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

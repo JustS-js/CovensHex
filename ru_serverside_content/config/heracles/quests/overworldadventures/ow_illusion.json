@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:illusionary_dust",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Пыль иллюзиониста\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Иллюзионист прячется невидимостью и создаёт обманные образы. Смотри, откуда летят атаки, и пользуйся укрытиями. Его **иллюзорная пыль** даёт невидимость на минуту и краткое ускорение при использовании.",
+      "",
+      "**В сборке** пыль также подходит для варианта ведьминского проклятия. Сохрани часть добычи, если хочешь попробовать ритуалы Enchanted.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_magic"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "illagerinvasion:illusionary_dust",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

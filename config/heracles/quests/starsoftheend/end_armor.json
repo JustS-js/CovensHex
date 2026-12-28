@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Armour of the End\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The Altar of the Accursed upgrades netherite equipment into special sets. **Hallowed Armour** uses an Enderite Template, the matching netherite piece and Hallowed Ingots; Shulker Armour has its own materials. Each Hallowed piece takes four Hallowed Ingots.",
+      "",
+      "A complete Hallowed set can dodge an attack; the Shulker set provides other defensive effects. Read each piece and choose a set deliberately. The chapter’s altar reference lists the exact ingredient sets.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          378,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_plating"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

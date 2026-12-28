@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "eternalnether:withered_bone_meal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Withered Bone Meal\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Process Withered Bones into **Withered Bone Meal**. On a supported plant it performs several growth attempts in succession, and it also works on appropriate aquatic plants.",
+      "",
+      "Try a small crop patch and compare the result. Catacomb loot can support farming as well as construction.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_eternal_tools"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "eternalnether:withered_bone_meal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

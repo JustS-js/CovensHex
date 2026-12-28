@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Stellarity Spellbooks 1\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Named Stellarity books provide ready-made magical actions:",
+      "- **Jinx** creates an expanding cloud that temporarily reduces creatures’ defence.",
+      "- **Updraft** launches the holder upward and allows a period of gliding.",
+      "- **Return** takes you to your spawn point.",
+      "- **Conveyance** releases a slow spark steered by your view; its first block collision determines the teleport destination.",
+      "",
+      "Check the destination before using movement magic and test books near prepared ground.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          324,
+          -54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_dark_book"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:popped_chorus_fruit",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Materials for Upgrades\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "At the Altar of the Accursed, **one iron ingot and two popped chorus fruits** produce Chorus Plating. Use a separate ingot stack and one fruit stack.",
+      "",
+      "Copy an Enderite Upgrade Smithing Template with the template, nine purpur blocks and five enderite shards in three stacks. Gather one upgrade’s materials first and verify that the template is the named Stellarity item.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          324,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

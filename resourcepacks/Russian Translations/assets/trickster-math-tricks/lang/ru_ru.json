@@ -8,5 +8,7 @@
   "trickster-math-tricks.math_trick.quat_from_comp": "Кватернионное искажение поглощения",
   "trickster-math-tricks.math_trick.quat_euler": "Кватернионное искажение угла",
   "trickster-math-tricks.math_trick.caster_quaternion": "Отражение вращения",
-  "trickster-math-tricks.math_trick.entity_quaternion": "Вторжение вращения"
+  "trickster-math-tricks.math_trick.entity_quaternion": "Вторжение вращения",
+  "trickster-math-tricks.math_revision.trickster-math-tricks.quat_ident": "Сферическая правка",
+  "trickster-math-tricks.math_revision.trickster-math-tricks.pi": "Правка окружности"
 }

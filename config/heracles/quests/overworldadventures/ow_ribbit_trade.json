@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Bring Amethyst\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Ribbit merchants and fishermen use **amethyst shards**. Right-click to browse a resident’s offers: some sell goods for amethyst, while others pay it for supplies.",
+      "",
+      "Merchants offer mossy wood, mushroom blocks, swamp lanterns and maracas. Fishermen stock fishing supplies. Gardeners and sorcerers have other duties and may have no trading menu.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          -216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_ribbits"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:tropical_fish",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Рыба жизненной силы\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Среди улова есть рыба жизненной силы, которая повышает максимальное здоровье при употреблении. Эффект складывается до **десяти рыб**. После этого ищи другие источники усилений.",
+      "",
+      "Сохраняй такие находки отдельно от обычной еды. Собственное достижение Stellarity отмечает полный запас усиления.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          270,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_crates"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:void_fishing/topped_off"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_helmet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Four Armour Sets\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Each piece needs an **Enderite Template**, the **matching netherite armour piece** and one material stack at the Altar of the Accursed:",
+      "- Hallowed: 4 Hallowed Ingots;",
+      "- Chorus Champion: 4 Chorus Plating;",
+      "- Shulker: 4 Shulker Shells;",
+      "- Floral: 8 Cherry Leaves.",
+      "",
+      "Use three stacks per operation. Repeat for helmet, chestplate, leggings and boots for a complete set. Read the resulting equipment for its set abilities.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          432,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

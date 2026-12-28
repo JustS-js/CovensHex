@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Special Weapon Recipes\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "At the Altar of the Accursed:",
+      "- **Spectral Fury**: an Enderite Template, Sharanga, 8 Phantom Membranes and 3 Diamonds;",
+      "- **Call of the Void**: an Enderite Template, a Bow, 16 Enderite Shards and 8 Dragon’s Breath;",
+      "- **Sandstorm Trident**: an Enderite Template, a Trident, 2 Breeze Rods and a Sand Rune.",
+      "",
+      "A Shulker tool takes an Enderite Template, the matching netherite tool and 4 Shulker Shells. Pickaxes, axes, shovels, hoes and swords are supported. Keep each ingredient type in its own stack.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          486,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor_recipes"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

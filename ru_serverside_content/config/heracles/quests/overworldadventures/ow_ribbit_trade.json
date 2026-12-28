@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Возьми аметист\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Риббиты-торговцы и рыбаки используют **осколки аметиста**. Открой торговлю ПКМ и посмотри, что нужно конкретному жителю: часть сделок продаёт товары за аметист, часть позволяет получить его за припасы.",
+      "",
+      "У торговца бывают мшистая древесина, грибные блоки, болотные фонари и маракасы. У рыбака — рыболовные товары. Садовник и колдун занимаются своими делами и торгового окна могут не иметь.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          -216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_ribbits"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

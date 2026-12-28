@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crying_obsidian",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Altar of the Accursed\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The **Altar of the Accursed** becomes active after defeating the dragon. Toss exact ingredient sets onto it and remove unrelated dropped items. Both the number of stacks and their sizes matter.",
+      "",
+      "JEI does not expose every Stellarity recipe. The following entries explain the main combinations. Wait for the effects to finish before retrieving the result, and keep crafting materials separate from stray drops.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_flight"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

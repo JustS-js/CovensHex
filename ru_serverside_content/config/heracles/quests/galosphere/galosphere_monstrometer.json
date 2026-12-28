@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:monstrometer",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Что прячется рядом\"}",
+    "subtitle": "{\"text\": \"Монстрометр помогает осмотреть пещеру\"}",
+    "description": [
+      "Перед освоением большой пещеры сделай **монстрометр**: осколок люмьера в центре и четыре палладиевых слитка вокруг.",
+      "",
+      "В инвентаре возьми осколки люмьера курсором и нажми ЛКМ по прибору: он вмещает до четырёх зарядов. Затем используй его ПКМ. На время работы ближайшие монстры получают свечение, а подходящие поверхности отмечаются частицами.",
+      "",
+      "После осмотра проверь закоулки и поставь постоянный свет.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          216,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_compost"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:monstrometer",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

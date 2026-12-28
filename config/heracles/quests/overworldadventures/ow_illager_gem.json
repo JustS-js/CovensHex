@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:hallowed_gem",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Gem for the Table\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "A Hallowed Gem takes **one diamond, four amethyst shards, two Unusual Dust and two Illusionary Dust**. The gem is consumed when the Imbuing Table raises an enchantment.",
+      "",
+      "The table uses Primal Essence, paper, an experience bottle, four copper blocks and two dark oak logs. Keep caster loot for these recipes and check their arrangements in JEI.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          324,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_imbuing"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "illagerinvasion:hallowed_gem",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

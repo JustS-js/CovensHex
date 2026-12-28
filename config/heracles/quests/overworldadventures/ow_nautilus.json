@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:pufferfish",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"An Underwater Mount\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Vanilla Backport adds the Nautilus. Tame a wild adult with pufferfish or a bucket containing one. After taming, sneak-interact to open its inventory and prepare a saddle.",
+      "",
+      "It has dedicated armour, removable with shears from your own Nautilus. Supported fish restore health. Learn the controls on a shallow route first.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          432
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_backport"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

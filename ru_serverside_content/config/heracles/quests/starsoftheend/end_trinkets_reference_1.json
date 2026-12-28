@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Находки с особыми свойствами 1\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Некоторые находки полезно держать под рукой:",
+      "- **Кристалл жизни** усиливает восстановление здоровья, пока ты стоишь на месте.",
+      "- **Сумеречная ягода** поддерживает ночное зрение, пока находится в руках. При поедании накладывает темноту, тошноту, замедление, утомление и слабость.",
+      "- **Медный электрощит** даёт до трёх заряжающихся рывков при приседании. Попадание рывком по врагам сокращает перезарядку.",
+      "",
+      "Проверь положение предмета в руках и его подсказку перед испытанием.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          432,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_weapons"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

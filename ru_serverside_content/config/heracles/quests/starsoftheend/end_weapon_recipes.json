@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Рецепты особого оружия\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "На Алтаре проклятых:",
+      "- **Спектральная ярость**: эндеритовый шаблон, Шаранга, 8 мембран фантома, 3 алмаза;",
+      "- **Зов пустоты**: эндеритовый шаблон, лук, 16 осколков эндерита, 8 бутылочек дыхания дракона;",
+      "- **Песчаный трезубец**: эндеритовый шаблон, трезубец, 2 стержня вихря, песчаная руна.",
+      "",
+      "Для шалкерового инструмента нужны эндеритовый шаблон, соответствующий незеритовый инструмент и 4 панциря. Поддерживаются кирка, топор, лопата, мотыга и меч. Каждый вид материала бросай отдельной стопкой.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          486,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor_recipes"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

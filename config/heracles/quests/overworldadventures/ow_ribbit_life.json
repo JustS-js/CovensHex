@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bone_meal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Village Life\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stay in the village and watch its gardeners and sorcerers. Gardeners water crops and sorcerers apply beneficial magic. Their appearance helps distinguish their roles.",
+      "",
+      "Use Ribbits plants to make a wetland garden at home. **In this pack**, toadstools and swamp daisies power the Enchanted altar; Mutandis can produce toadstools near mud or mangrove roots. Start with a small bed and keep planting stock.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          162,
+          -216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_ribbit_trade"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

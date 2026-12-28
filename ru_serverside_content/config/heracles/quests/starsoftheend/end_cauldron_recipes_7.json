@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Рецепты котла 7\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для этих сочетаний нужен котёл с водой и запасом дыхания дракона. Добавляй ингредиенты по одному, повторяющиеся — отдельными порциями.",
+      "",
+      "- **Сверхрегенерация**: Сверхрегенерация + Звёздная копоть (дыхание: 4).",
+      "- **Королевское желе**: бутылочка мёда + Звёздная копоть + 2 × осколок аметиста (дыхание: 5).",
+      "- **Королевское желе**: Королевское желе + Звёздная копоть (дыхание: 3).",
+      "",
+      "Число в скобках — расход дыхания на изготовление. Освободи котёл от ингредиентов другого рецепта перед следующим опытом.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          702,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_cauldron_recipes_6"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

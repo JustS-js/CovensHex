@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_helmet",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Четыре комплекта\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для каждой части на Алтаре проклятых нужны **эндеритовый шаблон** и **соответствующая незеритовая часть**, а также одна стопка материала:",
+      "- святая броня: 4 святых слитка;",
+      "- броня хорус-хранителя: 4 хорусных покрытия;",
+      "- шалкеровая броня: 4 шалкеровых панциря;",
+      "- цветочная броня: 8 вишнёвых листьев.",
+      "",
+      "Это три стопки на одну операцию. Для полного комплекта повтори её для шлема, нагрудника, поножей и ботинок. Особые свойства полного комплекта смотри в описании результата.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          432,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_armor"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

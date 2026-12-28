@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Вызыватель\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Вызыватель — сильный заклинатель с телепортацией, клыками и призывом прислужников. Во время защитной фазы снаряды не причиняют ему урон; следи за сменой состояния и не расходуй стрелы в щит.",
+      "",
+      "В текущих настройках сборки его появление в рейдах отключено. Поэтому здесь достаточно прочитать описание: обязательной победы для продолжения главы нет.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          324,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_imbuing"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

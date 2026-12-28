@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:fishing_rod",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Rod above the Void\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity lets you fish **over the open void**. Build a fenced platform, cast an ordinary fishing rod downward and wait for a bite. Stay away from the edge.",
+      "",
+      "Catches vary with location, so try different biomes. Fish, materials and crates can appear. Leave inventory room and store valuables on the platform.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          162,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:void_fishing/void_reels"
+      ]
+    }
+  },
+  "rewards": {}
+}

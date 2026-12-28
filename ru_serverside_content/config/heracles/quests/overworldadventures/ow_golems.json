@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:carved_pumpkin",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Помощники из блоков\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Golem Overhaul добавляет големов с разными способами создания и поведения. В JEI есть схемы постройки: проверь положение блоков и последнюю деталь перед сборкой. Для испытания подготовь просторную площадку вдали от случайных противников.",
+      "",
+      "В этой ветке есть каждый вид голема. Начни с дешёвых, затем выбирай нужную роль: бой, подводная охрана или обмен добычи.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          54,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

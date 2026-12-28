@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:carved_pumpkin",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Helpers Made from Blocks\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Golem Overhaul adds golems with different construction methods and behaviours. JEI includes construction diagrams: check block placement and the finishing component. Prepare an open test area away from unintended enemies.",
+      "",
+      "This branch covers every golem type. Begin with inexpensive ones, then choose a role such as combat, underwater defence or bartering.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:water_bucket",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Превращения в воде\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Брось поддерживаемый предмет в воду Святых земель и дождись превращения. Начинай с одной штуки и сравнивай результат с исходником. У разных материалов свои преобразования.",
+      "",
+      "**Звёздная копоть** позволяет временно устроить такие превращения в котле с водой: брось её в котёл, затем добавляй предметы для опыта. Этим удобно заниматься у базы, сохранив рядом обычный склад.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          270,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_hallow"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:exploration/shimmer/transmute_item"
+      ]
+    }
+  },
+  "rewards": {}
+}

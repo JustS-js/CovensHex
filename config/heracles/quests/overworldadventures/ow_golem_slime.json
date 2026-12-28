@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:slime_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Golem of Slime\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Slime Golems have several sizes with different health and strength. Larger forms split into smaller ones on death. Slime balls restore health.",
+      "",
+      "Use an enclosed test area: several small golems need more supervision than one large one. Check JEI for the construction pattern.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golems"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

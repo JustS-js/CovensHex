@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ancient_debris",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Тяжёлый всадник\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Незеритовый голем требует древних обломков и вырезанной тыквы. На него можно сесть и управлять движением. Кнопка прыжка используется для подготовки мощной атаки.",
+      "",
+      "Незеритовые обломки восстанавливают здоровье. Ведро лавы заряжает голема, а золотой слиток добавляет позолоту; её можно снять ножницами. Испытывай атаки на просторной площадке: они рассчитаны на бой с несколькими целями.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_kelp"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

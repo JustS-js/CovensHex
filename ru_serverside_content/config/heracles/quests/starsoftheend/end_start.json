@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Крепость перед Краем\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity меняет крепости Верхнего мира и само путешествие в Край. Возьми очи для поиска, еду и запас света. Внутри крепости подготовь комнату портала и путь от неё к выходу.",
+      "",
+      "Для активации портала требуется **12 очей Края**. **В сборке** отдельные сундуки крепости содержат тома Scriptor и побрякушки. До перехода оставь дома всё, что жалко потерять над пустотой.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

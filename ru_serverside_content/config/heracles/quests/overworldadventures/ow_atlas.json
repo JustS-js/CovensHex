@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:map",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Карта с пометками\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Antique Atlas 4** рисует карту знакомых мест, а Surveyor поддерживает картографические данные и метки. Открой карту назначенной клавишей; если её нет, найди Antique Atlas в настройках управления.",
+      "",
+      "Отметь дом, врата и опасную постройку разными названиями. Полезнее записать назначение точки и дорогу к ней, чем оставить десяток одинаковых значков.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_gateways"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

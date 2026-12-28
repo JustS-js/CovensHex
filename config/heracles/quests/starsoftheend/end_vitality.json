@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:tropical_fish",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Fish of Vitality\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Fish of Vitality increase maximum health when eaten, stacking up to **ten fish**. After that, seek other upgrades.",
+      "",
+      "Keep these catches separate from ordinary meals. Stellarity has an advancement for reaching the full benefit.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          270,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_crates"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:void_fishing/topped_off"
+      ]
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lantern",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Light above the Table\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Night Lights adds decorative lamps in different forms. Choose a design in JEI and check the room after nightfall.",
+      "",
+      "Light entrances, stairs and workstations first, then add decorative accents. A magical workshop can combine these lamps with Galosphere crystal lights.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          594
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_furniture"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

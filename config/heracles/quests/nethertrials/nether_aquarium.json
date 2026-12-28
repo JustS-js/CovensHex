@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:lava_glass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Lava Aquarium\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Lava Glass** lets you observe lava and its inhabitants. A recipe using glass, four eyes and four grouper plates makes 32 blocks. Build a sealed tank before adding lava.",
+      "",
+      "Transport living fish in their corresponding buckets. Prepare space for each species and separate dangerous specimens. Lava Glass also makes a viewing window into a lava lake.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          270,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_lava_vision"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "netherdepthsupgrade:lava_glass",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:flint_and_steel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"За разрушенным порталом\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для входа в Преисподнюю найди **разрушенный портал**, восстанови раму и зажги её. В сборке обычная рама в произвольном месте не открывает путь. Перед переходом возьми еду, огнестойкость, блоки для мостов и запас инструмента.",
+      "",
+      "Первое посещение открывает ведьмовство Enchanted. Отметь обратный портал и осмотри место выхода до дальнейшего похода.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:story/enter_the_nether"
+      ]
+    }
+  },
+  "rewards": {}
+}

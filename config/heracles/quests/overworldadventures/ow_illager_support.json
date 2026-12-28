@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Supporting Casters\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Provokers** shoot bows and strengthen allies with speed and strength. **Archivists** enchant allies and levitate targets. **Alchemists** alternate between bows and lingering potions.",
+      "",
+      "Locate the source of the buffs first. Leave potion clouds and prepare for the fall after levitation; low ceilings or level ground make the fight easier.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_fighters"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

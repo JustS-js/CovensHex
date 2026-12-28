@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:monstrometer",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"What Is Nearby?\"}",
+    "subtitle": "{\"text\": \"Survey a cave with a Monstrometer\"}",
+    "description": [
+      "Before settling a large cave, craft a **Monstrometer**: a lumiere shard in the centre and four palladium ingots around it.",
+      "",
+      "In your inventory, pick up lumiere shards with the cursor and left-click the device: it holds up to four charges. Then right-click to use it. Nearby monsters glow during its operation, and suitable surfaces are marked with particles.",
+      "",
+      "After surveying the area, check hidden corners and add lasting light.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          216,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_compost"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:monstrometer",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

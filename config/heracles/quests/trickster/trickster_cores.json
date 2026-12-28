@@ -12,7 +12,7 @@
     "description": [
       "Some cores cannot be made on a crafting table.",
       "- The **ominous core** is normally found only in trial vaults.",
-      "- The **torment core** is built around a shell taken from a spawner.",
+      "- A **Torment Core** is made by filling a crafted shell with a spawner’s energy. The shell itself is crafted from nether wart, quartz and iron.",
       "",
       "**In this pack** there is an easier way: both can be made at the Stellarity **Altar of the Accursed**. The ominous core needs Diamond Vapour, the torment core needs Enchanted Soul of the World. JEI shows the recipes.",
       ""
@@ -20,8 +20,8 @@
     "groups": {
       "Trickster": {
         "position": [
-          540,
-          54
+          432,
+          108
         ]
       }
     }
@@ -59,7 +59,7 @@
         "a2": {
           "type": "heracles:advancement",
           "advancements": [
-            "trickster:spawner_spell_core"
+            "trickster:torment_spell_core"
           ]
         }
       }

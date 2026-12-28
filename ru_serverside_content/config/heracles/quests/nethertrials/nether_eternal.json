@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:nether_bricks",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Постройки среди огня\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Eternal Nether добавляет **особняки пиглинов, искажённые цитадели и катакомбы**. У каждого места свои противники и материалы. Перед входом осмотри окна и подходы; в тесном коридоре особенно опасны группы бойцов.",
+      "",
+      "В крепостях YUNG по-прежнему находятся ифриты, спавнеры и огненные стержни. **В сборке** часть добычи крепостей дополнена томами Scriptor и побрякушками. Отметь каждую полезную постройку на карте.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

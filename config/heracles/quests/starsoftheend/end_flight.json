@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:elytra",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Cargo and Wings\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Shulker Boxes carry your loot, while Elytra change how far you can travel. Prepare rockets and identify a landing area before the first flight.",
+      "",
+      "Stellarity allows coloured flight trails by combining Elytra and dye at the Altar of the Accursed. Keep separate supply boxes for food, blocks and replacement equipment.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_city"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "minecraft:elytra",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

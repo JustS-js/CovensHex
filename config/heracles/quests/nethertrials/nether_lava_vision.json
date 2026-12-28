@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:eyeball",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Seeing through Lava\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Lava Vision** lets you see the Nether’s submerged world. **In this pack**, the Eyeball Fish Eye carries the matching Ars Elixirum essence: study it and brew an elixir through that system.",
+      "",
+      "Visibility and heat protection serve different needs. Prepare fire resistance separately and test both durations near shore. Keep the route upward clear.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          216,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_materials"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

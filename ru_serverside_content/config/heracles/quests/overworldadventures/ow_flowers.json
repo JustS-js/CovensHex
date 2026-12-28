@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:flower_pot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сад из путешествий\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Посади привезённые цветы рядом с домом и сравни древесину в небольших образцах стены. У Nature’s Spirit есть свои доски, ступени, плиты, двери и ограды; варианты обработки смотри в JEI.",
+      "",
+      "**В сборке** некоторые растения Nature’s Spirit питают алтарь Enchanted, а многие растения дают ману при осушении Trickster. Подробности находятся в соответствующих главах. Сохрани саженцы и семена, прежде чем пускать весь запас на ремесло.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          -432
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_nature"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

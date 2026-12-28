@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:lava_fishing_rod",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Удочка над лавой\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Nether Depths Upgrade населяет лавовые водоёмы рыбами. Для ловли нужна **лавовая удочка**: три огненных стержня, две цепи и два незеритовых обломка по схеме JEI. Сделай безопасный берег с ограждением.",
+      "",
+      "Забрасывай поплавок в лаву и подсекай по поклёвке. **В сборке** сокровища доступны только в открытой лаве; маленькая закрытая яма для них не подходит. Тройной крючок Lost Trinkets и рыболовные события Party Trick поддерживают эту удочку.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          54,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_start"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "netherdepthsupgrade:lava_fishing_rod",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

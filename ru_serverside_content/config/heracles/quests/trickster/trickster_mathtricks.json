@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Когда вычислений стало много\"}",
+    "subtitle": "{\"text\": \"Справочник Math Tricks\"}",
+    "description": [
+      "Не каждое вычисление удобно собирать из длинной цепочки простых действий. **Trickster Math Tricks 1.1.2** дополняет математический инструментарий; его страницы теперь находятся в той же книге Feyflower.",
+      "",
+      "Выбери задачу из своего заклинания, найди подходящий трюк в книге и сравни требуемые типы входов с тем, что у тебя уже есть. Сначала вычисли небольшой пример в зеркале, затем переноси его в рабочий свиток.",
+      ""
+    ],
+    "groups": {
+      "Трюкачество": {
+        "position": [
+          270,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_spell_tree"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

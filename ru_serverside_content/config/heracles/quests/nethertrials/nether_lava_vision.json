@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:eyeball",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Видеть сквозь лаву\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Эффект **видения в лаве** помогает рассматривать подводный мир Преисподни. **В сборке** глаз рыбы-глаза несёт соответствующую эссенцию Ars Elixirum: изучи ингредиент и приготовь эликсир через алхимическую систему.",
+      "",
+      "Видимость и защита от жара решают разные задачи. Подготовь огнестойкость отдельно и сначала проверь длительность эффектов у берега. Держи путь наверх свободным.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          216,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_materials"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

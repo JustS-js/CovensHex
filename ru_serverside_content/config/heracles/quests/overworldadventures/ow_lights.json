@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lantern",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Свет над столом\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Night Lights добавляет декоративные светильники разных форм. Выбери подходящий вариант в JEI и проверь освещение в комнате после наступления ночи.",
+      "",
+      "Сначала расставь свет у входа, лестницы и рабочих мест, затем добавляй декоративные акценты. Для магической мастерской можно сочетать светильники с кристальными лампами Galosphere.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          594
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_furniture"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

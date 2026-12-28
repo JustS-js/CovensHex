@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:chorus_flower",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Plants and Supplies\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Chorus can be grown outside the End; Stellarity has a milestone for planting a flower in every dimension. Fruits also make food and several ordinary materials through recipes shown in JEI.",
+      "",
+      "Duskberries can be eaten, planted and fed to foxes. Inspect unfamiliar food before trying it on a journey and keep familiar meals in reserve.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          216,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_anchor"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

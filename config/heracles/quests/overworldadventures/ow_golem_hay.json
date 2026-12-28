@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:hay_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Hay Golem\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Build a Hay Golem from a hay bale, wooden fences and a carved pumpkin using the JEI diagram. It is an accessible first construction. Wheat restores its health.",
+      "",
+      "Its pumpkin can be sheared off. Keep the enclosure clear and watch its targeting before releasing it around your home.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          108,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golems"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

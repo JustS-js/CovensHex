@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "illagerinvasion:hallowed_gem",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Самоцвет для стола\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для священного камня нужны **алмаз, четыре осколка аметиста, две необычные и две иллюзорные пыли**. Самоцвет расходуется при повышении чар на столе наполнения.",
+      "",
+      "Сам стол использует первичную эссенцию, бумагу, бутылочку опыта, четыре медных блока и два тёмнодубовых бревна. Сохрани добычу магов для этих рецептов и проверь рисунок в JEI.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          324,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_imbuing"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "illagerinvasion:hallowed_gem",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

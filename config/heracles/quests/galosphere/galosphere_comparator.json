@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:block_comparator",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Compare Two Blocks\"}",
+    "subtitle": "{\"text\": \"A different redstone comparator\"}",
+    "description": [
+      "An ordinary comparator reads containers, but the **Block Comparator** checks whether the blocks on two opposite sides have the same block type.",
+      "",
+      "Matching types produce a strength-15 signal to the sides. States such as rotation are not compared. Place matching blocks along its comparison axis, then replace one with a different type to learn its orientation before adding it to a circuit.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          378,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_shadow"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:block_comparator",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

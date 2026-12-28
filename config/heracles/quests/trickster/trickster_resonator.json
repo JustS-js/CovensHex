@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:spell_resonator",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Magic Switches a Machine\"}",
+    "subtitle": "{\"text\": \"A resonator outputs redstone power\"}",
+    "description": [
+      "To control an ordinary mechanism with a spell, place a **Spell Resonator**. Its control trick sets the power level, while a reading trick queries the current value.",
+      "",
+      "It provides weak power to its sides and strong power to the block it is attached to. The resonator does not itself run an inscribed spell when powered. Try connecting a lamp and changing the level with a short tested spell; the book's resonator entry links the required glyphs.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          432,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_construct"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "trickster:spell_resonator",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

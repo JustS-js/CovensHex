@@ -3,16 +3,18 @@ Ars Elixirum 0.2.2
 Enchanted 4.2.7
 Enchanting Overhauled 2.1.6 (перевод: @oops_pio)
 Enchantments Encore 1.8
+Feyflower 1.0.0-alpha.20
 Lavender 0.1.15+1.21
 Lost Trinkets 21.1.4-mc1.21.1 (перевод: @oops_pio)
 Modopedia 1.1.11
 NewVisualKeybing 0.9.4
 Night Lights 1.3.0 (перевод: @oops_pio)
-Party Trick 4.5.0
+Lunatrick 0.2.2 (интерфейс и дополнения к книге Feyflower)
+Party Trick 4.5.3 (интерфейс и книга Feyflower)
 Scriptor 2.0.14-1.21.1
 Stellarity 3.1.0
-Trickster 2.0.0-beta.57
-Trickster Math Tricks 1.1.1
+Trickster 2.0.0-beta.61 (интерфейс и книга Feyflower)
+Trickster Math Tricks 1.1.2 (интерфейс и книга Feyflower)
 Trickster Radial Hat Menu 1.1.1
 Eternal Nether 21.1.3
 Heracles 2.0.3

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:purpur_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Protected City\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "End Cities have protective crystals. Locate and destroy them to fully conquer the city and collect crystal loot. Stand clear when breaking them.",
+      "",
+      "Prepare protection against falls and cover from shulkers. After removing the defences, search the rooms and ship. **In this pack**, selected loot tables also include trinkets.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:end_city/conqueror"
+      ]
+    }
+  },
+  "rewards": {}
+}

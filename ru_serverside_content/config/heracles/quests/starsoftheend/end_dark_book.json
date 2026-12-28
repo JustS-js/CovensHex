@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Чары на алтаре\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Брось **одну зачарованную книгу** на свободный Алтарь проклятых, чтобы насытить её тёмной магией. Это отдельная операция Stellarity. Проверяй название и описание полученной книги.",
+      "",
+      "Для обычного переноса чар на снаряжение в сборке используется система Enchanting Overhauled. Не путай её алтарь с Алтарём проклятых: квесты главы «Зачарования» объясняют повседневное ремесло.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:aota/an_introduction_to_dark_magic"
+      ]
+    }
+  },
+  "rewards": {}
+}

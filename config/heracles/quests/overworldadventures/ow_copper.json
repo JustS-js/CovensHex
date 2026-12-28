@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:copper_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Copper Helper\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "A Copper Golem moves items between a copper chest and ordinary chests. For a first test, put one material into the copper chest and prepare a nearby chest containing the same item. Leave clear access to the containers.",
+      "",
+      "Watch the sorting before connecting a large storehouse. Copper objects oxidise; wax and axes control the state of supported blocks.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_ghast"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

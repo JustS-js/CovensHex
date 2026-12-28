@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Keep the Anvil Working\"}",
+    "subtitle": "{\"text\": \"Repair the workstation with iron\"}",
+    "description": [
+      "A chipped anvil does not need replacing immediately. Galosphere lets you **right-click a damaged anvil with an iron ingot** to restore one stage of its condition.",
+      "",
+      "A heavily damaged anvil needs two applications: damaged becomes chipped, then intact. Keep a little iron by your workstation.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          162,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_palladium"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

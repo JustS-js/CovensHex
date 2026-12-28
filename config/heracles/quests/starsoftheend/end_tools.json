@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_pickaxe",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Tools after the Dragon\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Shulker tools and Stellarity’s special pickaxe are crafted at the Altar of the Accursed. A **Hematic Pickaxe** takes an Enderite Template, Living Flesh and a Netherite Pickaxe. Read the result’s description for its properties.",
+      "",
+      "Template upgrades are late crafting. Keep replacement diamond or netherite tools and begin with a tool you use often.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          378,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_dark_book"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

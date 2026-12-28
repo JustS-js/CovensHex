@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:palladium_dust",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"An Explosive Trail\"}",
+    "subtitle": "{\"text\": \"Palladium dust for tunnelling\"}",
+    "description": [
+      "When a tunnel takes too long to dig, try **Palladium Dust**: gunpowder and a palladium nugget produce four portions. Dust can be placed on surfaces, including walls and ceilings.",
+      "",
+      "Light it with flint and steel and step away: the first portion explodes after five seconds, and nearby dust follows with a short delay. The blast clears rock but spares blocks whose internal name contains ore. Buildings can be damaged too, so try it on an expendable patch of stone first.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          216,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_palladium"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:palladium_dust",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

@@ -99,6 +99,7 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [Fabric API](https://modrinth.com/mod/fabric-api) | Player7457, modmuss50 | Apache-2.0 |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | Player7457, modmuss50 | Apache-2.0 |
 | [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated) | MehVahdJukaar, vectorwing, Cassian, ProbablyEkho | MIT |
+| [Feyflower](https://modrinth.com/mod/feyflower) | Trans Fish | MIT |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | malte0811 | MIT |
 | [Fiw Bosses](https://modrinth.com/mod/fiw-bosses) | Fi3w0 | GPL-3.0-only |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | Fuzs | MPL-2.0 |
@@ -111,7 +112,6 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [Hide Invis Msgs](https://modrinth.com/mod/hide-invis-msgs) | Bluebird | All Rights Reserved |
 | [History Stages](https://modrinth.com/mod/history-stages) | Bananemdnsa, PixlStudios | History Stages License |
 | [Illager Invasion](https://modrinth.com/mod/illager-invasion) | Safro, LunaPixelStudios, ZekeZ, Fuzs, tamlighter, L2, cowsha | MIT |
-| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | RaphiMC | LGPL-3.0-or-later |
 | [Immersive Gateways](https://modrinth.com/mod/immersive-gateways) | Luke100000 | GPL-3.0-only |
 | [Inline](https://modrinth.com/mod/inline) | SamsTheNerd | LGPL-3.0-or-later |
 | [Jade 🔍](https://modrinth.com/mod/jade) | Snownee | CC-BY-NC-SA-4.0 |
@@ -125,6 +125,7 @@ Coven's Hex - это список ссылок: каждый мод ниже с�
 | [Lootr](https://modrinth.com/mod/lootr) | embeddedt, ZestyBlaze, noobanidus | MIT |
 | [Lost Trinkets Renewed](https://modrinth.com/mod/lost-trinkets-renewed) | MetalKnight56, yesman1058 | LGPL-3.0-only |
 | [McQoy](https://modrinth.com/mod/mcqoy) | sleepingdragoninn, exaptations | EUPL-1.2 |
+| [Lunatrick](https://modrinth.com/mod/lunatrick) | BlueMoonJune | MIT |
 | [MezzConfig](https://modrinth.com/mod/mezzconfig) | mezz | MIT |
 | [MezzConfigGUI](https://modrinth.com/mod/mezzconfiggui) | mezz | MIT |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | Terraformers, gniftygnome, Prospector, modmuss50 | MIT |

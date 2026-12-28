@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Кто усиливает остальных\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Провокатор** стреляет из лука и усиливает союзников скоростью и силой. **Архивариус** зачаровывает союзников и поднимает цели левитацией. **Алхимик** переключается между луком и туманными зельями.",
+      "",
+      "Сначала найди источник усилений. Отступи из облака зелья и помни о падении после левитации: под низким потолком или над ровной площадкой бороться проще.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_fighters"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

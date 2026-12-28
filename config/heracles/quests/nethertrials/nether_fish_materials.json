@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:eyeball",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Preparing the Catch\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Some fish provide materials for equipment and Lava Glass. **In this pack**, process Eyeball Fish, Fortress Grouper and Soul Sucker with **shears on a Farmer’s Delight Cutting Board**, obtaining eyes, plates and leather respectively.",
+      "",
+      "The shears lose durability. These three operations use the cutting board. Check each material’s uses in JEI before cooking your entire catch.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          162,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_types"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

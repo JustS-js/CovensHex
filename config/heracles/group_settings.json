@@ -52,5 +52,23 @@
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100
+  },
+  "Overworld Adventures": {
+    "icon": "minecraft:compass",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Nether Trials": {
+    "icon": "minecraft:blaze_rod",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Stars of the End": {
+    "icon": "minecraft:ender_eye",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
   }
 }

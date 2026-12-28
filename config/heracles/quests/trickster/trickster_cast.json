@@ -10,15 +10,17 @@
     "title": "{\"text\": \"First Trick\"}",
     "subtitle": "{\"text\": \"A spell that changes the world\"}",
     "description": [
-      "Time to move from testing to doing. Cast a trick that spends mana and affects the world.",
+      "You now have a mana source and a writing tool. Open Your First Spell in the book: it explains a spell that finds and breaks the block you are looking at. Try it on ordinary stone away from home.",
       "",
-      "Mana is measured in **gandalfs** (G), and drain per tick in **merlins** (M). Until you have knots, tricks spend your own small mana pool. Watch your reserve: the knot in the next quest solves this.",
+      "A scroll cannot cast by itself. Hold it in your offhand and evaluate the book's combination of spell reading and execution in the mirror. An inscribed wand is more convenient for repeated use.",
+      "",
+      "This quest records **a trick that spends mana**. Mana is measured in gandalfs (G), and draw per tick in merlins (M). Watch your knot's reserve and start small.",
       ""
     ],
     "groups": {
       "Trickster": {
         "position": [
-          324,
+          378,
           0
         ]
       }

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:glowstone_dust",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Звёздная копоть на алтаре\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Алтарь святых** связан с призывом Императрицы Света. Пожертвуй звёздную копоть только после подготовки арены: потребуется пространство для движения и запас лечения.",
+      "",
+      "У боя есть особый вариант в Верхнем мире днём. Он рассчитан на подготовленного игрока. Сначала освой обычный бой и сохрани добычу для дальнейшего ремесла. **В сборке** победа также связана с добычей побрякушек.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          378,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_divine_food"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:eol/summon_empress"
+      ]
+    }
+  },
+  "rewards": {}
+}

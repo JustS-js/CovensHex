@@ -7,3 +7,6 @@ Enchanting
 Galosphere
 Lost Trinkets
 Food
+Overworld Adventures
+Nether Trials
+Stars of the End

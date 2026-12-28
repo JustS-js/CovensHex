@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Another Set of Tools\"}",
+    "subtitle": "{\"text\": \"Lunatrick in the shared book\"}",
+    "description": [
+      "**Lunatrick 0.2.2** adds movable props, text fragments and ways to route spells through ichor. Its pages and additions are part of the shared Feyflower book and are translated in the Russian resource pack.",
+      "",
+      "Begin with the entry for the action you need: check its inputs, result and limits. Avoid importing a large example without understanding it. Examine one new trick and add it to a spell you already understand.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          270,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_spell_tree"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

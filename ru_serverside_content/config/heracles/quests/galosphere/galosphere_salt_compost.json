@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:pink_salt_straw",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Соль капает вниз\"}",
+    "subtitle": "{\"text\": \"Компост и окисление меди\"}",
+    "description": [
+      "У **соляного сталактита** есть работа и дома. Подвесь его остриём вниз над обычной компостницей с уже добавленной органикой и оставь свободное место между ними. Со временем он засолит компост.",
+      "",
+      "Заполни такую компостницу до готовности: вместо костной муки получится **каменистая земля**. После выдачи она снова станет обычной. Капли соли также постепенно окисляют подходящие медные блоки под сталактитом. Для опыта поставь рядом два одинаковых медных блока, один под солью, другой в стороне.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_salt"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

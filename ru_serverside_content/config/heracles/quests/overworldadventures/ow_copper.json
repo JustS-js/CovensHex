@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:copper_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Медный помощник\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Медный голем помогает переносить предметы между медным сундуком и обычными сундуками. Для первого опыта положи в медный сундук один знакомый материал и подготовь рядом сундук с таким же предметом. Оставь проход к контейнерам.",
+      "",
+      "Наблюдай за сортировкой перед подключением большого склада. Медные вещи окисляются; воск и топор позволяют управлять состоянием подходящих блоков.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_ghast"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

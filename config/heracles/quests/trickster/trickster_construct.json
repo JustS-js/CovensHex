@@ -10,18 +10,18 @@
     "title": "{\"text\": \"Spell Construct\"}",
     "subtitle": "{\"text\": \"Let a block do the casting\"}",
     "description": [
-      "The Casting Lectern was once your first automation. Trickster has its big sibling: the **spell construct**, a block that runs a spell by itself.",
+      "A **regular Spell Construct** runs the spell inscribed onto the block itself. Place it and insert a knot with right-click if mana is needed. Shift-right-click restarts execution after an error.",
       "",
-      "**Spell Core** (pack recipe): leather, a gold ingot, tuff, amethyst and Enchanted **Ender Dew** or an Eternal Nether warped ender pearl.",
+      "A **Modular Spell Construct** works differently: a shared knot sits in its centre, and up to four inscribed cores go in the corner slots. They run concurrently and share the mana supply.",
       "",
-      "A **spell construct** (blaze powder, 2 tuff, a gold ingot) runs the spell from the core placed in it. The modular construct (blaze powder, 2 amethyst, 4 tuff) holds several cores. The spell resonator fires on redstone.",
+      "**In this pack**, a core takes leather, gold, tuff, amethyst and Enchanted Ender Dew or an Eternal Nether warped ender pearl. Check JEI for the exact recipe. Start with one simple spell and test it before moving it into a construct.",
       ""
     ],
     "groups": {
       "Trickster": {
         "position": [
-          486,
-          54
+          378,
+          108
         ]
       }
     }

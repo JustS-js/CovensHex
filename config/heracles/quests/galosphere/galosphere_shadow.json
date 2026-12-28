@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:shadow_frame",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Wall You Can Walk Through\"}",
+    "subtitle": "{\"text\": \"The Shadow Frame\"}",
+    "description": [
+      "For a doorway disguised as part of a wall, craft a **Shadow Frame** from palladium and Cured Membranes. Place it and apply an ordinary full block without a block entity: the frame takes on its appearance.",
+      "",
+      "Without a redstone signal you can pass through; powering it makes it solid. An empty hand retrieves the inserted block, while honeycomb locks the appearance. Test a small doorway before building a whole wall.",
+      ""
+    ],
+    "groups": {
+      "Galosphere": {
+        "position": [
+          324,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_membrane"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:shadow_frame",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

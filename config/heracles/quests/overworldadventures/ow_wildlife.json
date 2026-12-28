@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:spyglass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Watch Before Approaching\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Naturalist populates forests, savannas, swamps and oceans with animals that have their own habits. Give predators room, especially around young animals. A spyglass helps you observe from a distance.",
+      "",
+      "Meat and fish can be used in cooking. **In this pack**, supported types can also produce Foul Fume in the witch’s oven. Prepare suitable enclosures before bringing living animals home.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

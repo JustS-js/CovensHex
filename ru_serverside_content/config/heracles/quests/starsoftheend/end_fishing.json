@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:fishing_rod",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Удочка над пустотой\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В Stellarity можно рыбачить **над открытой пустотой**. Сделай площадку с ограждением, забрось обычную удочку вниз и дождись сигнала поклёвки. Не стой на самом краю.",
+      "",
+      "Улов зависит от места; пробуй разные биомы. Среди находок бывают рыбы, материалы и ящики. Подготовь свободный инвентарь и держи ценные вещи в ящиках на площадке.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          162,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:void_fishing/void_reels"
+      ]
+    }
+  },
+  "rewards": {}
+}

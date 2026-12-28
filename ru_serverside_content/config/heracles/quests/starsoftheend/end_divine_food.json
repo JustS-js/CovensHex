@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_carrot",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Еда с постоянным эффектом\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Часть еды после освящения даёт постоянные усиления. Для опытов подходят золотая морковь, свёкла, сладкие ягоды, плод хоруса, кроличье рагу, ядовитый картофель и зачарованное золотое яблоко.",
+      "",
+      "У разных результатов разные свойства: удача, сила, скорость атаки, скорость движения, броня или особое восстановление. Прочитай подсказку готовой еды перед употреблением. Повторное поедание того же вида не заменяет поиск остальных усилений.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          324,
+          -108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_shimmer"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:exploration/shimmer/ambrosia"
+      ]
+    }
+  },
+  "rewards": {}
+}

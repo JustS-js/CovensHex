@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:scroll_and_quill",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"When Calculations Grow\"}",
+    "subtitle": "{\"text\": \"The Math Tricks reference\"}",
+    "description": [
+      "Not every calculation is convenient as a long chain of basic operations. **Trickster Math Tricks 1.1.2** expands the mathematical toolkit; its entries now live in the same Feyflower book.",
+      "",
+      "Pick a calculation from your spell, find a suitable trick in the book and compare its required input types with the values you already have. Evaluate a small example in the mirror before moving it into your working scroll.",
+      ""
+    ],
+    "groups": {
+      "Trickster": {
+        "position": [
+          270,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "trickster_spell_tree"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

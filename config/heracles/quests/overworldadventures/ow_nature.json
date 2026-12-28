@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:oak_sapling",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Forests in New Colours\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Nature’s Spirit adds biomes ranging from lavender fields to towering redwoods, with new flowers and woods. Gather saplings on your travels so you can grow a supply of the colours you want at home.",
+      "",
+      "Bring shears for leaves and room for plants. Start with two unfamiliar trees and a few flowers; this reading quest has no required collection list.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          -432
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

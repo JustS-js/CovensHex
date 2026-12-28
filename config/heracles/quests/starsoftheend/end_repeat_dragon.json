@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:end_crystal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Return to the Den\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "To summon Stellarity’s dragon again, place **four End Crystals on the arena’s four elevated bedrock blocks**. Check their positions and prepare for another battle.",
+      "",
+      "Repeat victories have their own advancements and loot. **In this pack**, the dragon drops a trinket pouch. Check routes and your return point after the fight.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          486,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_pack_cores"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:dragons_den/sacrificial_ritual"
+      ]
+    }
+  },
+  "rewards": {}
+}

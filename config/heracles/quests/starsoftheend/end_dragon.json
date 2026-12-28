@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dragon_head",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Dragon’s Den\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity’s dragon battle takes place in a redesigned den. Deal with the crystals, keep routes between cover open and watch for breath clouds on the ground. Empty bottles collect Dragon’s Breath.",
+      "",
+      "Victory opens further exploration. Enter an **End Gateway** to unlock Trickster in this pack. Prepare pearls and bridge blocks before approaching the gateway.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_start"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:dragons_den/final_showdown"
+      ]
+    }
+  },
+  "rewards": {}
+}

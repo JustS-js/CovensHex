@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ribbits:maraca",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Maracas by the Fire\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Buy **Maracas** from a Ribbit merchant. Hold use to play and release it to stop. Try joining the residents’ music during a village visit.",
+      "",
+      "Mark a favourite village on your map. Its trading, plants and music make it a useful place to revisit after longer journeys.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          -216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_ribbit_trade"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "ribbits:maraca",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

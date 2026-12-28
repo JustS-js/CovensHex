@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "trickster:ominous_spell_core",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Ведьмовство для трюкачества\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**В сборке** у Алтаря проклятых есть два дополнительных рецепта:",
+      "- зловещее ядро: ядро заклинания, **4 алмазного пара** Enchanted, **2 осколка эндерита**;",
+      "- ядро мучений: оболочка ядра мучений, **Душа мира** Enchanted, **4 осколка эндерита**.",
+      "",
+      "Разложи каждый вид ингредиента отдельной стопкой в указанном количестве. У исходного ядра сохраняются имя и заклинание. Новые ядра пригодятся для модульных конструктов из главы Trickster.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          432,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_tools"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:combustion_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Настройка бомбы\"}",
+    "subtitle": "{\"text\": \"Три добавки на столе зажигания\"}",
+    "description": [
+      "У разных задач разный взрыв. Сделай **стол зажигания** из двух слитков палладия над четырьмя досками. В верхний вход положи бомбу, в три нижних — добавки.",
+      "",
+      "- порох повышает мощность;",
+      "- нить увеличивает длительность до взрыва;",
+      "- сгусток слизи добавляет упругость.",
+      "",
+      "Каждый параметр допускает до трёх уровней, включая уже записанные на бомбе. Готовую бомбу забирают из выхода; параметры видны в подсказке. Квест засчитывает получение стола, а настройку попробуй самостоятельно.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          324,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_bombs"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:combustion_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

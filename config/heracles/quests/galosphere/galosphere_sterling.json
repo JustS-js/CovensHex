@@ -7,12 +7,14 @@
         "count": 1
       }
     },
-    "title": "{\"text\": \"Your Banner on Your Helm\"}",
-    "subtitle": "{\"text\": \"Make your armour recognisable\"}",
+    "title": "{\"text\": \"Sterling Armour\"}",
+    "subtitle": "{\"text\": \"Palladium against illagers\"}",
     "description": [
-      "To make a helmet easy to recognise, craft a **Sterling Helmet** from three palladium ingots and two pieces of leather. Then attach a banner of your choice.",
+      "Palladium makes **Sterling Armour**, whose special protection works against both ordinary illagers and Illager Invasion enemies such as Marauders, Bashers and Alchemists. **A full set greatly reduces damage from their attacks.**",
       "",
-      "Pick up the banner with your cursor in the inventory and right-click the helmet with it. The design will appear on the armour.",
+      "Prepare a full set. **A Sterling Helmet or Boots alone can increase incoming damage**, even when combined with other armour. Fire, poison and armour-bypassing attacks need separate precautions.",
+      "",
+      "Start with a helmet made from three palladium ingots and two leather. For this quest, attach a banner: pick it up with the inventory cursor and right-click the helmet. Craft the remaining pieces through JEI before confronting illagers.",
       ""
     ],
     "groups": {

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:honey_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Walking Home for Bees\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "The Honey Golem houses bees that can leave and return. When attacked, its bees help defend it, and the golem throws honey projectiles. Honey bottles restore its health.",
+      "",
+      "Once the golem is full of honey, shears collect honey blobs and honeycomb. Provide flowers and enough space for bees to return freely.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          216,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_barrel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

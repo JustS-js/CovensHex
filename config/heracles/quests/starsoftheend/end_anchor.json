@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:respawn_anchor",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Return Point\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "In Stellarity, a **Respawn Anchor works in the End**. Place it in a sheltered area, charge it with glowstone and set your spawn. Keep a chest of spare food and tools nearby.",
+      "",
+      "Totems and spare pearls help with void exploration. A YAGM grave after a bad fall can be difficult to reach, so unload valuables before risky routes.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          162,
+          108
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_islands"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:nether/charge_anchor_end"
+      ]
+    }
+  },
+  "rewards": {}
+}

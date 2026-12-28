@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:oak_log",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Newer Things in a Familiar World\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Vanilla Backport brings selected newer content into 1.21.1, including the Pale Garden, Creaking, Happy Ghast, copper items and other discoveries. This branch explains the main activities that benefit from instructions.",
+      "",
+      "Check JEI when you find an unfamiliar item. The pack still runs on 1.21.1, with content determined by the installed backport.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

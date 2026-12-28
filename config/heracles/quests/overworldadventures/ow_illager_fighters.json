@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Shields and Hatchets\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Marauders** throw platinum hatchets. **Bashers** use shields and switch to axes after losing them. **Inquisitors** combine swords and shields and can weaken opponents.",
+      "",
+      "Arrows are ineffective against a raised shield. Use cover, flanking and an axe to break the defence. Keep moving against throwers and avoid taking on an entire group at once.",
+      "",
+      "A **full Galosphere Sterling set** helps against these illagers’ melee attacks and projectiles when the attacker is recorded as the damage source. Check the set before travelling; the Galosphere chapter explains its special protection.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          162,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_sites"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

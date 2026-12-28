@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:flint_and_steel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Beyond the Ruined Portal\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Find a **ruined portal**, repair its frame and light it. Use an existing ruined portal for the pack’s portal-opening rules. Bring food, fire resistance, bridge blocks and spare tools.",
+      "",
+      "Your first visit unlocks Enchanted witchcraft. Mark the return portal and inspect the arrival area before travelling farther.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:story/enter_the_nether"
+      ]
+    }
+  },
+  "rewards": {}
+}

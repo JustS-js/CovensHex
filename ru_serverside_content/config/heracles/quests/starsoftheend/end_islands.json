@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:end_stone",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Дальние острова\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "За шлюзом находятся разнообразные биомы: кристальные и аметистовые участки, холодные земли, заросли и песчаные области. Ищи местные структуры и отмечай безопасные посадочные площадки.",
+      "",
+      "В самых холодных биомах пригодится кожаная броня. Для мостов бери запас блоков, а для возвращения — метку шлюза на карте. Знакомство с биомами постепенно засчитывается в собственных достижениях Stellarity.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_dragon"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

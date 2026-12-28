@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Finds with Special Properties 3\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity has additional defensive finds:",
+      "- **Starstruck Shield** calls falling stars after blocking damage.",
+      "- **Crest of the End** strengthens the next attack after deflecting damage.",
+      "- **Dragon’s Eye** calms most End creatures and protects against some negative effects while held.",
+      "",
+      "Each item has its own activation conditions. Check the particular find’s tooltip and how it works with your main weapon.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          540,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_trinkets_reference_2"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

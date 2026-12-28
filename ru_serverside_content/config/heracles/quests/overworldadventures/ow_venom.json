@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:spider_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Яд тоже пригодится\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Некоторые животные Naturalist опасны ядом: не собирай небольшую коллекцию вплотную к жилым дорожкам. Скорпионья железа пригодится после охоты.",
+      "",
+      "**В сборке** ядовитая железа скорпиона имеет эссенцию противоядия Ars Elixirum и используется в варианте проклятия неудачи Enchanted. Для алхимии начни с изучения ингредиента и держи запас обычной еды и лечения перед следующей вылазкой.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          270,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_giraffe"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

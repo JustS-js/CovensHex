@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:spyglass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Сначала понаблюдай\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Naturalist населяет леса, саванны, болота и океаны животными с собственными привычками. Хищникам лучше оставить пространство, особенно рядом с детёнышами. Подзорная труба помогает рассмотреть поведение с безопасного расстояния.",
+      "",
+      "Мясо и рыба пригодятся на кухне. **В сборке** поддерживаемые виды можно перерабатывать в ведьминой печи ради Зловонного дыма. Для живых коллекций сначала подготовь подходящий загон.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          54,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:honey_block",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Дом для пчёл на ногах\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Медовый голем связан с пчёлами: они живут внутри и могут вылетать наружу. При нападении пчёлы помогают защищаться, а сам голем бросает медовые снаряды. Бутылочки мёда пригодятся для лечения.",
+      "",
+      "Когда голем наполнен мёдом, ножницами можно собрать медовые сгустки и соты. Размести рядом цветы и оставь пространство, чтобы пчёлы свободно возвращались.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_barrel"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

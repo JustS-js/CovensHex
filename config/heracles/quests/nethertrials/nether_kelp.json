@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:crimson_kelp",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Plants beneath the Lava\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Crimson and Warped Kelp and seagrasses grow in lava. Gather samples from a safe edge and browse processing recipes: kelp provides building blocks, carpets and cooking materials.",
+      "",
+      "**In this pack**, plants from other mods also participate in magical integrations. Prepare fire protection and safe harvesting access before building your own lava garden.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          162,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_types"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

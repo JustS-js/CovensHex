@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:lava_pufferfish",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"A Living Catch Can Be Dangerous\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Lava Pufferfish inflate near threats, sting and inflict Wither. Fortress Groupers are large, armoured fish with strong attacks. Divide an aquarium for close observation.",
+      "",
+      "When swimming in lava, watch nearby creatures as well as your fire resistance. Survey from behind glass or from shore with Lava Vision first.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          108,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fish_types"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

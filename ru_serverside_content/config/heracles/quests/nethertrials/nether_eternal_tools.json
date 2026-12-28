@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "eternalnether:cutlass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Клинок и щит Преисподни\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Среди снаряжения Eternal Nether есть **абордажный клинок** и **позолоченный незеритовый щит**. Сравни их характеристики и прочность с привычным снаряжением до дальнейшей вылазки. Щит этого мода нельзя ремонтировать обычным способом, поэтому следи за остатком прочности.",
+      "",
+      "Новые кирпичи, чёрный камень и иссушенные строительные блоки пригодятся для мастерской. Просмотри в JEI их переплавку и варианты камнереза.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_withered"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

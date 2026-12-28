@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crafting_table",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Дом после похода\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В [Let’s Do] Furniture есть мебель для кухни, спальни, гостиной и мастерской. Начни со стола, сиденья и небольшого места для хранения. Для поиска всех вариантов введи название мода в JEI.",
+      "",
+      "Проверяй функции конкретного предмета: часть мебели хранит вещи или поддерживает взаимодействие, часть служит оформлением. Подбери древесину Nature’s Spirit под цвет комнаты и оставь место для прохода.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          54,
+          594
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:barrel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Ящик из глубины\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Выловленный ящик нужно открыть, чтобы получить его содержимое. Сохраняй необычные материалы и рыбу отдельно: они используются в котле, освящении и позднем ремесле.",
+      "",
+      "Если нужен новый тип улова, смени рыболовное место. Разные биомы Края поддерживают собственные находки, поэтому одна площадка не заменяет исследование.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          216,
+          270
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_fishing"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:void_fishing/the_void_provides"
+      ]
+    }
+  },
+  "rewards": {}
+}

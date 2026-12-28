@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:opal",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Опал для строительства\"}",
+    "subtitle": "{\"text\": \"Не только слитки и кристальные осколки\"}",
+    "description": [
+      "Среди подземных материалов есть **опал**. Опаловое бревно разбирается на девять опалов; из них делают блоки и кирпичи для строительства.",
+      "",
+      "Если попадутся **опаловые хлопья**, примени их к обычному саженцу: он превратится в опаловый. Так материал можно выращивать у дома. Хлопья и сам опал — разные предметы, поэтому обычный опал на саженце не сработает.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          162,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_mining_pouch"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:opal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

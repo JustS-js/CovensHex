@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:compass",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Дорога от порога\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для вылазки возьми еду, свет, свободный рюкзак и материалы для ночлега. В Верхнем мире появились новые биомы, животные, поселения и противники. Ветви этой главы помогут выбрать цель: прогулку за растениями, знакомство с риббитами, поход к иллагерам или обустройство базы.",
+      "",
+      "Отмечай дорогу домой и возвращайся к знакомым местам с новыми инструментами. Редкую находку часто можно применить в магии другой главы.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Находки с особыми свойствами 2\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Для поиска, движения и добычи пригодятся:",
+      "- **Парящая эмблема** позволяет зависать и летать с ограниченной подвижностью. Для смены высоты зажми Shift и посмотри вверх или вниз.",
+      "- **Живая плоть** усиливает восстановление и движение после получения урона.",
+      "",
+      "Испытывай полёт над землёй и проверь управление до выхода над пустотой.",
+      ""
+    ],
+    "groups": {
+      "Звёзды Края": {
+        "position": [
+          486,
+          54
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_trinkets_reference_1"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

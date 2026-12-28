@@ -10,18 +10,17 @@
     "title": "{\"text\": \"Mana Knot\"}",
     "subtitle": "{\"text\": \"A battery for tricks\"}",
     "description": [
-      "Your own mana does not last long. A real trickster carries mana in a **knot**: a stone in glass that stores it. A knot is created by a trick; there is no crafting table recipe.",
-      "- amethyst: 128 G, does not recharge;",
-      "- emerald: 1024 G;",
-      "- diamond: 16384 G.",
+      "To start casting, you need mana. Put an **amethyst shard and a glass block** in your inventory, then evaluate the knot-creation trick from The Basics of Mana in your mirror. An amethyst knot costs no mana to create and starts with 128 G.",
       "",
-      "Special knots exist too; see their own quest. Knots can crack: the textbook explains what that means. Read it before you put a diamond into a knot.",
+      "An emerald knot holds 1024 G but costs 512 G to create; diamond holds 16384 G and costs 8192 G. For these, provide the trick with the slot holding the right gem. Build up a reserve in simpler knots first.",
+      "",
+      "Amethyst is an initial consumable source: moonlight does not recharge it. The next quest covers charging other knots.",
       ""
     ],
     "groups": {
       "Trickster": {
         "position": [
-          378,
+          270,
           0
         ]
       }
@@ -36,7 +35,7 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "trickster_cast"
+    "trickster_mana"
   ],
   "tasks": {
     "t1": {

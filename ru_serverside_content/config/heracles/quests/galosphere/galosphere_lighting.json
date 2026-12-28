@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "galosphere:light_stand",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Пещерный свет дома\"}",
+    "subtitle": "{\"text\": \"Факелы на подставках и светойерверки\"}",
+    "description": [
+      "**Факел на подставке** и канделябр подходят для постоянного освещения; у них есть варианты с огнём душ. Светойерверк можно бросить в нужную сторону, чтобы оставить светящийся след в месте попадания.",
+      "",
+      "**В сборке** факелы Galosphere на подставках работают как свечи для алтаря Enchanted. Для дома можно совместить полезное с оформлением: поставь подходящий свет на алтарь, а остальную комнату освети отдельно.",
+      ""
+    ],
+    "groups": {
+      "Подземелья": {
+        "position": [
+          162,
+          -162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "galosphere_crystal_lamps"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "galosphere:light_stand",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

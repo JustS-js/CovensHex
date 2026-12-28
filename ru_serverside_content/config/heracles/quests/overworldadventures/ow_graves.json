@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:stone_bricks",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Вернуться за вещами\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "YAGM сохраняет вещи и опыт в могиле после смерти. Координаты могилы можно посмотреть командой **/yagm pos**. Перед возвращением сверь их с меткой смерти на карте, возьми запасную еду и несколько блоков.",
+      "",
+      "Могила может оказаться выше или ниже привычной дороги: проверь высоту и соседние пещеры. В Крае особенно важна страховка над пустотой. Настройки защиты могил определяют, кто и когда может её открыть; начни с собственной могилы и держи рядом свободное место для вещей.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          162,
+          486
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_atlas"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

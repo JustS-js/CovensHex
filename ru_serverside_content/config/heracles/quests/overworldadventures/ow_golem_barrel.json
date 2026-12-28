@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:barrel",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Бочка с обменом\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Бочечный голем принимает **изумруды** и спустя время выдаёт случайную добычу. Передай ему один изумруд ПКМ, когда он открыт и ничем не занят.",
+      "",
+      "Он закрывается ночью и при опасности. Пока закрыт или занят предыдущим обменом, новой сделки не будет. Сначала дождись завершения одного обмена и собери выпавшие предметы.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          162,
+          216
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_coal"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

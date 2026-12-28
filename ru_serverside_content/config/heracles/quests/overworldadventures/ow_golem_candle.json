@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:candle",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Огонёк на страже\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Свечной голем создаётся из собственного блока. Для огня используй огниво или огненный заряд. Он умеет атаковать огненными снарядами.",
+      "",
+      "ПКМ пустой рукой переключает сидение; с зажатым Shift пустой рукой можно погасить горящего голема. Посади его там, откуда хорошо виден подход к базе, и оставь место для линии огня.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_golem_clay"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

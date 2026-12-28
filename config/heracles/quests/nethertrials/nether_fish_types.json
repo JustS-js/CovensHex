@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherdepthsupgrade:searing_cod",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"What Takes the Hook\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Lava fish inhabit different places: change biome and depth if the same catch keeps appearing. Species include Searing Cod, Blazefish, Bonefish, Wither Bonefish, Glowdine, Eyeball Fish, Lava Pufferfish, Magma Cube Fish, Obsidianfish, Fortress Grouper and Soul Sucker.",
+      "",
+      "Sort your collection into separate containers. Check fortress areas and soul valleys for local species, and keep several fishing spots for rare catches.",
+      ""
+    ],
+    "groups": {
+      "Nether Trials": {
+        "position": [
+          108,
+          162
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_fishing"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

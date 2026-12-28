@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_eye",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"The Stronghold before the End\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Stellarity changes Overworld strongholds and the journey into the End. Bring Eyes of Ender for navigation, food and light. Secure the portal room and a route back outside.",
+      "",
+      "The portal requires **12 Eyes of Ender**. **In this pack**, selected stronghold chests contain Scriptor tomes and trinkets. Leave unnecessary valuables at home before crossing into a dimension with a void.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

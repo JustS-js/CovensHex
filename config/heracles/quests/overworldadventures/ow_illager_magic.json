@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:blaze_powder",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Fire and Raised Undead\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "**Sorcerers** teleport and surround targets with magical fire. **Firecallers** use fire and skull attacks. Fight them away from wooden homes. **In this pack**, firecaller ignition respects the mob-griefing rule.",
+      "",
+      "**Necromancers** raise and strengthen undead. Their servants reduce the damage they take while nearby. Split the group, clear the undead and keep track of the caster.",
+      "",
+      "Sterling Armour helps against eligible attacks from the illagers themselves. **Fire and armour-bypassing attacks are outside this bonus**. The special illager protection also does not cover a necromancer’s summoned zombies and skeletons.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          270,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illager_support"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

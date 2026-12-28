@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:cauldron",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Cauldron Recipes 3\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "These combinations need a water cauldron supplied with Dragon’s Breath. Add ingredients individually, including repeated ingredients.",
+      "",
+      "- **Chorus Juice**: 2 × chorus fruit + glass bottle (breath: 2).",
+      "- **Blind Rage Potion**: Fleshy Piranha + nether wart + glass bottle + glowstone dust (breath: 2).",
+      "- **Blind Rage Potion**: Blind Rage Potion + redstone (breath: 3).",
+      "- **Endurance Potion**: nether wart + glass bottle + iron ingot + popped chorus fruit (breath: 2).",
+      "- **Endurance Potion**: Endurance Potion + redstone (breath: 3).",
+      "- **Endurance Potion**: Endurance Potion + glowstone dust (breath: 3).",
+      "",
+      "The number in brackets is the breath cost. Clear ingredients from a different recipe before the next experiment.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          486,
+          378
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_cauldron_recipes_2"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

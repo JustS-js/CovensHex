@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:honeycomb",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Bears and Honeycomb\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Naturalist bears seek honey and can raid full beehives. Keep your apiary away from their roaming area. Honeycomb also helps when interacting with a bear.",
+      "",
+      "Bear cubs can be tamed through feeding; wild adults cannot be tamed that way. Check the animal’s reaction to food and keep an escape route near adult bears.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          162,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_insects"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

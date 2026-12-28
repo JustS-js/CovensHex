@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:wither_skeleton_skull",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Обитатели катакомб\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "В катакомбах встречаются рыцари-скелеты-иссушители, призраки и визер-лошади. Следи за дальними атаками и не входи в новую комнату с низким здоровьем. Среди новых противников также есть корпор и адская вредина.",
+      "",
+      "Визер-лошадь можно использовать как скакуна после освобождения от наездника и подготовки седла. Для первого опыта выбери ровную площадку: лава и уступы опаснее самого управления. Квест засчитывается за поездку на визер-лошади.",
+      ""
+    ],
+    "groups": {
+      "Испытания Преисподни": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "nether_warped"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "eternalnether:ride_wither_skeleton_horse"
+      ]
+    }
+  },
+  "rewards": {}
+}

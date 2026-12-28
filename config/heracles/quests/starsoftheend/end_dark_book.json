@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Enchantments at the Altar\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Toss **one enchanted book** onto a clear Altar of the Accursed to imbue it with dark magic. This is a separate Stellarity operation; inspect the resulting book’s name and description.",
+      "",
+      "The pack uses Enchanting Overhauled for ordinary enchantment transfer. Its altar serves a different purpose; the Enchanting chapter explains everyday enchanting.",
+      ""
+    ],
+    "groups": {
+      "Stars of the End": {
+        "position": [
+          324,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "end_altar"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "stellarity:aota/an_introduction_to_dark_magic"
+      ]
+    }
+  },
+  "rewards": {}
+}

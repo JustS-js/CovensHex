@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"New Opponents\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Illager Invasion expands patrols, raids and hostile settlements. Prepare a shield, ranged weapon, healing and an escape route. Separate opponents: archers, shield fighters and supporting spellcasters are particularly dangerous together.",
+      "",
+      "The following entries explain their tactics and loot. They are reading quests, so you need not deliberately start a raid to read the branch.",
+      "",
+      "A **full set of Galosphere Sterling Armour made from palladium** is useful for this journey. Its special protection includes modded illagers. Avoid relying on just a helmet or boots: an incomplete set can increase incoming damage. The Galosphere chapter explains the armour and crafting.",
+      ""
+    ],
+    "groups": {
+      "Overworld Adventures": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_start"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Read",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

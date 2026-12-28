@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:map",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"По следам отряда\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "У мода есть хижины колдунов и огнезывателей, башни иллюзионистов, форт и лабиринт. Встреченные постройки лучше отмечать на карте и осматривать снаружи до входа. Огнезывателей ищи в том числе в бесплодных землях.",
+      "",
+      "**В сборке** хижины колдунов и башни иллюзионистов могут дать тома Scriptor, а выбранные сундуки — побрякушки. Освободи место в рюкзаке заранее.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          108,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_illagers"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}

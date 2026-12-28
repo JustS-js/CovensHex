@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:pufferfish",
+        "count": 1
+      }
+    },
+    "title": "{\"text\": \"Подводный скакун\"}",
+    "subtitle": "{\"text\": \"\"}",
+    "description": [
+      "Vanilla Backport добавляет наутилуса. Взрослого дикого наутилуса приручают иглобрюхом или ведром с ним. После приручения открой его инвентарь с Shift и подготовь седло.",
+      "",
+      "Для защиты есть специальная броня; ножницы снимают её у принадлежащего тебе наутилуса. Кормление поддерживаемой рыбой восстанавливает здоровье. Первый маршрут проложи на мелководье, чтобы спокойно привыкнуть к управлению.",
+      ""
+    ],
+    "groups": {
+      "Приключения Верхнего мира": {
+        "position": [
+          216,
+          432
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "ow_backport"
+  ],
+  "tasks": {
+    "t1": {
+      "title": "Прочитано",
+      "type": "heracles:check",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      }
+    }
+  },
+  "rewards": {}
+}
