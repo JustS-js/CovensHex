@@ -2,6 +2,14 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.2.1] — 2026-12-28
+
+### Changed
+- **Coven's Hex Patcher** updated to 1.2.2.
+
+### Fixed
+- **Lunatrick:** fixed a crash when using keyboard gestures while wearing an accessory without bound gestures.
+
 ## [3.2.0] — 2026-12-28
 
 ### Added
