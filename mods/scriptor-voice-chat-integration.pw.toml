@@ -3,6 +3,6 @@ filename = "scriptor-voice-1.0.1.jar"
 side = "both"
 
 [download]
-url = "https://gitlab.com/api/v4/projects/88766061/packages/generic/scriptor-voice/1.0.1/scriptor-voice-1.0.1.jar"
+url = "https://github.com/JustS-js/ScriptorVoiceChatIntegration/releases/download/v1.0.1/scriptor-voice-1.0.1.jar"
 hash-format = "sha256"
 hash = "dc3f3c12c572ba688a764e8fea10a009dc1954b5ba1c038a877f774b79a6aac8"

@@ -18,6 +18,7 @@ Each player unlocks Enchanted and Trickster on their own.
 
 - Lost Trinkets do not unlock at random. Trinkets are found in structure chests, and bosses drop trinket pouches. A trinket works while it is worn as an accessory.
 - Ars Elixirum replaces vanilla brewing: elixirs are brewed in a glass cauldron, see its compendium.
+- Spells can be cast by speaking into your microphone. This needs a speech recognition model, see the [voice casting guide](docs/Voice-Casting.md#english).
 
 ### Notes
 
@@ -46,9 +47,11 @@ Enchanted и Trickster каждый игрок открывает сам.
 
 - Тринкеты Lost Trinkets не открываются случайно. Их находят в сундуках структур, а с боссов выпадают мешочки с тринкетами. Тринкет действует, пока надет как аксессуар.
 - Ars Elixirum заменяет обычное зельеварение: эликсиры варятся в стеклянном котле, подробности - в его справочнике.
+- Заклинания можно произносить в микрофон. Для этого нужна модель распознавания речи, подробности - в [гайде по голосовым заклинаниям](docs/Voice-Casting.md#русский).
 
 ### Примечания
 
+- Для игры на русском скачайте файл с пометкой `RUS`: в нём русские квесты и сразу выбран русский язык. Квесты обычной версии на английском.
 - Русский перевод - ресурспак «Russian Translations». Включите его в «Настройки → Пакеты ресурсов».
 - Coven's Hex Patcher исправляет ошибки других модов и захардкоженный текст, а также раскладывает тринкеты по сундукам. Если не доверяете этому файлу, можно удалить `covenshexpatcher-[версия].jar`, но тогда тринкетов в сундуках не будет.
 - Модели игроков Customizable Player Models на русском сервере видны, только если поставить этот мод себе самостоятельно: в сборку он больше не входит.

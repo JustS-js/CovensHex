@@ -1,0 +1,14 @@
+[
+  {
+    "action": "replace_input",
+    "id": "natures_delight:cooking/coconut_pancakes",
+    "target": "#c:foods/milk",
+    "replacement": "#c:drinks/milk"
+  },
+  {
+    "action": "replace_input",
+    "id": "natures_delight:cooking/cocada",
+    "target": "#c:foods/milk",
+    "replacement": "#c:drinks/milk"
+  }
+]

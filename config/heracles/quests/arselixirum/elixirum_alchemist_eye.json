@@ -10,7 +10,7 @@
     "title": "{\"text\": \"The Alchemist Eye\"}",
     "subtitle": "{\"text\": \"Take a closer look at what you are carrying\"}",
     "description": [
-      "Wear the **Alchemist Eye** in your helmet slot to tell a useful ingredient from an empty one. It takes an eye of ender, two iron ingots and three pieces of string. The tooltip shows whether an item has alchemical properties even before you study it.",
+      "Wear the **Alchemist Eye** in your helmet slot or as a necklace to tell a useful ingredient from an empty one. It takes an eye of ender, two iron ingots and three pieces of string. The tooltip shows whether an item has alchemical properties even before you study it.",
       "",
       "Once you know all of an ingredient's essences, you can also see its **affixes**. Some strengthen ingredients next to them. Change the order in your next batch and compare the result.",
       ""

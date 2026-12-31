@@ -1,13 +1,13 @@
 name = "Coven's Hex"
 author = "Just_S"
-version = "3.2.1"
+version = "3.2.2"
 description = "Cursed and cast out of the magical order, you and your coven must learn magic all over again. Speak spells, brew rituals and weave tricks, and break the seals that bind you."
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f508f1cb36452a332d736b167b62af73da53ec7a0e0e7ef8d50e7c6741df24a0"
+hash = "35d7c61bea67379639fa146c67daad2328596f95cc57ecf6c573dfb7c3530292"
 
 [versions]
 fabric = "0.20.1"

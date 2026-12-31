@@ -14,7 +14,7 @@ hash = "77b119616970cc80b7f16beca87fb649bb1587d651ddd7bc7aec1c91c39ffdc4"
 
 [[files]]
 file = "config/heracles/quests/arselixirum/elixirum_alchemist_eye.json"
-hash = "6918ebdf37a47b41a78759ef66c4f38cbc214b9a469cdc307717f105ffc0315d"
+hash = "5ac7d9d291fe7ac420cdfa1e4038026e549c36b7909d7009a74448ee992aba77"
 
 [[files]]
 file = "config/heracles/quests/arselixirum/elixirum_cauldron.json"
@@ -249,6 +249,30 @@ file = "config/heracles/quests/food/topchik.json"
 hash = "b55a57bf133bd3a6ef47ca528c1092645bd7686dddf1485713378ebdef895854"
 
 [[files]]
+file = "config/heracles/quests/galosphere/galosphere_anvil.json"
+hash = "fedef4329be64b73a8d6d0a498b281d81662319caabc27aab8f4635be96534d9"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_bombs.json"
+hash = "6f9501f57333a1ff7b5a7eda9812a25d2d1d9a37f9a4f95a64de0f3ea75630a1"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_burrow_anchor.json"
+hash = "61565aa3affdccef9bfed2401e37df90209cb928d24a8b2dafa9810f58b2dca4"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_combustion.json"
+hash = "62d75847b89914cccbc7e8fe495b2312dce12c3f8093d3abf79fd0ae33b4e605"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_comparator.json"
+hash = "e9e6da970ac5976066a76c9d67b0a938854cdd4361af3a051117b2d0dcb2a400"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_compost.json"
+hash = "2c4dabb4b04f069fbc253e7b5d093c680d6114c90379523393ad1add622f7107"
+
+[[files]]
 file = "config/heracles/quests/galosphere/galosphere_crystal_lamps.json"
 hash = "1eb45f39d69902e8c5e58622cc094e35319ba31badeba8cff9348078402dd200"
 
@@ -257,8 +281,20 @@ file = "config/heracles/quests/galosphere/galosphere_crystals.json"
 hash = "94b28183fb2410bebe64c17b95d7b0d8f1931222a30e7683c4c91fbdd8c9e6ba"
 
 [[files]]
+file = "config/heracles/quests/galosphere/galosphere_dust.json"
+hash = "f38d0012a0a0c04a981e0ef77069521fc95fa61557cec86ed3347e30e0471226"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_echo_altar.json"
+hash = "2698edc4e030b2fb54c1563b0db1a4d8285ac982e2b72ab99aa801e450000702"
+
+[[files]]
 file = "config/heracles/quests/galosphere/galosphere_edible_air.json"
 hash = "720755f6a90b2c3c6a962fd4a6abcd31516834b46bf1ba7d430f59a0fcd01f7b"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_golden_air.json"
+hash = "07577666d57c5c3fcdc5083e03a7225efe05f223a408139cebff0bd325dedede"
 
 [[files]]
 file = "config/heracles/quests/galosphere/galosphere_intro.json"
@@ -269,8 +305,24 @@ file = "config/heracles/quests/galosphere/galosphere_lichen.json"
 hash = "5fd7bb30186e7603977e90d976f59cc6a1204d44d9de6e2b5ab3c921a2b49ad9"
 
 [[files]]
+file = "config/heracles/quests/galosphere/galosphere_lighting.json"
+hash = "c19737df5c0f8bb44ad8d269f69592f2ad4fb354d9671fde1df9aee48d8c8edd"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_membrane.json"
+hash = "d2178c5f745baf9b85337520cb10734305151c5ecb4871460bddc5d2f9fd1097"
+
+[[files]]
 file = "config/heracles/quests/galosphere/galosphere_mining_pouch.json"
 hash = "d3cfcf9575a7d4219779f75208ffb0d4523b919d18618ade8ea6f67c05af5ec7"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_monstrometer.json"
+hash = "3bf7bd5262a730d74cec44ef99961cd182c213a9e5351c54451f9c3e3c5a42a7"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_opal.json"
+hash = "9c8419e6fc20155215eb586fe943118aa2828ba4a0c4326cf294e97ac6719411"
 
 [[files]]
 file = "config/heracles/quests/galosphere/galosphere_palladium.json"
@@ -285,8 +337,24 @@ file = "config/heracles/quests/galosphere/galosphere_salt.json"
 hash = "b9b5b0e392f7ad68d95224085d39411b93d804c0b8bd386904884e21367bce1e"
 
 [[files]]
+file = "config/heracles/quests/galosphere/galosphere_salt_compost.json"
+hash = "a63c0db833b0a19e06c7d0a0d597db3a4e5d65ccbcee6d283af3eef9d582dfe9"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_salt_powder.json"
+hash = "d3d2c6b432476b839c684e05cad95a952d660171838999f4b2076ec3516c674f"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_shadow.json"
+hash = "1fadb5e5d610a72c5740ad6cf99c5b20e44b919174ba6ce628648772431b7969"
+
+[[files]]
 file = "config/heracles/quests/galosphere/galosphere_shrine.json"
 hash = "fca8b1a7ef147ebc327f844da23a245bac8bba9a667f5f257d28db9f1fe21e8f"
+
+[[files]]
+file = "config/heracles/quests/galosphere/galosphere_sparkle.json"
+hash = "f7bc6211a16496942f251c8c61be71ff58790894631698d1734d55c197dfbdbb"
 
 [[files]]
 file = "config/heracles/quests/galosphere/galosphere_spectre.json"
@@ -331,6 +399,274 @@ hash = "7a249fe639d2a2eb4f5582a41c19d65d579a53713de389f0e3a867a63fd7b6f4"
 [[files]]
 file = "config/heracles/quests/losttrinkets/lost_trinkets_village.json"
 hash = "425834dfcc6182ccb7b7e0b87767a025884d97b7ebbfcadd1341afc5a4ed8961"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_aquarium.json"
+hash = "ddf09024c75343203b5a66c789dfa44ec26ca47efd55f42a531732c7c34763e6"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_bone_meal.json"
+hash = "5713a0b83971a1d0532766593aa85beb16ea1c7371418db50790cf682bf434d1"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_cooking.json"
+hash = "79a822c7d674fcb8b5e0a75ae6cd1f67f14729734415c3212b89d1c72dbbbf3a"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_eternal.json"
+hash = "eb1121952eb7e1b494eab56d6b9a4ce5867cfd40f66d0377c5707e5c203678c4"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_eternal_tools.json"
+hash = "d0302365a9ad1d818f541421ceb7d1224d0b4094d019e7599e30cc07f41819f6"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fish_danger.json"
+hash = "a2629774fa30129098f7a3eb6d73a90cddb838076b44b0da4e1e8483fabae10b"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fish_materials.json"
+hash = "13c5adc825203de99c07cfecd4d11ddbe2f3d3d6e2062ec9ba81d3f2681a6285"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fish_types.json"
+hash = "757459da311f5b4c16275fdf10f6f6dee2d2893ca2177122c9ce470d01c7bd60"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_fishing.json"
+hash = "e83a6f25e4610174070ad416a2d1287b135e4aaf5c8b8c5f209069282f0b2b96"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_kelp.json"
+hash = "fcde600211fbc3bc6431258f7dc99f5f23205cb01510590ac394a55249acd0d3"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_landscape.json"
+hash = "fe2e04324ed4cd3d0d391de80a75f10a0775e7f08a5ae835a8d45ef4410904c4"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_lava_vision.json"
+hash = "ca4cf6835f28337a253172d29e458ae51affb424a8320eb4d52e370fc77eab5a"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_live_fish.json"
+hash = "f797b743e4b1a21356e6315b7d99f411747660616641e3aedf31f50afffec836"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_piglins.json"
+hash = "178190f8bc387bcb99decad10c264af8a5544291d2e678e88b07c4b2da117e8e"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_soulsucker.json"
+hash = "826529c54d35d9c7389de4ddf3f3dd5450ed1d6697e8b1d0f6650a76104f7e52"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_sponge.json"
+hash = "ea5dade1dd2b76dee28d30af8f6a58bc5f8401c5d1699e99c0994ae8d0ca0fab"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_start.json"
+hash = "eea504cf0b83c54036a0de6a66ad239579e096e157ee9f0a2aa1f8bc3c4d862d"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_warped.json"
+hash = "04e2772de5eb48ddbb613cab638f2f642359dacdf860d70c40f3b97c34b1b2fc"
+
+[[files]]
+file = "config/heracles/quests/nethertrials/nether_withered.json"
+hash = "72662c0bb652d1f4005e50c3e64646f82652c530ac05643419f3b2b4621dd5a5"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_artistry.json"
+hash = "99774ec5990db13828bf784a055e9486d60f7007e2dd3b25b072bf56d2efb465"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_atlas.json"
+hash = "fc3fc6349f801930da83cd8d3072e3f027e665a483b2259240b570b68473bbdf"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_backport.json"
+hash = "76f0bb0dc1e7a5864a6aafe6473810f6278643897fbe06b5acaa76652b739d4b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_bear.json"
+hash = "fcf2e7f62961dd7cf95ae4a226e46ca88de4d94f242843a9d51e2bb06ce9e53c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_copper.json"
+hash = "50ebf74655a771e15154af0208aa5c9b67be9c2b3531b6769597dbf87c7a8b2e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_creaking.json"
+hash = "6978323d7e17f6342e2e8619b03a6df6d36422701c95690300abef76a03dbd0b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_dandelion.json"
+hash = "5e71b2f3e70b88e6f6921faf3153138f1354bb20abdf583c80f674b1a74da3a1"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_flowers.json"
+hash = "cf70a4769b00113365aeea8b9e4b5f16e64820d35f4b62c8d881532e2936832b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_furniture.json"
+hash = "0546dc2e3f23d7d1e3a6554c8ddbd37e461283973a8de60c88eb1385cceb2a19"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_gateways.json"
+hash = "f10d1eb88ee75d9b8ec4928209c2ceb2871a9d698c30a8b85e7f5e3567a09a1c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ghast.json"
+hash = "f8b822c3a922d189aa8fb43811209132395648efe428e3c4a5f71d70b01e00e4"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_giraffe.json"
+hash = "36c96406b06e27e68e891133484b097eba25f4ecd3273fed77dd71fc3f16f63f"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_barrel.json"
+hash = "7e41461b78c5e2f00215b1fd720c4bd296aaf260d5749aa657e35fd3857be072"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_candle.json"
+hash = "984b15cc3ef40050f67054f0478b51c072a5096697f558f771a9123f2c4ffe8e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_clay.json"
+hash = "8f80492415a515d9f15d3bd9f38091ec66bee35cf6efd6225afa71de9d07e675"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_coal.json"
+hash = "7b08419c10ec92b1313cd64584fb6f11406b81479b299778ed1bf0f0c45e8a4b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_hay.json"
+hash = "db830b3b25500bcb35bada6f9f3f58e0b097132b2bce8c6f42b5175bb8643fdd"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_honey.json"
+hash = "52be26446994428ae0c74ee0d759547ebb60ddcf8650a271373ac9f217ddb67e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_kelp.json"
+hash = "0611d8f81ffdce4e0e21c29068db541720c34bdb8e5474b69bc515f6a6528dc1"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_netherite.json"
+hash = "f3025467934eed828d9ad56057b12161de62cc27bb67d565985caef4789a987e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golem_slime.json"
+hash = "d7ac51b8c70542cad6ba1fe60416a161b6246aa06bc82a668a1a95f5aa769da2"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_golems.json"
+hash = "18087fa5c5fdedefe2b893af431ae47c9cafa58b12f24899d0c46ebe7cf0bdad"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_graves.json"
+hash = "e46363d8c60e42a4fa7fef4f3bfc990244e97b65f69b3ba63c49fc2fafdc6ed2"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_fighters.json"
+hash = "76b89729284b87e4ecb4bdd4de57b20da4862a112f588379c82369605de94aaa"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_gem.json"
+hash = "75aa3a07bfd5e89218319dd4e75341b0b9954870e661848642e60bc30ebd109e"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_magic.json"
+hash = "c76e7590548f8e7a6ff52767f5800b06c504e04b35719fe815e67b0689d939ac"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_sites.json"
+hash = "a071fdcc0ad10e7745507467da40d92ced7e18d376c257bf55d6f82d07c15e58"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_support.json"
+hash = "5f3f55f2fd9299614cbdc880cba759caa42d7529d8a510888eee46b78e3a5e86"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illager_tools.json"
+hash = "a6b14d670804c40684d5db4d6ff5766e2f684e857ffb174a49435432dab49d16"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illagers.json"
+hash = "6a4c4c833b3efb23db6998712fe991ecc81246ecda025312939292f056548013"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_illusion.json"
+hash = "99c86f4d34866135e80acbba3d9dcc92e5b1054fa1340cc9e53f29767fb1fd09"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_imbuing.json"
+hash = "33738de52431b14742991deed77a04947ee76aca8d68583051fb6318e2b3fd25"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_insects.json"
+hash = "1afbdbe04e0e2ae0c9542a4f433ab72b6c183a6349895caa5fb20ec097b227f8"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_invoker.json"
+hash = "2288c01b03f28b470207f0b351e60abd467b8004a5f78578e288e3c64b011990"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_lights.json"
+hash = "5864d3cddc2ae8fa9402930b7e6724285e20e58058d2d56ff4ff658af84400cf"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_lootr.json"
+hash = "bb1d38bf6a236157a13140ceced140243cc44908156d021019f28082b7f1b54b"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_magic_fire.json"
+hash = "d54027183b95c10de37dcda0fcee169948f7db6c1f8eb99d12463debc457e63c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_nature.json"
+hash = "9f61f2940bcf7fa56c1d5e6b6273bf2faeb7baedf4e5659ea6b412110ea422f7"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_nautilus.json"
+hash = "85417565d50d5028cca507cb821a751daca86fdef2d0d5a6fa5128c31e81f48d"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_platinum.json"
+hash = "9447d1d7c8527ef38ba3f4190279c1b8513575500ad95bbcf1b1d86f65193749"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbit_life.json"
+hash = "20a3f13e9a3dd7d378257834de482588201f19f4bb3577d07514fd41a1feebdd"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbit_music.json"
+hash = "27e54dc7e48854bb9d534ccb0cca3c5e9db6e0527c07c4eef366444b2a27582c"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbit_trade.json"
+hash = "9b6fb4f046a4bbfe63ddf8d509e3f5e141c90ecc86b8207564ad6c838c74b80d"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_ribbits.json"
+hash = "331cdcebbcd3c2a6cd9c31701690f35c1296c69c2afa4911d77d52704267a124"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_spear.json"
+hash = "1c0692963a942fe5de0e374a22a01dccd20e2cf0688b07451fe8fabde9076eca"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_start.json"
+hash = "1a3cd19e18287e47859a864dfa117b365cce45046c0536e9a9aa166bfb7127b4"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_venom.json"
+hash = "3cfbb0afb85bb3ba801fa237831b5ad8b28f304dbf2bc7ec71051ab20b6b2349"
+
+[[files]]
+file = "config/heracles/quests/overworldadventures/ow_wildlife.json"
+hash = "e312c6df236b019712f9b42f86630b7d0455c9ffa9c57ac4cff4bb9ad3ecb0f9"
 
 [[files]]
 file = "config/heracles/quests/scriptormagicae/scriptor_artifact.json"
@@ -465,6 +801,178 @@ file = "config/heracles/quests/sophisticated/soph_wheel.json"
 hash = "5d35f226cd3ea771d81b9e87ff59fbce3de51fb30f9aee8370c8d0c2580af697"
 
 [[files]]
+file = "config/heracles/quests/starsoftheend/end_altar.json"
+hash = "0031d9701ee2f6b59ce1082fcfa6bf4d434ac22d0a134736860d4ea5585a92d7"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_anchor.json"
+hash = "8491733e1eb2bb3d94f98242dc6fe0a2ee114fb18affa24b5fd87055a717951e"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_armor.json"
+hash = "5f61b87a19ca675b05633f96aa9299b58a8077d9ccdff60ef3ffe3d2198c53c6"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_armor_effects.json"
+hash = "3b6bc277e70e1434952b51304a7df3ee693e851b33e41e348159a5dd5a3fa660"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_armor_recipes.json"
+hash = "4196ca363c3a4ac07d78173fa8912494c990852d0b711adcb327eec04f5e5c74"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_botany.json"
+hash = "2a3b917426f6e46d1a53d54ec31e9117fdc89a0c334fb90f4f97cbdbd386009b"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron.json"
+hash = "db0d470699d294760f1b0e057b406b1a795e6f3f38ea99a7aebba0e09fdfc71e"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_1.json"
+hash = "2f3ddee636ed4b35ad6e7843ac97b5d7289287def7ee2b812592b326f7b00515"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_2.json"
+hash = "2159ac1a8e71eb5d3db958d642fcdf1365eb97635a8e18479a3f9ee7160db88e"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_3.json"
+hash = "f6e309ab04a691bddefda63bc26b929913c0356caf9c5455d35a9d92714cb1eb"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_4.json"
+hash = "f838a12679dc3685c45e89681f729179842d0f11c6b731b18e3c28213b592f35"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_5.json"
+hash = "18d2c2cb3f64659e15a4930a269596efdc5ed0e9c6423a982aebc2286fcada22"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_6.json"
+hash = "9ace7fde5c1656f602e38a53ae90261bb1605613ecd3a71cba376a3caf1ee65a"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_7.json"
+hash = "b8ecce6ea6b66b0f89ea6cebb86ac1908e9bb6abf7da543e65e93dd3a36bdb65"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_city.json"
+hash = "2fd9cfc91127f7fb18371760332316cc91a740c2146c73750c906e144aca16c9"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_consecration_materials.json"
+hash = "50e0d7ed81f4d48443af6eb8a2d3a6fef1e3996892797fb6cdabe4eda1e24688"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_crates.json"
+hash = "fb8f1051b486ed9b748887971bdf92c6a414ed55a6b15d170943e6dec88055a0"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_dark_book.json"
+hash = "5d97b7f63dad5b107d8cc31c2fee56e6b1ec37017ba668e5451615906378ac65"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_divine_food.json"
+hash = "fdba71958cd73f31fc146864e31b464fb74a8d51c78252f9b834b67a1ec559dd"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_dragon.json"
+hash = "199ebfed05d0db44d0f899bad45eae2dec04338f11014c6cbeb050861903d1ca"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_empress.json"
+hash = "a722c865437d9f46bf280318f0474539a68001b28f871202f29a9044817e3405"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_fishing.json"
+hash = "b05939a183a0394a3045781ba0c4f49d660aa06dfd93225bc22581d0f494eb04"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_flight.json"
+hash = "f834d662060c0dd6ebaa26b00265a6ce66a56ae3d51c2e073790490079f98796"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_hallow.json"
+hash = "b10ab5ffae31b8fb0dfc66dc800c71252dd9ebec1a575fcad570e1d156d15414"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_islands.json"
+hash = "709d138d324406b772511fafbc2716d3f35ae5b0f1936f2d9cca3a005dbc6ab7"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_pack_cores.json"
+hash = "55c0d473e9727ec21d0aea9f78f1091033c785c28d909cdbf344d57cafa664a3"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_pandora.json"
+hash = "57740c6a3e8c2c8e776ac72b72809fbf631c57cfb8b3eba8192e1c20d1b6c072"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_phantoms.json"
+hash = "236f2bf9ce524efaeca99b2861abd914f74306350c16cf0d016792e0f9063ab1"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_plating.json"
+hash = "c6d9eb0ba8c1a2778041c21b22331e6686460f4946258742dbfcd093212c0676"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_repeat_dragon.json"
+hash = "33fd4871729f6d6842f0d2b41d1020671520512ab6334c006ff5d8ae907cf64a"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_shimmer.json"
+hash = "4ae209a435ff6604079561c751176d904edfc1020467c992de6fbb7d0b115ceb"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_spellbooks_reference_1.json"
+hash = "678e843c7148ba592543c3ed833e1696f1a571d3df978dfc4259a6cef927927d"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_spellbooks_reference_2.json"
+hash = "92d7b4cfd882a6ee0519bfcf04327a72c7423ca4be6782a6c18e5dd97810613c"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_start.json"
+hash = "d0705c54df6dc18df5a1b55ebe55d36310ff573aef30e85df4285618434df2de"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_tools.json"
+hash = "1a1521b63988810cdae87a698ead570498f6d48518375d5cc809d86139488af8"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_trinkets_reference_1.json"
+hash = "8a2d7ed933f60609d94d279cec3527eeeab3959c29636f29512d6749f036a1a1"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_trinkets_reference_2.json"
+hash = "0689665cf35e361c45af663d841559106a51cdc0b6b8ed37b741d84d0ae88884"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_trinkets_reference_3.json"
+hash = "b07f6f16049642ed7556932cea6772a05296904452525cc130cfdc043953c873"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_village.json"
+hash = "0da58176fddfd908bc6926d336383670b5de606a483307803ea1cea5858175f8"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_vitality.json"
+hash = "5e810e9fdde4bc7cb50c7524c7bd2837b7043734497f83b66ac049a84b05ebb5"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_weapon_recipes.json"
+hash = "bb4cd2c483842c27c0532e42137111ed00804ea45f49b2c38de6e3e1cdc77e97"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_weapons.json"
+hash = "afc683ab85cc86638e8a1ddbff6a69455eaeb5923fac344670965d540e24bdd1"
+
+[[files]]
+file = "config/heracles/quests/starsoftheend/end_wither.json"
+hash = "532d5073090088b30215a4513f7b4ab436ab4b92a237bf0d282a41d01c567017"
+
+[[files]]
 file = "config/heracles/quests/trickster/trickster_book.json"
 hash = "fe2308d3773b1e535b589db508e5b9eadd38b4fd02b7408809028538123d824e"
 
@@ -517,16 +1025,36 @@ file = "config/heracles/quests/trickster/trickster_knots_special.json"
 hash = "0666228f4ce86ddccb24941ec1ac0bd10f0a8b1843555a583d45bcbbff6b9a01"
 
 [[files]]
+file = "config/heracles/quests/trickster/trickster_lunatrick.json"
+hash = "24bd233dcc8f283176750c082281a5cd9dbc24b920e0081bd23ccbc320bbc2be"
+
+[[files]]
 file = "config/heracles/quests/trickster/trickster_mana.json"
 hash = "d737198679db1288e39f6df87e94ee89357dea3a5ed49af5f7fa73b50e5677b4"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_mathtricks.json"
+hash = "4560eb1bd5e6f8517bab215acb1760b03d0af0aa226aa5855619db8b6e424378"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_party.json"
 hash = "e7609e9fa24de2a5a0927853f9f2a4e1a3ddaa69d2366fff33e5add0394cf0d4"
 
 [[files]]
+file = "config/heracles/quests/trickster/trickster_resonator.json"
+hash = "69e86f881aa6968e3bc956859cf84c85ac66b7fa3a771d3536ebf23dd752e8f1"
+
+[[files]]
 file = "config/heracles/quests/trickster/trickster_scroll.json"
 hash = "514a002bb4bfb82e68f8beb6f9de52d118112bf71655fda8c37595e37c66483a"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_slots.json"
+hash = "081e8d12f6f5daa5aa097c832c90b7357b6b7c08a65af62439f4ce5495b94e09"
+
+[[files]]
+file = "config/heracles/quests/trickster/trickster_spell_tree.json"
+hash = "fa555a4945b7f453edbe114eadc2e1834d69ffe923a8e084c30fd9cb82d5ee02"
 
 [[files]]
 file = "config/heracles/quests/trickster/trickster_structures.json"
@@ -603,6 +1131,14 @@ hash = "34e6af921070c0084418a7a2f143b3380230df65dbd8ed0b27196a73568f8f99"
 [[files]]
 file = "config/reliable_recipes/enchanted.json"
 hash = "6eab3f985293b06c931d3c7acc892e60741f1f63b903a001e8c6e27693ddc197"
+
+[[files]]
+file = "config/reliable_recipes/minecraft.json"
+hash = "683d62dc0909ac1ee813b9e2eb61bda82b7e551455be9a4ceecfe9bc90521cbe"
+
+[[files]]
+file = "config/reliable_recipes/natures_delight.json"
+hash = "652feba6b85491793c411b0d2d8c466211c6cc70355e76ebd6500829e15d1c8a"
 
 [[files]]
 file = "config/reliable_recipes/sophisticatedbackpacks.json"
@@ -732,7 +1268,7 @@ metafile = true
 
 [[files]]
 file = "mods/coven-s-hex-patcher.pw.toml"
-hash = "7bd8ec641f45ccbfa010e9d0bacb2191029afae7d30f5e1092cb2e9e9763de24"
+hash = "40edf34fd860d24bb6a8319cbfb124c75827637e091b04fd2fb258495a8773a0"
 metafile = true
 
 [[files]]
@@ -907,7 +1443,7 @@ metafile = true
 
 [[files]]
 file = "mods/lost-trinkets-accessory-compat.pw.toml"
-hash = "b8fea17b3dfc2c1a340be904de62cd2d4c44a3023ca42676f642a11aa3743233"
+hash = "cf2c6218c9660892b71a30925afdc9ee321bdd47f26d8901a6a65cfda3cdc5b1"
 metafile = true
 
 [[files]]
@@ -1082,7 +1618,7 @@ metafile = true
 
 [[files]]
 file = "mods/scriptor-voice-chat-integration.pw.toml"
-hash = "72de69bd9152f84338651338424c81728e10d16e9e03cb03dfc97e7b62662bcd"
+hash = "3b00c56179c642e006f97ced5717a794ec9b2d2349b65656d13d67cb6d1ea8eb"
 metafile = true
 
 [[files]]
@@ -3199,531 +3735,3 @@ hash = "517a30d97df05c28daf10532270d59110d0184137fd9877f155e016202a6887c"
 [[files]]
 file = "resourcepacks/Russian Translations/versions.txt"
 hash = "350ef81b7226a6672ee48b72e6bfb16b6b8c42a108c2046ae29f46cc0cde7984"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_anvil.json"
-hash = "fedef4329be64b73a8d6d0a498b281d81662319caabc27aab8f4635be96534d9"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_bombs.json"
-hash = "6f9501f57333a1ff7b5a7eda9812a25d2d1d9a37f9a4f95a64de0f3ea75630a1"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_burrow_anchor.json"
-hash = "61565aa3affdccef9bfed2401e37df90209cb928d24a8b2dafa9810f58b2dca4"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_combustion.json"
-hash = "62d75847b89914cccbc7e8fe495b2312dce12c3f8093d3abf79fd0ae33b4e605"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_comparator.json"
-hash = "e9e6da970ac5976066a76c9d67b0a938854cdd4361af3a051117b2d0dcb2a400"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_compost.json"
-hash = "2c4dabb4b04f069fbc253e7b5d093c680d6114c90379523393ad1add622f7107"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_dust.json"
-hash = "f38d0012a0a0c04a981e0ef77069521fc95fa61557cec86ed3347e30e0471226"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_echo_altar.json"
-hash = "2698edc4e030b2fb54c1563b0db1a4d8285ac982e2b72ab99aa801e450000702"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_golden_air.json"
-hash = "07577666d57c5c3fcdc5083e03a7225efe05f223a408139cebff0bd325dedede"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_lighting.json"
-hash = "c19737df5c0f8bb44ad8d269f69592f2ad4fb354d9671fde1df9aee48d8c8edd"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_membrane.json"
-hash = "d2178c5f745baf9b85337520cb10734305151c5ecb4871460bddc5d2f9fd1097"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_monstrometer.json"
-hash = "3bf7bd5262a730d74cec44ef99961cd182c213a9e5351c54451f9c3e3c5a42a7"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_opal.json"
-hash = "9c8419e6fc20155215eb586fe943118aa2828ba4a0c4326cf294e97ac6719411"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_salt_compost.json"
-hash = "a63c0db833b0a19e06c7d0a0d597db3a4e5d65ccbcee6d283af3eef9d582dfe9"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_salt_powder.json"
-hash = "d3d2c6b432476b839c684e05cad95a952d660171838999f4b2076ec3516c674f"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_shadow.json"
-hash = "1fadb5e5d610a72c5740ad6cf99c5b20e44b919174ba6ce628648772431b7969"
-
-[[files]]
-file = "config/heracles/quests/galosphere/galosphere_sparkle.json"
-hash = "f7bc6211a16496942f251c8c61be71ff58790894631698d1734d55c197dfbdbb"
-
-[[files]]
-file = "config/heracles/quests/trickster/trickster_lunatrick.json"
-hash = "24bd233dcc8f283176750c082281a5cd9dbc24b920e0081bd23ccbc320bbc2be"
-
-[[files]]
-file = "config/heracles/quests/trickster/trickster_mathtricks.json"
-hash = "4560eb1bd5e6f8517bab215acb1760b03d0af0aa226aa5855619db8b6e424378"
-
-[[files]]
-file = "config/heracles/quests/trickster/trickster_resonator.json"
-hash = "69e86f881aa6968e3bc956859cf84c85ac66b7fa3a771d3536ebf23dd752e8f1"
-
-[[files]]
-file = "config/heracles/quests/trickster/trickster_slots.json"
-hash = "081e8d12f6f5daa5aa097c832c90b7357b6b7c08a65af62439f4ce5495b94e09"
-
-[[files]]
-file = "config/heracles/quests/trickster/trickster_spell_tree.json"
-hash = "fa555a4945b7f453edbe114eadc2e1834d69ffe923a8e084c30fd9cb82d5ee02"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_artistry.json"
-hash = "99774ec5990db13828bf784a055e9486d60f7007e2dd3b25b072bf56d2efb465"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_atlas.json"
-hash = "fc3fc6349f801930da83cd8d3072e3f027e665a483b2259240b570b68473bbdf"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_backport.json"
-hash = "76f0bb0dc1e7a5864a6aafe6473810f6278643897fbe06b5acaa76652b739d4b"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_bear.json"
-hash = "fcf2e7f62961dd7cf95ae4a226e46ca88de4d94f242843a9d51e2bb06ce9e53c"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_copper.json"
-hash = "50ebf74655a771e15154af0208aa5c9b67be9c2b3531b6769597dbf87c7a8b2e"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_creaking.json"
-hash = "6978323d7e17f6342e2e8619b03a6df6d36422701c95690300abef76a03dbd0b"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_dandelion.json"
-hash = "5e71b2f3e70b88e6f6921faf3153138f1354bb20abdf583c80f674b1a74da3a1"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_flowers.json"
-hash = "cf70a4769b00113365aeea8b9e4b5f16e64820d35f4b62c8d881532e2936832b"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_furniture.json"
-hash = "0546dc2e3f23d7d1e3a6554c8ddbd37e461283973a8de60c88eb1385cceb2a19"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_gateways.json"
-hash = "f10d1eb88ee75d9b8ec4928209c2ceb2871a9d698c30a8b85e7f5e3567a09a1c"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_ghast.json"
-hash = "f8b822c3a922d189aa8fb43811209132395648efe428e3c4a5f71d70b01e00e4"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_giraffe.json"
-hash = "36c96406b06e27e68e891133484b097eba25f4ecd3273fed77dd71fc3f16f63f"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_barrel.json"
-hash = "7e41461b78c5e2f00215b1fd720c4bd296aaf260d5749aa657e35fd3857be072"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_candle.json"
-hash = "984b15cc3ef40050f67054f0478b51c072a5096697f558f771a9123f2c4ffe8e"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_clay.json"
-hash = "8f80492415a515d9f15d3bd9f38091ec66bee35cf6efd6225afa71de9d07e675"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_coal.json"
-hash = "7b08419c10ec92b1313cd64584fb6f11406b81479b299778ed1bf0f0c45e8a4b"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_hay.json"
-hash = "db830b3b25500bcb35bada6f9f3f58e0b097132b2bce8c6f42b5175bb8643fdd"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_honey.json"
-hash = "52be26446994428ae0c74ee0d759547ebb60ddcf8650a271373ac9f217ddb67e"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_kelp.json"
-hash = "0611d8f81ffdce4e0e21c29068db541720c34bdb8e5474b69bc515f6a6528dc1"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_netherite.json"
-hash = "f3025467934eed828d9ad56057b12161de62cc27bb67d565985caef4789a987e"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golem_slime.json"
-hash = "d7ac51b8c70542cad6ba1fe60416a161b6246aa06bc82a668a1a95f5aa769da2"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_golems.json"
-hash = "18087fa5c5fdedefe2b893af431ae47c9cafa58b12f24899d0c46ebe7cf0bdad"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_graves.json"
-hash = "e46363d8c60e42a4fa7fef4f3bfc990244e97b65f69b3ba63c49fc2fafdc6ed2"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illager_fighters.json"
-hash = "76b89729284b87e4ecb4bdd4de57b20da4862a112f588379c82369605de94aaa"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illager_gem.json"
-hash = "75aa3a07bfd5e89218319dd4e75341b0b9954870e661848642e60bc30ebd109e"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illager_magic.json"
-hash = "c76e7590548f8e7a6ff52767f5800b06c504e04b35719fe815e67b0689d939ac"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illager_sites.json"
-hash = "a071fdcc0ad10e7745507467da40d92ced7e18d376c257bf55d6f82d07c15e58"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illager_support.json"
-hash = "5f3f55f2fd9299614cbdc880cba759caa42d7529d8a510888eee46b78e3a5e86"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illager_tools.json"
-hash = "a6b14d670804c40684d5db4d6ff5766e2f684e857ffb174a49435432dab49d16"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illagers.json"
-hash = "6a4c4c833b3efb23db6998712fe991ecc81246ecda025312939292f056548013"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_illusion.json"
-hash = "99c86f4d34866135e80acbba3d9dcc92e5b1054fa1340cc9e53f29767fb1fd09"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_imbuing.json"
-hash = "33738de52431b14742991deed77a04947ee76aca8d68583051fb6318e2b3fd25"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_insects.json"
-hash = "1afbdbe04e0e2ae0c9542a4f433ab72b6c183a6349895caa5fb20ec097b227f8"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_invoker.json"
-hash = "2288c01b03f28b470207f0b351e60abd467b8004a5f78578e288e3c64b011990"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_lights.json"
-hash = "5864d3cddc2ae8fa9402930b7e6724285e20e58058d2d56ff4ff658af84400cf"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_lootr.json"
-hash = "bb1d38bf6a236157a13140ceced140243cc44908156d021019f28082b7f1b54b"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_magic_fire.json"
-hash = "d54027183b95c10de37dcda0fcee169948f7db6c1f8eb99d12463debc457e63c"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_nature.json"
-hash = "9f61f2940bcf7fa56c1d5e6b6273bf2faeb7baedf4e5659ea6b412110ea422f7"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_nautilus.json"
-hash = "85417565d50d5028cca507cb821a751daca86fdef2d0d5a6fa5128c31e81f48d"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_platinum.json"
-hash = "9447d1d7c8527ef38ba3f4190279c1b8513575500ad95bbcf1b1d86f65193749"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_ribbit_life.json"
-hash = "20a3f13e9a3dd7d378257834de482588201f19f4bb3577d07514fd41a1feebdd"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_ribbit_music.json"
-hash = "27e54dc7e48854bb9d534ccb0cca3c5e9db6e0527c07c4eef366444b2a27582c"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_ribbit_trade.json"
-hash = "9b6fb4f046a4bbfe63ddf8d509e3f5e141c90ecc86b8207564ad6c838c74b80d"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_ribbits.json"
-hash = "331cdcebbcd3c2a6cd9c31701690f35c1296c69c2afa4911d77d52704267a124"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_spear.json"
-hash = "1c0692963a942fe5de0e374a22a01dccd20e2cf0688b07451fe8fabde9076eca"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_start.json"
-hash = "1a3cd19e18287e47859a864dfa117b365cce45046c0536e9a9aa166bfb7127b4"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_venom.json"
-hash = "3cfbb0afb85bb3ba801fa237831b5ad8b28f304dbf2bc7ec71051ab20b6b2349"
-
-[[files]]
-file = "config/heracles/quests/overworldadventures/ow_wildlife.json"
-hash = "e312c6df236b019712f9b42f86630b7d0455c9ffa9c57ac4cff4bb9ad3ecb0f9"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_aquarium.json"
-hash = "ddf09024c75343203b5a66c789dfa44ec26ca47efd55f42a531732c7c34763e6"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_bone_meal.json"
-hash = "5713a0b83971a1d0532766593aa85beb16ea1c7371418db50790cf682bf434d1"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_cooking.json"
-hash = "79a822c7d674fcb8b5e0a75ae6cd1f67f14729734415c3212b89d1c72dbbbf3a"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_eternal.json"
-hash = "eb1121952eb7e1b494eab56d6b9a4ce5867cfd40f66d0377c5707e5c203678c4"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_eternal_tools.json"
-hash = "d0302365a9ad1d818f541421ceb7d1224d0b4094d019e7599e30cc07f41819f6"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_fish_danger.json"
-hash = "a2629774fa30129098f7a3eb6d73a90cddb838076b44b0da4e1e8483fabae10b"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_fish_materials.json"
-hash = "13c5adc825203de99c07cfecd4d11ddbe2f3d3d6e2062ec9ba81d3f2681a6285"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_fish_types.json"
-hash = "757459da311f5b4c16275fdf10f6f6dee2d2893ca2177122c9ce470d01c7bd60"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_fishing.json"
-hash = "e83a6f25e4610174070ad416a2d1287b135e4aaf5c8b8c5f209069282f0b2b96"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_kelp.json"
-hash = "fcde600211fbc3bc6431258f7dc99f5f23205cb01510590ac394a55249acd0d3"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_landscape.json"
-hash = "fe2e04324ed4cd3d0d391de80a75f10a0775e7f08a5ae835a8d45ef4410904c4"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_lava_vision.json"
-hash = "ca4cf6835f28337a253172d29e458ae51affb424a8320eb4d52e370fc77eab5a"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_live_fish.json"
-hash = "f797b743e4b1a21356e6315b7d99f411747660616641e3aedf31f50afffec836"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_piglins.json"
-hash = "178190f8bc387bcb99decad10c264af8a5544291d2e678e88b07c4b2da117e8e"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_soulsucker.json"
-hash = "826529c54d35d9c7389de4ddf3f3dd5450ed1d6697e8b1d0f6650a76104f7e52"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_sponge.json"
-hash = "ea5dade1dd2b76dee28d30af8f6a58bc5f8401c5d1699e99c0994ae8d0ca0fab"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_start.json"
-hash = "eea504cf0b83c54036a0de6a66ad239579e096e157ee9f0a2aa1f8bc3c4d862d"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_warped.json"
-hash = "04e2772de5eb48ddbb613cab638f2f642359dacdf860d70c40f3b97c34b1b2fc"
-
-[[files]]
-file = "config/heracles/quests/nethertrials/nether_withered.json"
-hash = "72662c0bb652d1f4005e50c3e64646f82652c530ac05643419f3b2b4621dd5a5"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_altar.json"
-hash = "0031d9701ee2f6b59ce1082fcfa6bf4d434ac22d0a134736860d4ea5585a92d7"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_anchor.json"
-hash = "8491733e1eb2bb3d94f98242dc6fe0a2ee114fb18affa24b5fd87055a717951e"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_armor.json"
-hash = "5f61b87a19ca675b05633f96aa9299b58a8077d9ccdff60ef3ffe3d2198c53c6"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_armor_effects.json"
-hash = "3b6bc277e70e1434952b51304a7df3ee693e851b33e41e348159a5dd5a3fa660"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_armor_recipes.json"
-hash = "4196ca363c3a4ac07d78173fa8912494c990852d0b711adcb327eec04f5e5c74"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_botany.json"
-hash = "2a3b917426f6e46d1a53d54ec31e9117fdc89a0c334fb90f4f97cbdbd386009b"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron.json"
-hash = "db0d470699d294760f1b0e057b406b1a795e6f3f38ea99a7aebba0e09fdfc71e"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_1.json"
-hash = "2f3ddee636ed4b35ad6e7843ac97b5d7289287def7ee2b812592b326f7b00515"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_2.json"
-hash = "2159ac1a8e71eb5d3db958d642fcdf1365eb97635a8e18479a3f9ee7160db88e"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_3.json"
-hash = "f6e309ab04a691bddefda63bc26b929913c0356caf9c5455d35a9d92714cb1eb"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_4.json"
-hash = "f838a12679dc3685c45e89681f729179842d0f11c6b731b18e3c28213b592f35"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_5.json"
-hash = "18d2c2cb3f64659e15a4930a269596efdc5ed0e9c6423a982aebc2286fcada22"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_6.json"
-hash = "9ace7fde5c1656f602e38a53ae90261bb1605613ecd3a71cba376a3caf1ee65a"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_cauldron_recipes_7.json"
-hash = "b8ecce6ea6b66b0f89ea6cebb86ac1908e9bb6abf7da543e65e93dd3a36bdb65"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_city.json"
-hash = "2fd9cfc91127f7fb18371760332316cc91a740c2146c73750c906e144aca16c9"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_consecration_materials.json"
-hash = "50e0d7ed81f4d48443af6eb8a2d3a6fef1e3996892797fb6cdabe4eda1e24688"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_crates.json"
-hash = "fb8f1051b486ed9b748887971bdf92c6a414ed55a6b15d170943e6dec88055a0"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_dark_book.json"
-hash = "5d97b7f63dad5b107d8cc31c2fee56e6b1ec37017ba668e5451615906378ac65"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_divine_food.json"
-hash = "fdba71958cd73f31fc146864e31b464fb74a8d51c78252f9b834b67a1ec559dd"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_dragon.json"
-hash = "199ebfed05d0db44d0f899bad45eae2dec04338f11014c6cbeb050861903d1ca"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_empress.json"
-hash = "a722c865437d9f46bf280318f0474539a68001b28f871202f29a9044817e3405"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_fishing.json"
-hash = "b05939a183a0394a3045781ba0c4f49d660aa06dfd93225bc22581d0f494eb04"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_flight.json"
-hash = "f834d662060c0dd6ebaa26b00265a6ce66a56ae3d51c2e073790490079f98796"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_hallow.json"
-hash = "b10ab5ffae31b8fb0dfc66dc800c71252dd9ebec1a575fcad570e1d156d15414"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_islands.json"
-hash = "709d138d324406b772511fafbc2716d3f35ae5b0f1936f2d9cca3a005dbc6ab7"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_pack_cores.json"
-hash = "55c0d473e9727ec21d0aea9f78f1091033c785c28d909cdbf344d57cafa664a3"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_pandora.json"
-hash = "57740c6a3e8c2c8e776ac72b72809fbf631c57cfb8b3eba8192e1c20d1b6c072"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_phantoms.json"
-hash = "236f2bf9ce524efaeca99b2861abd914f74306350c16cf0d016792e0f9063ab1"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_plating.json"
-hash = "c6d9eb0ba8c1a2778041c21b22331e6686460f4946258742dbfcd093212c0676"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_repeat_dragon.json"
-hash = "33fd4871729f6d6842f0d2b41d1020671520512ab6334c006ff5d8ae907cf64a"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_shimmer.json"
-hash = "4ae209a435ff6604079561c751176d904edfc1020467c992de6fbb7d0b115ceb"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_spellbooks_reference_1.json"
-hash = "678e843c7148ba592543c3ed833e1696f1a571d3df978dfc4259a6cef927927d"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_spellbooks_reference_2.json"
-hash = "92d7b4cfd882a6ee0519bfcf04327a72c7423ca4be6782a6c18e5dd97810613c"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_start.json"
-hash = "d0705c54df6dc18df5a1b55ebe55d36310ff573aef30e85df4285618434df2de"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_tools.json"
-hash = "1a1521b63988810cdae87a698ead570498f6d48518375d5cc809d86139488af8"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_trinkets_reference_1.json"
-hash = "8a2d7ed933f60609d94d279cec3527eeeab3959c29636f29512d6749f036a1a1"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_trinkets_reference_2.json"
-hash = "0689665cf35e361c45af663d841559106a51cdc0b6b8ed37b741d84d0ae88884"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_trinkets_reference_3.json"
-hash = "b07f6f16049642ed7556932cea6772a05296904452525cc130cfdc043953c873"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_village.json"
-hash = "0da58176fddfd908bc6926d336383670b5de606a483307803ea1cea5858175f8"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_vitality.json"
-hash = "5e810e9fdde4bc7cb50c7524c7bd2837b7043734497f83b66ac049a84b05ebb5"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_weapon_recipes.json"
-hash = "bb4cd2c483842c27c0532e42137111ed00804ea45f49b2c38de6e3e1cdc77e97"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_weapons.json"
-hash = "afc683ab85cc86638e8a1ddbff6a69455eaeb5923fac344670965d540e24bdd1"
-
-[[files]]
-file = "config/heracles/quests/starsoftheend/end_wither.json"
-hash = "532d5073090088b30215a4513f7b4ab436ab4b92a237bf0d282a41d01c567017"

@@ -2,6 +2,26 @@
 
 Versions: MAJOR — a new world is needed; MINOR — new content or rules, existing worlds keep working; PATCH — fixes, translations and small updates.
 
+## [3.2.2] — 2026-12-31
+
+### Added
+- A guide to casting Scriptor spells by voice, in English and Russian: [docs/Voice-Casting.md](docs/Voice-Casting.md).
+- Releases now include a second file marked `RUS`, with Russian quests and Russian selected as the game language.
+- **Lost Trinkets:** Ruby Heart can be crafted from the five broken heart pieces.
+- Name tags can be crafted from paper and any nugget.
+
+### Changed
+- **Coven's Hex Patcher** updated to 1.2.3.
+- **Lost Trinkets Accessory Compat** updated to 1.1.1.
+- **Lost Trinkets:** broken heart pieces can be worn as necklaces.
+- **Ars Elixirum:** the Alchemist Eye also works as a necklace, with the same bonuses and ingredient tooltips as on the head.
+
+### Fixed
+- **Stellarity:** the Empress of Light no longer skips her death animation and loot when killed by several strong hits at once. A fight left unfinished this way now ends by itself, so she can be summoned again.
+- **Stellarity:** less lag during the Empress of Light fight.
+- **Vanilla Backport:** the locator bar above the hotbar shows other players again.
+- **Nature's Delight:** coconut pancakes and cocada can be cooked with milk. Their recipes asked for an item tag that does not exist.
+
 ## [3.2.1] — 2026-12-28
 
 ### Changed

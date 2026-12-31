@@ -8,5 +8,7 @@
 /PRIORITIES.md
 /CHANGELOG.md
 /ru_serverside_content
+/docs
+/tools
 .github/workflows/*
 /permissions
